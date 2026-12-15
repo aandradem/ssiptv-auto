@@ -1,0 +1,14 @@
+# =====================================================================
+# LISTAS EXTRAS DE CANAIS E CONTEÚDOS (FUSÃO AUTOMÁTICA)
+# =====================================================================
+# Cole aqui links de listas IPTV extras (um por linha).
+# O robô do GitHub Actions irá automaticamente:
+# 1. Preservar todos os canais oficiais do Saimo em 1º lugar (Opção 1) via CDN ultrarrápida.
+# 2. Adicionar os canais exclusivos da sua lista com áudio em português (24 Horas, Globos Regionais, etc.).
+# 3. Filtrar conteúdos com áudio original/legendados ou de fora do Brasil.
+# 4. Fornecer streams HLS (.m3u8) com conta principal e backup.
+# =====================================================================
+
+http://4t75eg.cloud/get.php?username=enioromano22&password=Zmd65P&type=m3u_plus&output=m3u8
+http://4t75eg.cloud/get.php?username=frc-561250&password=Yrwa1z&type=m3u_plus&output=m3u8
+http://4t75eg.cloud/get.php?username=fernando935&password=mcPT62&type=m3u_plus&output=m3u8

@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport"
+    content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Painel TV" />
+  <title>Painel TV • Controle do Robô</title>
+  <link rel="manifest" href="manifest.json" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #000000;
+      --card: #111216;
+      --border: #242730;
+      --accent: #2ea043;
+      --accent-blue: #2f81f7;
+      --accent-purple: #8957e5;
+      --text: #f0f6fc;
+      --sub: #9aa2ad;
+      --warn: #d29922;
+      --err: #f85149;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      padding: env(safe-area-inset-top, 16px) 16px 32px;
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 480px;
+      margin: 0 auto;
+      padding-top: 12px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #58a6ff;
+    }
+
+    .pill {
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 99px;
+      background: #1f6feb26;
+      color: #58a6ff;
+      border: 1px solid #1f6feb66;
+      font-weight: 600;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .card h2 {
+      font-size: 14px;
+      color: var(--sub);
+      text-transform: uppercase;
+      letter-spacing: .5px;
+      margin-bottom: 12px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .stat {
+      background: #0d1117;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .stat b {
+      display: block;
+      font-size: 22px;
+      color: #fff;
+    }
+
+    .stat span {
+      font-size: 12px;
+      color: var(--sub);
+    }
+
+    .btn {
+      width: 100%;
+      border: 0;
+      border-radius: 10px;
+      padding: 14px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+      cursor: pointer;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn:last-child {
+      margin-bottom: 0;
+    }
+
+    .btn-green {
+      background: var(--accent);
+    }
+
+    .btn-blue {
+      background: var(--accent-blue);
+    }
+
+    .btn-purple {
+      background: var(--accent-purple);
+    }
+
+    .btn-sec {
+      background: #21262d;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      padding: 10px;
+    }
+
+    .btn:disabled {
+      opacity: .5;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      background: #0d1117;
+      color: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 14px;
+      margin-bottom: 10px;
+      outline: none;
+    }
+
+    textarea {
+      min-height: 92px;
+      resize: vertical;
+      line-height: 1.4;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+    }
+
+    .msg {
+      font-size: 13px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-top: 10px;
+      display: none;
+      line-height: 1.4;
+    }
+
+    .msg.ok {
+      display: block;
+      background: #23863626;
+      border: 1px solid #2ea043;
+      color: #3fb950;
+    }
+
+    .msg.err {
+      display: block;
+      background: #da363326;
+      border: 1px solid #f85149;
+      color: #ff7b72;
+    }
+
+    .msg.info {
+      display: block;
+      background: #1f6feb1a;
+      border: 1px solid #388bfd66;
+      color: #79c0ff;
+    }
+
+    .run {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      gap: 8px;
+    }
+
+    .run:first-child {
+      border-top: 0;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 6px;
+    }
+
+    .dot.ok {
+      background: #3fb950;
+    }
+
+    .dot.fail {
+      background: #f85149;
+    }
+
+    .dot.run {
+      background: #d29922;
+    }
+
+    .hint {
+      font-size: 12px;
+      color: var(--sub);
+      line-height: 1.5;
+      margin-top: 8px;
+    }
+
+    .resumo-box {
+      margin-top: 10px;
+      background: #0d1117;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 12px;
+      line-height: 1.5;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Painel TV &amp; Robô</h1>
+      <span class="pill" id="versaoBadge">v4.3.1</span>
+    </header>
+
+    <div id="alertaLinks" class="msg" style="margin-top:0;margin-bottom:14px"></div>
+
+    <div class="card">
+      <h2>Catálogo no Servidor</h2>
+      <div class="stats">
+        <div class="stat"><b id="qtdCanais">--</b><span>Canais ao Vivo</span></div>
+        <div class="stat"><b id="qtdAdultos">--</b><span>Canais +18 (Senha)</span></div>
+        <div class="stat"><b id="qtdFilmes">--</b><span>Filmes On Demand</span></div>
+        <div class="stat"><b id="qtdSeries">--</b><span>Séries &amp; Animes</span></div>
+      </div>
+      <div
+        style="margin-top:10px;padding:9px 10px;background:#090a0d;border:1px solid var(--border);border-radius:8px;font-size:12px;line-height:1.6;color:var(--sub)">
+        <div>📺 <b style="color:var(--text)">Canais ao Vivo:</b> atualiza automaticamente <b>todo dia</b> (05:00 BRT)
+        </div>
+        <div>🎬 <b style="color:var(--text)">Filmes, Séries e Animes:</b> atualiza automaticamente <b>de 2 em 2 dias</b>
+          (03:00 BRT)</div>
+      </div>
+      <p class="hint" id="ultimaAtualizacao">Carregando status...</p>
+    </div>
+
+    <div class="card">
+      <h2>Enviar Nova Lista para o Robô</h2>
+      <textarea id="inputNovasListas"
+        placeholder="Cole aqui o link da lista M3U ou Xtream (um por linha)&#10;Ex: https://meuservidor.com/lista.m3u&#10;Ex: http://servidor.com/get.php?username=USER&amp;password=SENHA&amp;type=m3u_plus"></textarea>
+      <button class="btn btn-purple" id="btnEnviarLista" onclick="enviarNovasListas()">Enviar, Testar e Adicionar na
+        Lista Mestre</button>
+      <p class="hint">O robô testa cada servidor enviado, adiciona apenas os que estiverem funcionando à lista mestre,
+        mede a velocidade de cada canal e ordena do mais rápido para o mais lento.</p>
+      <div id="msgLista" class="msg"></div>
+      <div id="resumoEnvio" class="resumo-box"></div>
+    </div>
+
+    <div class="card">
+      <h2 id="tituloApk">Aplicativo Oficial: TV &amp; Filmes (v4.3.1)</h2>
+      <a href="https://raw.githubusercontent.com/stream-net-lab/canais-m3u/main/tv-filmes.apk" class="btn btn-blue"
+        style="text-decoration:none;margin-bottom:8px">📥 Baixar TV &amp; Filmes APK</a>
+      <div
+        style="background:#0d1117;border:1px solid var(--border);border-radius:8px;padding:10px;font-size:13px;line-height:1.6">
+        <div><b>Código Downloader (TV Box / Fire TV):</b> <code
+            style="color:#3fb950;font-size:16px;font-weight:700;letter-spacing:1px">9158523</code></div>
+        <div style="margin-top:6px;word-break:break-all"><b>Link Curto:</b> <code
+            style="color:#58a6ff;font-size:12px">http://tinyurl.com/26w6fkqz</code></div>
+        <div style="color:var(--sub);font-size:12px;margin-top:6px">No app <b>Downloader</b> da TV, digite o código
+          <b>9158523</b> para baixar sempre a versão mais recente do <b>TV &amp; Filmes</b>.
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Executar Robô Agora</h2>
+      <button class="btn btn-green" id="btnAoVivo" onclick="disparar('aovivo.yml')">📺 Atualizar Canais Ao Vivo</button>
+      <button class="btn btn-blue" id="btnCompleto" onclick="disparar('atualizar.yml')">🎬 Atualização Completa (TV + Filmes)</button>
+      <div id="msgDisparo" class="msg"></div>
+      <div id="statusPC" class="resumo-box"></div>
+    </div>
+
+    <div class="card">
+      <h2>Últimas Execuções do Robô</h2>
+      <div id="listaRuns">
+        <p class="hint">Carregando histórico...</p>
+      </div>
+      <button class="btn btn-sec" style="margin-top:10px" onclick="carregarTudo()">Atualizar Status</button>
+    </div>
+
+    <div class="card">
+      <h2>Chave de Controle (GitHub Token)</h2>
+      <input id="ghToken" type="password" placeholder="Cole seu GitHub Token (ghp_...)" />
+      <button class="btn btn-sec" onclick="salvarToken()">Salvar Token no Celular</button>
+      <p class="hint">O token fica salvo apenas no seu navegador/celular para autorizar o envio de listas e o disparo do
+        robô de qualquer lugar.</p>
+      <div id="msgToken" class="msg"></div>
+    </div>
+  </div>
+
+  <script>
+    const REPO = 'stream-net-lab/canais-m3u';
+    const BASE = 'https://stream-net-lab.github.io/canais-m3u';
+
+    function getToken() { return localStorage.getItem('gh_pat_tv') || ''; }
+
+    function salvarToken() {
+      const t = document.getElementById('ghToken').value.trim();
+      const el = document.getElementById('msgToken');
+      if (!t) {
+        localStorage.removeItem('gh_pat_tv');
+        el.className = 'msg info';
+        el.textContent = 'Token removido deste aparelho.';
+        return;
+      }
+      localStorage.setItem('gh_pat_tv', t);
+      el.className = 'msg ok';
+      el.textContent = 'Token salvo com segurança neste aparelho!';
+    }
+
+    async function enviarNovasListas() {
+      const token = getToken();
+      const msg = document.getElementById('msgLista');
+      const btn = document.getElementById('btnEnviarLista');
+      const bruto = document.getElementById('inputNovasListas').value.trim();
+
+      if (!token) {
+        msg.className = 'msg err';
+        msg.textContent = 'Cole e salve seu GitHub Token na seção abaixo antes de enviar listas.';
+        return;
+      }
+      if (!bruto) {
+        msg.className = 'msg err';
+        msg.textContent = 'Cole pelo menos um link de lista M3U ou Xtream acima.';
+        return;
+      }
+
+      const linhas = bruto.split(/[\r\n]+/).map(l => l.trim()).filter(l => l.startsWith('http://') || l.startsWith('https://'));
+      if (!linhas.length) {
+        msg.className = 'msg err';
+        msg.textContent = 'Nenhum link válido encontrado (precisa começar com http:// ou https://).';
+        return;
+      }
+
+      btn.disabled = true;
+      msg.className = 'msg info';
+      msg.textContent = `Enviando ${linhas.length} lista(s) para o robô testar e mesclar...`;
+
+      try {
+        const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/aovivo.yml/dispatches`, {
+          method: 'POST',
+          headers: { 'Authorization': `Bearer ${token}`, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ref: 'main', inputs: { novas_listas: linhas.join('\n') } })
+        });
+        if (r.status === 204) {
+          msg.className = 'msg ok';
+          msg.textContent = `Recebido! O robô está testando ${linhas.length} servidor(es), adicionando os ativos à lista mestre e ordenando por velocidade (1 a 2 min).`;
+          document.getElementById('inputNovasListas').value = '';
+          setTimeout(carregarTudo, 5000);
+        } else {
+          const d = await r.json().catch(() => ({}));
+          msg.className = 'msg err';
+          msg.textContent = `Erro (${r.status}): ${d.message || 'Verifique se o Token tem permissão Actions/Workflow.'}`;
+        }
+      } catch (e) {
+        msg.className = 'msg err';
+        msg.textContent = 'Falha de conexão com o GitHub.';
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    async function enviarComandoPJ(modo, novasListas, msgEl) {
+      const token = getToken();
+      const url = `https://api.github.com/repos/${REPO}/contents/data/comando_pj.json`;
+      const headers = {
+        'Authorization': `Bearer ${token}`,
+        'Accept': 'application/vnd.github+json',
+        'Content-Type': 'application/json'
+      };
+      let sha = undefined;
+      const rGet = await fetch(url, { headers });
+      if (rGet.ok) {
+        const cur = await rGet.json();
+        sha = cur.sha;
+      }
+      const payload = {
+        id: String(Date.now()),
+        modo,
+        novas_listas: novasListas || '',
+        solicitado_em: new Date().toISOString(),
+        status: 'pendente'
+      };
+      const bytes = new TextEncoder().encode(JSON.stringify(payload, null, 2));
+      let bin = '';
+      bytes.forEach(b => bin += String.fromCharCode(b));
+      const body = {
+        message: `Comando painel: ${modo} (PC Pai Joaquim)`,
+        content: btoa(bin),
+        branch: 'main'
+      };
+      if (sha) body.sha = sha;
+      const rPut = await fetch(url, { method: 'PUT', headers, body: JSON.stringify(body) });
+      if (rPut.ok) return true;
+      const d = await rPut.json().catch(() => ({}));
+      msgEl.className = 'msg err';
+      msgEl.textContent = `Erro (${rPut.status}): ${d.message || 'Verifique se o Token tem permissão Contents (Write).'}`;
+      return false;
+    }
+
+    async function acionarPC(modo) {
+      const token = getToken();
+      const msg = document.getElementById('msgDisparo');
+      if (!token) {
+        msg.className = 'msg err';
+        msg.textContent = 'Cole e salve seu GitHub Token abaixo antes de acionar o robô.';
+        return;
+      }
+      msg.className = 'msg info';
+      msg.textContent = 'Enviando comando para o computador de Pai Joaquim...';
+      try {
+        const ok = await enviarComandoPJ(modo, '', msg);
+        if (ok) {
+          msg.className = 'msg ok';
+          msg.textContent = 'Comando enviado! Em até 20 segundos o computador de Pai Joaquim inicia a atualização pelo IP local e envia para a nuvem.';
+          setTimeout(carregarTudo, 10000);
+        }
+      } catch (e) {
+        msg.className = 'msg err';
+        msg.textContent = 'Falha de conexão com o GitHub.';
+      }
+    }
+
+    async function disparar(workflow) {
+      const token = getToken();
+      const msg = document.getElementById('msgDisparo');
+      if (!token) {
+        msg.className = 'msg err';
+        msg.textContent = 'Cole e salve seu GitHub Token abaixo antes de disparar o robô.';
+        return;
+      }
+      msg.className = 'msg info';
+      msg.textContent = 'Enviando comando para o robô...';
+      try {
+        const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${workflow}/dispatches`, {
+          method: 'POST',
+          headers: {
+            'Authorization': `Bearer ${token}`,
+            'Accept': 'application/vnd.github+json',
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({ ref: 'main' })
+        });
+        if (r.status === 204) {
+          msg.className = 'msg ok';
+          msg.textContent = 'Robô iniciado! Em cerca de 1 a 2 minutos a lista estará atualizada.';
+          setTimeout(carregarRuns, 4000);
+        } else {
+          const d = await r.json().catch(() => ({}));
+          msg.className = 'msg err';
+          msg.textContent = `Erro (${r.status}): ${d.message || 'Verifique se o Token tem permissão workflow/actions.'}`;
+        }
+      } catch (e) {
+        msg.className = 'msg err';
+        msg.textContent = 'Falha de conexão com o GitHub.';
+      }
+    }
+
+    async function carregarContagens() {
+      const ts = Date.now();
+      try {
+        const [rc, ra, rv, re, rvod, rsl, rsv, rcmd] = await Promise.all([
+          fetch(`${BASE}/data/canais.json?t=${ts}`),
+          fetch(`${BASE}/data/restritos.json?t=${ts}`),
+          fetch(`${BASE}/versao.json?t=${ts}`),
+          fetch(`${BASE}/data/ultimo_envio_painel.json?t=${ts}`),
+          fetch(`${BASE}/vod/indice.txt?t=${ts}`),
+          fetch(`${BASE}/data/saude_links.json?t=${ts}`),
+          fetch(`${BASE}/data/saude_vod.json?t=${ts}`),
+          fetch(`${BASE}/data/comando_pj.json?t=${ts}`)
+        ]);
+        if (rcmd.ok) {
+          const cmd = await rcmd.json();
+          const boxPc = document.getElementById('statusPC');
+          const dt = new Date(cmd.executado_em || cmd.solicitado_em).toLocaleString('pt-BR');
+          const ic = cmd.status === 'concluido' ? '✅' : (cmd.status === 'erro' ? '❌' : '⏳');
+          boxPc.innerHTML = `<b>${ic} PC Pai Joaquim (${cmd.modo || 'aovivo'}):</b> ${cmd.status} • ${dt}`;
+          boxPc.style.display = 'block';
+        }
+        const alerta = document.getElementById('alertaLinks');
+        let avisos = [];
+        let temQueda = false;
+        if (rsl.ok) {
+          const sl = await rsl.json();
+          const caidos = sl.links_caidos || 0;
+          const ativos = sl.links_ativos || 0;
+          const rem = sl.canais_removidos || 0;
+          const f24 = sl.canais_24h_filtrados || 0;
+          const amostra = (sl.removidos_amostra || []).length
+            ? `<details style="margin-top:4px"><summary style="cursor:pointer;font-size:12px">Ver canais offline removidos (${rem})</summary><div style="font-size:11px;margin-top:4px;opacity:.9">${sl.removidos_amostra.join(' • ')}</div></details>`
+            : '';
+          const extra24 = f24 > 0 ? ` • ${f24} canal(is) 24h não-desenho bloqueados` : '';
+          if (caidos > 0 || rem > 0) {
+            avisos.push(`📺 <b>Ao Vivo (100% limpo):</b> ${ativos.toLocaleString('pt-BR')} links online • ${caidos.toLocaleString('pt-BR')} offline descartados${rem > 0 ? ` (${rem} canais sem sinal removidos)` : ''}${extra24}${amostra}`);
+          } else if (ativos > 0) {
+            avisos.push(`📺 <b>Ao Vivo:</b> ${ativos.toLocaleString('pt-BR')} links online (0 caídos)${extra24}`);
+          }
+        }
+        if (rsv.ok) {
+          const sv = await rsv.json();
+          const vCaidos = sv.servidores_caidos || 0;
+          const vAtivos = sv.servidores_ativos || 0;
+          if (vCaidos > 0) {
+            temQueda = true;
+            const listaHosts = (sv.hosts_caidos || []).length
+              ? `<details style="margin-top:4px"><summary style="cursor:pointer;font-size:12px">Ver servidores offline</summary><div style="font-size:11px;margin-top:4px;opacity:.9">${sv.hosts_caidos.join(', ')}</div></details>`
+              : '';
+            avisos.push(`🎬 <b>Filmes/Séries (VOD):</b> ${vCaidos} servidor(es) offline (${vAtivos} ativos)${listaHosts}`);
+          } else if (vAtivos > 0) {
+            avisos.push(`🎬 <b>Filmes/Séries (VOD):</b> ${vAtivos} servidor(es) online (0 offline)`);
+          }
+        }
+        if (avisos.length) {
+          alerta.className = temQueda ? 'msg err' : 'msg ok';
+          alerta.innerHTML = (temQueda ? '<b>⚠️ Aviso de links fora do ar:</b><br>' : '<b>✅ Saúde dos links:</b><br>') + avisos.join('<br>');
+        }
+        if (rc.ok) {
+          const c = await rc.json();
+          document.getElementById('qtdCanais').textContent = Array.isArray(c) ? c.length.toLocaleString('pt-BR') : '--';
+        }
+        if (ra.ok) {
+          const a = await ra.json();
+          document.getElementById('qtdAdultos').textContent = Array.isArray(a) ? a.length.toLocaleString('pt-BR') : '--';
+        }
+        if (rvod.ok) {
+          const txt = await rvod.text();
+          let totalF = 0, totalS = 0;
+          for (const linha of txt.split(/\r?\n/)) {
+            if (!linha || linha.startsWith('base:')) continue;
+            const p = linha.split('\t');
+            if (p.length >= 3) {
+              totalF += parseInt(p[1], 10) || 0;
+              totalS += parseInt(p[2], 10) || 0;
+            }
+          }
+          document.getElementById('qtdFilmes').textContent = totalF.toLocaleString('pt-BR');
+          document.getElementById('qtdSeries').textContent = totalS.toLocaleString('pt-BR');
+        }
+        if (rv.ok) {
+          const v = await rv.json();
+          const ver = v.versao || '4.0.1';
+          document.getElementById('versaoBadge').textContent = `v${ver}`;
+          document.getElementById('tituloApk').textContent = `Aplicativo Oficial: TV & Filmes (v${ver})`;
+        }
+        if (re.ok) {
+          const res = await re.json();
+          const box = document.getElementById('resumoEnvio');
+          const dt = res.data ? new Date(res.data).toLocaleString('pt-BR') : '';
+          const itens = (res.detalhes || []).map(item => {
+            const ic = item.status === 'adicionada' ? '✅' : (item.status === 'duplicada' ? 'ℹ️' : '❌');
+            return `<div>${ic} <b>${item.servidor}</b> — ${item.detalhe}</div>`;
+          }).join('');
+          box.innerHTML = `<div style="color:var(--sub);margin-bottom:4px"><b>Último envio pelo painel (${dt}):</b> ${res.adicionadas || 0} adicionada(s), ${res.rejeitadas || 0} offline</div>${itens}`;
+          box.style.display = 'block';
+        }
+      } catch (e) { }
+    }
+
+    async function carregarRuns() {
+      const container = document.getElementById('listaRuns');
+      try {
+        const headers = { 'Accept': 'application/vnd.github+json' };
+        if (getToken()) headers['Authorization'] = `Bearer ${getToken()}`;
+        const r = await fetch(`https://api.github.com/repos/${REPO}/actions/runs?per_page=5`, { headers });
+        const d = await r.json();
+        const runs = d.workflow_runs || [];
+        if (!runs.length) {
+          container.innerHTML = '<p class="hint">Nenhuma execução recente encontrada.</p>';
+          return;
+        }
+        document.getElementById('ultimaAtualizacao').textContent =
+          'Última execução: ' + new Date(runs[0].updated_at).toLocaleString('pt-BR');
+        container.innerHTML = runs.map(run => {
+          const st = run.status !== 'completed' ? 'run' : (run.conclusion === 'success' ? 'ok' : 'fail');
+          const label = run.status !== 'completed' ? 'Rodando...' : (run.conclusion === 'success' ? 'Sucesso' : run.conclusion);
+          const dt = new Date(run.created_at).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+          return `<div class="run"><span><span class="dot ${st}"></span>${run.name}</span><span style="color:var(--sub)">${dt} • ${label}</span></div>`;
+        }).join('');
+      } catch (e) {
+        container.innerHTML = '<p class="hint">Não foi possível consultar o histórico.</p>';
+      }
+    }
+
+    function carregarTudo() {
+      carregarContagens();
+      carregarRuns();
+    }
+
+    if (getToken()) document.getElementById('ghToken').value = getToken();
+    carregarTudo();
+  </script>
+</body>
+
+</html>

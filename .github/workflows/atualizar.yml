@@ -1,0 +1,42 @@
+name: Atualizar Filmes, Series e Animes (a cada 2 dias)
+
+on:
+  schedule:
+    # Uma vez a cada 2 dias, 06:00 UTC (03:00 de Brasilia)
+    - cron: '0 6 */2 * *'
+  workflow_dispatch:
+
+concurrency:
+  group: atualizar-lista
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Gerar lista completa
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python scripts/atualizar_lista.py
+
+      - name: Publicar atualizacoes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "Nenhuma alteracao."
+            exit 0
+          fi
+          git commit -m "Auto: atualizacao diaria da lista"
+          git pull --rebase -X ours origin main || true
+          git push origin main

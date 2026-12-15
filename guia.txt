@@ -1,0 +1,457 @@
+# guia.txt — tabelas do guia de programação TV & Filmes
+# Campos separados por TAB: [tipo]<TAB>[chave]<TAB>[valor]
+
+meuguia	A&E	MDO
+meuguia	AMC	MGM
+meuguia	AXN	AXN
+meuguia	Animal Planet	APL
+meuguia	Arte 1	BQ5
+meuguia	Band	BAN
+meuguia	Band News	NEW
+meuguia	Band Sports	BSP
+meuguia	Canal Brasil	CBR
+meuguia	Canal do Boi	BOI
+meuguia	Canção Nova	CNO
+meuguia	Cartoon Network	CAR
+meuguia	Cinemax	MNX
+meuguia	Combate	135
+meuguia	Discovery Channel	DIS
+meuguia	Discovery Home & Health	HEA
+meuguia	Discovery Kids	DIK
+meuguia	Discovery Science	DSC
+meuguia	Discovery Turbo	DTU
+meuguia	Discovery World	DIW
+meuguia	E!	EET
+meuguia	ESPN	ESP
+meuguia	ESPN 2	ES2
+meuguia	ESPN 3	ES3
+meuguia	ESPN 4	ES4
+meuguia	ESPN 5	ES5
+meuguia	Fish TV	FSH
+meuguia	GNT	GNT
+meuguia	Globo	GRD
+meuguia	Globo RJ	GRD
+meuguia	Globo SP	GRD
+meuguia	GloboNews	GLN
+meuguia	Gloob	GOB
+meuguia	Gloobinho	GBI
+meuguia	HBO	HBO
+meuguia	HBO Family	HFA
+meuguia	HBO Plus	HPL
+meuguia	HBO2	HB2
+meuguia	History	HIS
+meuguia	Megapix	MPX
+meuguia	Modo Viagem	MDO
+meuguia	Multishow	MSH
+meuguia	PlayTV	PLT
+meuguia	Premiere Clubes	121
+meuguia	RIT	RIT
+meuguia	Record	REC
+meuguia	Record News	RCN
+meuguia	Rede Vida	RDV
+meuguia	RedeTV	RTV
+meuguia	SBT	SBT
+meuguia	Sony Channel	SET
+meuguia	Space	SPA
+meuguia	SporTV	SPO
+meuguia	SporTV 2	SP2
+meuguia	SporTV 3	SP3
+meuguia	Studio Universal	HAL
+meuguia	TCM	TCM
+meuguia	TLC	TRV
+meuguia	TNT	TNT
+meuguia	TNT Séries	TBS
+meuguia	TV Aparecida	TAP
+meuguia	TV Brasil	TED
+meuguia	TV Cultura	CUL
+meuguia	TV Evangelizar	EVG
+meuguia	TV Gazeta	GAZ
+meuguia	TV Novo Tempo	NTM
+meuguia	TV Pai Eterno	PAI
+meuguia	Telecine Action	TC2
+meuguia	Telecine Cult	TC5
+meuguia	Telecine Fun	TC6
+meuguia	Telecine Pipoca	TC4
+meuguia	Telecine Premium	TC1
+meuguia	Telecine Touch	TC3
+meuguia	Universal TV	USA
+meuguia	Viva	VIV
+meuguia	Warner	WBT
+meuguia	canal brasil	CBR
+meuguia	canal-brasil	CBR
+meuguia	canal-off	OFF
+meuguia	modo viagem	MDO
+
+guiadetv	a e	ae
+guiadetv	adult swim	trutv
+guiadetv	ae	ae
+guiadetv	agro	agro
+guiadetv	agro mais	agro
+guiadetv	amc	amc
+guiadetv	animal planet	animal-planet
+guiadetv	arte 1	arte-1
+guiadetv	arte1	arte-1
+guiadetv	axn	axn
+guiadetv	band	band
+guiadetv	band campinas	band
+guiadetv	band curitiba	band
+guiadetv	band mg	band
+guiadetv	band news	bandnews
+guiadetv	band para	band
+guiadetv	band recife tv tribuna	band
+guiadetv	band rj	band-rj
+guiadetv	band rn	band
+guiadetv	band rs	band
+guiadetv	band sergipe	band
+guiadetv	band sp	band
+guiadetv	band sports	bandsports
+guiadetv	bandnews	bandnews
+guiadetv	bandsports	bandsports
+guiadetv	bbc world	bbc-world
+guiadetv	bbc world news	bbc-world
+guiadetv	bis	bis
+guiadetv	bloomberg	bloomberg
+guiadetv	box kids	box-kids
+guiadetv	box kids tv	box-kids
+guiadetv	canal agro	agro
+guiadetv	canal brasil	canal-brasil
+guiadetv	canal do boi	canal-do-boi
+guiadetv	canal educacao	canal-educacao
+guiadetv	canal futura	futura
+guiadetv	canal gov	canal-gov
+guiadetv	canal off	off
+guiadetv	canal rural	canal-rural
+guiadetv	canal uol	canal-uol
+guiadetv	canal viva	viva
+guiadetv	cancao nova	cancao-nova
+guiadetv	cartoon network	cartoon-network
+guiadetv	cartoonito	cartoonito
+guiadetv	cbr	canal-brasil
+guiadetv	cinemax	cinemax
+guiadetv	cnn brasil	cnn-brasil
+guiadetv	combate	combate
+guiadetv	cultura	tv-cultura
+guiadetv	curta	curta
+guiadetv	discovery channel	discovery-channel
+guiadetv	discovery h h	discovery-home-health
+guiadetv	discovery home health	discovery-home-health
+guiadetv	discovery id	investigacao-discovery
+guiadetv	discovery kids	discovery-kids
+guiadetv	discovery science	discovery-science
+guiadetv	discovery theater	discovery-theater
+guiadetv	discovery turbo	discovery-turbo
+guiadetv	discovery world	discovery-world
+guiadetv	e	e
+guiadetv	espn	espn
+guiadetv	espn 2	espn-2
+guiadetv	espn 3	espn-3
+guiadetv	espn 4	espn-4
+guiadetv	espn 5	espn-5
+guiadetv	espn 6	espn-6
+guiadetv	euronews	euronews
+guiadetv	fashion tv	fashion-tv
+guiadetv	film arts	film-arts
+guiadetv	food network	food-network
+guiadetv	fox news	fox-news
+guiadetv	futura	futura
+guiadetv	gazeta	tv-gazeta
+guiadetv	ge tv	ge-tv
+guiadetv	getv	ge-tv
+guiadetv	globo	globo-sp
+guiadetv	globo am	globo-sp
+guiadetv	globo ce	globo-sp
+guiadetv	globo df	globo-sp
+guiadetv	globo es	globo-sp
+guiadetv	globo go	globo-sp
+guiadetv	globo mg	globo-sp
+guiadetv	globo news	globo-news
+guiadetv	globo pb	globo-sp
+guiadetv	globo pe	globo-sp
+guiadetv	globo rio de janeiro	globo-rio-de-janeiro
+guiadetv	globo rj	globo-rio-de-janeiro
+guiadetv	globo rs	globo-sp
+guiadetv	globo sp	globo-sp
+guiadetv	globonews	globo-news
+guiadetv	globoplay novelas	viva
+guiadetv	gloob	gloob
+guiadetv	gloobinho	gloobinho
+guiadetv	gnt	gnt
+guiadetv	h2	history-2
+guiadetv	hbo	hbo
+guiadetv	hbo 2	hbo-2
+guiadetv	hbo family	hbo-family
+guiadetv	hbo mundi	hbo-mundi
+guiadetv	hbo plus	hbo-plus
+guiadetv	hbo pop	hbo-pop
+guiadetv	hbo signature	hbo-signature
+guiadetv	hbo xtreme	hbo-xtreme
+guiadetv	hbo2	hbo-2
+guiadetv	hgtv	hgtv
+guiadetv	history	history
+guiadetv	history 2	history-2
+guiadetv	history channel	history
+guiadetv	investigacao discovery	investigacao-discovery
+guiadetv	investigation discovery	investigacao-discovery
+guiadetv	jovem pan news	jovem-pan-news
+guiadetv	lifetime	lifetime
+guiadetv	lifetime movies	lifetime
+guiadetv	megapix	megapix
+guiadetv	multishow	multishow
+guiadetv	music box brazil	music-box-brazil
+guiadetv	n sports	nsports
+guiadetv	n sports jogo 1	nsports
+guiadetv	nsports	nsports
+guiadetv	off	off
+guiadetv	playtv	playtv
+guiadetv	premiere	premiere-fc
+guiadetv	premiere 2	premiere-2
+guiadetv	premiere 3	premiere-3
+guiadetv	premiere 4	premiere-4
+guiadetv	premiere 5	premiere-5
+guiadetv	premiere 6	premiere-6
+guiadetv	premiere 7	premiere-7
+guiadetv	premiere 8	premiere-fc
+guiadetv	premiere 9	premiere-fc
+guiadetv	premiere clubes	premiere-fc
+guiadetv	premiere fc	premiere-fc
+guiadetv	prime box brazil	prime-box-brazil
+guiadetv	ra tim bum	tv-ra-tim-bum
+guiadetv	record	record-tv
+guiadetv	record go	record-tv
+guiadetv	record internacional	record-tv
+guiadetv	record mg	record-tv
+guiadetv	record news	record-news
+guiadetv	record rj	record-tv
+guiadetv	record sp	record-tv
+guiadetv	record tv	record-tv
+guiadetv	recordtv	record-tv
+guiadetv	rede brasil	rede-brasil
+guiadetv	rede familia	rede-familia
+guiadetv	rede gospel	rede-gospel
+guiadetv	rede tv	rede-tv
+guiadetv	rede vida	rede-vida
+guiadetv	redetv	rede-tv
+guiadetv	sabor arte	sabor-arte
+guiadetv	sabor e arte	sabor-arte
+guiadetv	sbt	sbt
+guiadetv	sbt alterosa	sbt
+guiadetv	sbt ba	sbt
+guiadetv	sbt go	sbt
+guiadetv	sbt interior	sbt
+guiadetv	sbt londrina	sbt
+guiadetv	sbt maringa	sbt
+guiadetv	sbt mg	sbt
+guiadetv	sbt news	sbt-news
+guiadetv	sbt pi	sbt
+guiadetv	sbt pr	sbt
+guiadetv	sbt rio de janeiro	sbt-rio-de-janeiro
+guiadetv	sbt rj	sbt-rio-de-janeiro
+guiadetv	sbt sp	sbt
+guiadetv	sony	sony
+guiadetv	sony channel	sony
+guiadetv	sony movies	sony-movies
+guiadetv	space	space
+guiadetv	sportv	sportv
+guiadetv	sportv 2	sportv-2
+guiadetv	sportv 3	sportv-3
+guiadetv	sportv2	sportv-2
+guiadetv	sportv3	sportv-3
+guiadetv	sportynet	sportynet
+guiadetv	sportynet 01	sportynet
+guiadetv	sportynet 1	sportynet
+guiadetv	sportynet 2	sportynet
+guiadetv	sportynet 3	sportynet
+guiadetv	sportynet 4	sportynet
+guiadetv	studio universal	studio-universal
+guiadetv	syfy	syfy
+guiadetv	tcm	tcm
+guiadetv	telecine action	telecine-action
+guiadetv	telecine cult	telecine-cult
+guiadetv	telecine fun	telecine-fun
+guiadetv	telecine pipoca	telecine-pipoca
+guiadetv	telecine premium	telecine-premium
+guiadetv	telecine touch	telecine-touch
+guiadetv	terra viva	terra-viva
+guiadetv	tlc	tlc
+guiadetv	tnt	tnt
+guiadetv	tnt novelas	tnt-novelas
+guiadetv	tnt series	tnt-series
+guiadetv	tooncast	tooncast
+guiadetv	trace brazuca	trace-brazuca
+guiadetv	travel box brasil	travel-box-brasil
+guiadetv	travel box brazil	travel-box-brasil
+guiadetv	trutv	trutv
+guiadetv	tv aparecida	tv-aparecida
+guiadetv	tv assembleia	tv-camara
+guiadetv	tv brasil	tv-brasil
+guiadetv	tv brasil 2	canal-gov
+guiadetv	tv camara	tv-camara
+guiadetv	tv cultura	tv-cultura
+guiadetv	tv gazeta	tv-gazeta
+guiadetv	tv justica	tv-justica
+guiadetv	tv ra tim bum	tv-ra-tim-bum
+guiadetv	tv senado	tv-senado
+guiadetv	tve bahia	tv-brasil
+guiadetv	universal channel	universal-tv
+guiadetv	universal tv	universal-tv
+guiadetv	usa network	syfy
+guiadetv	viva	viva
+guiadetv	warner	warner
+guiadetv	warner channel	warner
+guiadetv	woohoo	woohoo
+guiadetv	x sports	xsports
+guiadetv	xsports	xsports
+
+alias	adult swim	trutv
+alias	amc	amc brasil
+alias	band	band sp
+alias	band amazonas	band
+alias	band bahia	band
+alias	band ceara	band
+alias	band es	band
+alias	band parana	band
+alias	band piaui	band
+alias	band tocantins gurupi	band
+alias	cnn brasil money	cnn brasil money hd br
+alias	discovery id	investigacao discovery
+alias	globo araxa mg	globo sp
+alias	globo bahia salvador	globo sp
+alias	globo eptv campinas	globo sp
+alias	globo eptv central sao carlos	globo sp
+alias	globo eptv ribeirao preto	globo sp
+alias	globo eptv sul de minas	globo sp
+alias	globo integracao divinopolis	globo sp
+alias	globo inter tv alto litoral	globo sp
+alias	globo inter tv cabugi natal	globo sp
+alias	globo inter tv costa branca rn	globo sp
+alias	globo inter tv dos vales	globo sp
+alias	globo inter tv serra mar	globo sp
+alias	globo mg inter tv grande minas	globo sp
+alias	globo nsc tv blumenau	globo sp
+alias	globo nsc tv centro oeste	globo sp
+alias	globo nsc tv chapeco	globo sp
+alias	globo nsc tv criciuma	globo sp
+alias	globo nsc tv florianopolis	globo sp
+alias	globo nsc tv joinville	globo sp
+alias	globo pe asa branca	globo sp
+alias	globo rbs tv bage	globo sp
+alias	globo rbs tv caxias do sul	globo sp
+alias	globo rbs tv cruz alta	globo sp
+alias	globo rbs tv erechim	globo sp
+alias	globo rbs tv passo fundo	globo sp
+alias	globo rbs tv pelotas	globo sp
+alias	globo rbs tv rio grande	globo sp
+alias	globo rbs tv santa maria	globo sp
+alias	globo rbs tv santa rosa	globo sp
+alias	globo rbs tv uruguaiana	globo sp
+alias	globo rede amazonica rio branco	globo sp
+alias	globo rede amazonica rondonia	globo sp
+alias	globo rede boa vista	globo sp
+alias	globo rede macapa	globo sp
+alias	globo rpc cascavel	globo sp
+alias	globo rpc curitiba	globo sp
+alias	globo rpc foz do iguacu	globo sp
+alias	globo rpc londrina	globo sp
+alias	globo rpc maringa	globo sp
+alias	globo rpc ponta grossa	globo sp
+alias	globo rpc tv paranavai	globo sp
+alias	globo tocantins gurupi	globo sp
+alias	globo tv anhanguera palmas	globo sp
+alias	globo tv cabo branco	globo sp
+alias	globo tv centro america cuiaba	globo sp
+alias	globo tv centro america sinop mt	globo sp
+alias	globo tv clube teresina	globo sp
+alias	globo tv diario mogi das cruzes	globo sp
+alias	globo tv fronteira presidente prudente	globo sp
+alias	globo tv gazeta alagoas	globo sp
+alias	globo tv gazeta es sul	globo sp
+alias	globo tv gazeta noroeste es	globo sp
+alias	globo tv integracao juiz de fora	globo sp
+alias	globo tv integracao uberaba	globo sp
+alias	globo tv integracao uberlandia	globo sp
+alias	globo tv liberal belem	globo sp
+alias	globo tv mirante cocais	globo sp
+alias	globo tv mirante imperatriz ma	globo sp
+alias	globo tv mirante sao luis	globo sp
+alias	globo tv morena ms	globo sp
+alias	globo tv oeste barreiras ba	globo sp
+alias	globo tv rio sul	globo sp
+alias	globo tv santa cruz	globo sp
+alias	globo tv sergipe aracaju	globo sp
+alias	globo tv subae	globo sp
+alias	globo tv tem bauru	globo sp
+alias	globo tv tem itapetininga	globo sp
+alias	globo tv tem sao jose do rio preto	globo sp
+alias	globo tv tem sorocaba	globo sp
+alias	globo tv tribuna santos	globo sp
+alias	globo tv vanguarda s j dos campos	globo sp
+alias	globo tv vanguarda taubate	globo sp
+alias	globo verdes mares cariri	globo sp
+alias	gnt	gnt hd
+alias	history	history channel
+alias	premiere mosaico	premiere
+alias	record ba itapoan	record
+alias	record bauru	record
+alias	record belem	record
+alias	record cabralia	record
+alias	record campinas	record
+alias	record campos dos goytacazes	record
+alias	record curitiba	record
+alias	record df	record
+alias	record es	record
+alias	record florianopolis	record
+alias	record interior sp	record
+alias	record litoral vale do parnaiba	record
+alias	record manaus	record
+alias	record maringa	record
+alias	record pajucara	record
+alias	record paranaiba de uberlandia	record
+alias	record recife	record
+alias	record ribeirao preto	record
+alias	record rio preto	record
+alias	record rs	record
+alias	record santos e vale	record
+alias	record sic tv rondonia	record
+alias	record sp	recordtv sp
+alias	record tv atalaia	record
+alias	record tv cidade ceara	record
+alias	record tv mt	record
+alias	record tv tropical rn	record
+alias	sbt	sbt sp
+alias	sbt amazonas	sbt
+alias	sbt brasilia	sbt
+alias	sbt central jau	sbt
+alias	sbt es	sbt
+alias	sbt mt	sbt
+alias	sbt para	sbt
+alias	sbt piaui	sbt
+alias	sbt rede massa	sbt
+alias	sbt ribeirao preto	sbt
+alias	sbt riberao preto	sbt
+alias	sbt rn	sbt
+alias	sbt rs	sbt
+alias	sbt sao luis maranhao	sbt
+alias	sbt scc	sbt
+alias	sbt serra dourada	sbt
+alias	sbt sorocaba	sbt
+alias	sbt tocantins	sbt
+alias	sbt tv alterosa mg	sbt
+alias	sbt tv aratu bahia	sbt
+alias	sbt tv difusora caxias	sbt
+alias	sbt tv jangadeiro ceara	sbt
+alias	sbt tv jornal recife	sbt
+alias	sbt tv ponta verde alagoas	sbt
+alias	sbt vtv campinas e santos	sbt
+alias	sony channel	sony
+alias	sportv 2	sportv2
+alias	sportv 3	sportv3
+alias	tnt novelas	tnt novelas br
+alias	trace brazuca	trace brasil hd br
+alias	universal premiere	universal premiere hd br
+alias	universal reality	universal reality br
+alias	warner	warner channel
+
+feed	-	https://iptv-epg.org/files/epg-br.xml
+feed	-	https://www.open-epg.com/files/brazil3.xml
+
+pluto	-	https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml

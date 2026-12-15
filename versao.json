@@ -1,0 +1,14 @@
+{
+  "tag": "v4.3.1",
+  "versao": "4.3.1",
+  "codigo": 40301,
+  "data": "2026-12-13",
+  "notas": "TV & Filmes v4.3.1: Canais ao vivo de addons Stremio na lista Ao vivo, fileira visual de Coleções (Marvel, DC, Star Wars, Pixar, Netflix, temas) e barra rápida 'Filtrar o acervo' no topo do On Demand, novo filtro Origem (acervo principal, cada lista M3U e cada addon), filtros da grade mais rápidos sem travar o controle e modo leve automático para TV Box de 2 GB ao abrir o Guia de Programação.",
+  "arquivos": {
+    "tvbox": {
+      "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk",
+      "bytes": 4073701,
+      "sha256": "ff3668a1357dc38f6288c37d6bd45a448549c4b0571d67708c7b5db021a2f4ad"
+    }
+  }
+}
