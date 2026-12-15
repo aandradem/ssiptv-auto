@@ -1,14 +1,14 @@
 {
-  "data": "2026-12-15T15:56:24.664397+00:00",
+  "data": "2026-12-15T16:01:16.287535+00:00",
   "testadas": 1,
   "adicionadas": 0,
-  "duplicadas": 0,
-  "rejeitadas": 1,
+  "duplicadas": 1,
+  "rejeitadas": 0,
   "detalhes": [
     {
-      "servidor": "http://aponteiecair.lat:80/get.php",
-      "status": "offline",
-      "detalhe": "API Xtream falhou (URLError) | Fallback M3U: Servidor inacessível (URLError)"
+      "servidor": "http://4t75eg.cloud/get.php",
+      "status": "duplicada",
+      "detalhe": "Já está na lista mestre"
     }
   ]
 }
