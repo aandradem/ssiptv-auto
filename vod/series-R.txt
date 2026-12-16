@@ -52,6 +52,7 @@ Rainhas do Reino Animal	2024	0	7
 Raio Negro	2018	0	58
 Raio X Guerra do Ira		0	2
 Raio-X: Guerra do Irã	2026	0	2
+Raised by Demons Panda Li		0	18
 Raised by Wolves		0	18
 Raising Hope		0	88
 Raízes		0	8
@@ -97,24 +98,25 @@ Reação Nuclear		0	4
 Reacao - Reaksiyon		0	13
 Reacher	2022	0	32
 Real Madrid Ate o Fim		0	3
-Real Time with Bill Maher		0	8
+Real Time with Bill Maher		1	8
 Realeza		1	8
 Realeza	2025	1	8
 Reality Z		1	10
 Rearrange		1	10
 Rebel		1	10
-Rebelde		1	440
+Rebelde		1	665
 Rebelde [46154]		1	474
 Rebelde	2022	1	6
 Rebelde Brasil		1	405
 Rebelde (Globoplay)		1	215
 Rebelião		1	6
+Rebelião	2026	1	6
 Reboot		1	8
 ReBoot	1994	1	8
 Reboot	2022	1	8
 Reborn		1	219
 Reborn as a Cat		1	36
-Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!		1	10
+Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!		1	11
 Reborn to Master the Blade: From Hero-King to Extraordinary Squire		1	12
 Rebus		1	6
 Receita da Boa		1	6
@@ -125,7 +127,7 @@ Receiver		1	8
 Reckoning	2024	1	10
 Recomeço		1	8
 Recomeço em Família		1	6
-Recommendations from Mr. Iwamoto (2026)		1	12
+Recommendations from Mr. Iwamoto	2026	1	12
 Record of Grancrest War		1	24
 Record of Ragnarok	2021	1	42
 Recorder To Randoseru		1	38
@@ -196,11 +198,11 @@ Reinício		1	3
 Reino	2025	1	12
 Reino Animal	2016	1	75
 Reino da Conquista		1	16
-Reino Selvagem		1	6
-Reinos de Fogo		1	14
+Reino Selvagem		2	6
+Reinos de Fogo		2	14
 Reinos Ocultos da África		2	6
 Reis		2	377
-Reis	2022	2	294
+Reis	2022	2	395
 Reis de Joanesburgo		2	21
 Reis do Crime		2	4
 Relatos do Front A Outra Face do Cartao Postal		2	4
@@ -218,8 +220,8 @@ Ren Yu	2026	2	17
 Renai Flops		2	12
 Renascendo Como Novato		2	12
 Renascendo Rico		2	16
-Renascer		2	216
-Renascer	2024	2	100
+Renascer		2	217
+Renascer	2024	2	216
 Renascido para o Asfalto		2	8
 Renascimento	2026	2	29
 Renegade Immortal	2023	2	24
@@ -296,10 +298,10 @@ RFDS: Royal Flying Doctor Service	2021	2	11
 Rhythm Flow France		2	8
 Rhythm Flow Italy		2	24
 Riacho Doce		2	40
-Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School		2	12
-Rick and Morty The Anime		2	10
+Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School		3	12
+Rick and Morty The Anime		3	10
 Rick e Morty		3	91
-Rick e Morty	2013	3	29
+Rick e Morty	2013	3	78
 Rick e Morty/Rick and Morty	2013	3	91
 Ricos		3	6
 Ricos	2022	3	6
@@ -394,10 +396,11 @@ Românticos Anônimos		3	8
 Românticos Anônimos	2025	3	8
 Romário, O Cara	2024	3	6
 Romelia War Chronicle		3	11
+Romeo x Julieta		3	24
 Romina Poderosa		3	65
-Romulus	2020	3	10
-Ron Kamonohashi's Forbidden Deductions		3	36
-Ron Kamonohashis Forbidden Deductions		3	26
+Romulus	2020	4	10
+Ron Kamonohashi's Forbidden Deductions		4	36
+Ron Kamonohashis Forbidden Deductions		4	26
 Ronaldinho Gaúcho	2026	4	3
 Rooftop Prince		4	20
 Rookie Blue		4	74
@@ -495,4 +498,4 @@ Ruzgarlı Tepe		4	100
 RWBY		4	116
 RWBY: Ice Queendom		4	12
 Ryukendo		4	53
-The Responder		4	10
+The Responder		5	10

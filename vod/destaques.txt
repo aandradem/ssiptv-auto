@@ -1,169 +1,169 @@
 # Fileiras da tela inicial. Geradas por gerar_destaques.py — não editar à mão.
 capa: https://image.tmdb.org/t/p/w342
 fila	Em alta
-f	Cara-de-Barro (2026)	C	2026	/fkZHzhSdw7Du19Uju2pHgTVUAJB.jpg
-f	O Bosque Selvagem (2026)	O	2026	/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg
-f	Como Roubar um Banco (2026)	C	2026	/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg
-f	Dia Ruim (2026)	D	2026	/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg
-f	Missão Resgate de Natal (2026)	M	2026	/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg
-f	A Odisseia (2026)	A	2026	/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg
-f	Homem-Aranha Um Novo Dia	H		/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg
-f	Em Nome de Outro (2026)	E	2026	/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg
-f	Klara e o Sol (2026)	K	2026	/8wRXqNTdKx2pkbijp35liBQ50Ml.jpg
-f	A Galerista	A		/1vX2Eb8v6uRRWuXokg5vCNIkl5a.jpg
-f	Tipo Irmãs (2026)	T	2026	/fLOzL7A81v6V0BKWXXjfeT1ehkw.jpg
-f	Jogos Vorazes: Amanhecer na Colheita (2026)	J	2026	/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg
-f	Permafrost (2026)	P	2026	/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg
-f	Tudo Pode Ser Visto	T		/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg
-f	Resident Evil (2026)	R	2026	/bvBTdNaWVPrHKjyPFnsigZJsKdD.jpg
-f	A Queda 2: No Limite (2026)	A	2026	/xtxEvJACNnbz3WYmJ5mYT1a0KGk.jpg
-f	A Bola Preta	A		/kTI5tOaiirNjusWIagVhIeiXuw3.jpg
-f	Godzilla Minus Zero (2026)	G	2026	/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg
-f	Hope: O Primeiro Impacto (2026)	H	2026	/yfWe8Vaac8b8f9dagmzBWOroUcg.jpg
-f	Obsessão (2026)	O	2026	/k8o9SAPxgSxmMCVhEdwSx3ctmd9.jpg
-f	Dentro da Baleia (2026)	D	2026	/66fDoNVCtPrP6jIqMpV1sUEcciw.jpg
-f	Noite Ainda Mais Infeliz	N		/e2olETeXHDasOr30feVU7JCxFJN.jpg
-f	Amor Possível	A		/4Pbzvtg7L0Rj37jVG4I1IOTdghL.jpg
 f	Eu Sou o Rocky	E		/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg
-f	Enfeitiçadas: Bem-vindos a Hexe	E		/lhDdE2Uvis4Khtr1o366cAbnb57.jpg
-f	Da Magia à Sedução: Feitiço de Amor (2026)	D	2026	/6xb6fv7MluhncJkNU6VtUWCBz3S.jpg
-f	The Invite	T		/yXLx87GoPrM1ofZyIdFJOaqCjKP.jpg
-f	Devoradores de Estrelas (2026)	D	2026	/2i8uru7rlbHKaoIbC2V4FZLT7uW.jpg
-f	Razão e Sensibilidade	R		/4VHCMXDUfmvvHJ2ruwP59dZrgcW.jpg
-f	Breeder	B		/ucLqqVgNsB0rym9OYgkX5vfGfWb.jpg
-f	Backrooms: Um Não-Lugar (2026)	B	2026	/3Rd8YUpupcJh0jxjqLn79UHb2in.jpg
-f	O Diário de um Banana no Natal: Apertem os Cintos (2026)	O	2026	/zM8pysNWkKeVi2ePEjYxApLRCJA.jpg
-f	Primetime	P		/lmrulvLbmaejTix1YaMxo1oGhH1.jpg
-f	O Outro Lado das Redes (2026)	O	2026	/51AEphEZ5JXaV0FL5PGITjLQE0m.jpg
-f	Capitão América: Admirável Mundo Novo (2025)	C	2025	/5nbSgP8f5LMCI0PwVRRaHJaUmR3.jpg
-f	Quarteto Fantástico: Primeiros Passos (2025)	Q	2025	/8F2vIxWycANHW763lnx2hJVtjDC.jpg
-f	I Love Boosters	I		/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg
+f	Dia Ruim (2026)	D	2026	/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg
+f	Homem-Aranha Um Novo Dia	H		/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg
+f	Em Nome de Outro (2026)	E	2026	/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg
+f	O Bosque Selvagem (2026)	O	2026	/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg
+f	Cara-de-Barro (2026)	C	2026	/dqvHs2YXks989ScXvsngbqAeBHX.jpg
+f	A Odisseia (2026)	A	2026	/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg
+f	Como Roubar um Banco (2026)	C	2026	/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg
+f	Hershey	H		/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg
+f	Batman: A Queda do Morcego - Parte 2	B		/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg
+f	Resident Evil (2026)	R	2026	/AvyELIxZaRnctGLp1rOqbNbXxP8.jpg
+f	Digger	D		/2qelG58fO3tOSPrDVzOW8hfxY3V.jpg
+f	Permafrost (2026)	P	2026	/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg
+f	Tudo Pode Ser Visto	T		/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg
+f	Missão Resgate de Natal (2026)	M	2026	/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg
+f	Dentro da Baleia (2026)	D	2026	/66fDoNVCtPrP6jIqMpV1sUEcciw.jpg
+f	Obsessão (2026)	O	2026	/k8o9SAPxgSxmMCVhEdwSx3ctmd9.jpg
+f	Godzilla Minus Zero (2026)	G	2026	/s2A0cWaNVhF1K7CWPFrdTasWirH.jpg
+f	A Bola Preta	A		/kTI5tOaiirNjusWIagVhIeiXuw3.jpg
 f	Ebenezer e os Fantasmas do Natal (2026)	E	2026	/7MBeM27NNcCYUszjTNYJUycPDhV.jpg
-f	Correndo para o Natal (2026)	C	2026	/38xHqU2bKbsXs0KD8bXtrDFpc8n.jpg
-f	Minha Namorada Feminista e Doida	M		/2at1xfOiX5MlthMrPXITqCZeP2W.jpg
+f	Hope: O Primeiro Impacto (2026)	H	2026	/yfWe8Vaac8b8f9dagmzBWOroUcg.jpg
+f	Toy Story 5 (2026)	T	2026	/jTN1hdfP88Km63waezqIN1uUqT3.jpg
+f	Pressão (2026)	P	2026	/jlio7zxQ3Z3QhXHGHVAQZCjLNG0.jpg
+f	Enfeitiçadas: Bem-vindos a Hexe	E		/lhDdE2Uvis4Khtr1o366cAbnb57.jpg
+f	O Convite (2026)	O	2026	/yXLx87GoPrM1ofZyIdFJOaqCjKP.jpg
+f	O Diário de um Banana no Natal: Apertem os Cintos (2026)	O	2026	/zM8pysNWkKeVi2ePEjYxApLRCJA.jpg
+f	Devoradores de Estrelas (2026)	D	2026	/2i8uru7rlbHKaoIbC2V4FZLT7uW.jpg
+f	NAZA	N		/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg
+f	A Ilha Esquecida (2026)	A	2026	/7OTbIk4TwYzpvf1GbOGXAFafxiz.jpg
+f	Wicker	W		/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg
+f	Your Mother Your Mother Your Mother	Y		/avrOrnSFpFyJXCeH2YSrmiYbPaP.jpg
+f	Virtuosas (2026)	V	2026	/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg
+f	Protocolo de Extermínio	P		/S8yJg9VlcDRB55CFIBAF7V2lZ3.jpg
+f	Amor Possível	A		/4Pbzvtg7L0Rj37jVG4I1IOTdghL.jpg
+f	Capitão América: Admirável Mundo Novo (2025)	C	2025	/5nbSgP8f5LMCI0PwVRRaHJaUmR3.jpg
+f	O Pequeno Guerreiro (2026)	O	2026	/79VKzdDYRCvfZWNAEYBoPxeEHm6.jpg
+f	Sing: Holiday Dance-Off (2026)	S	2026	/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg
+f	Backrooms: Um Não-Lugar (2026)	B	2026	/3Rd8YUpupcJh0jxjqLn79UHb2in.jpg
+f	A Morte do Demônio: Em Chamas (2026)	A	2026	/otNvEdwTLDTWDSnfsliv1LmlrWs.jpg
+f	Um Sonho de Férias	U		/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg
 fila	Séries em alta
-s	O Espetáculo Vai Começar	O		/s1GE1D1xccQMhPVfhlCP87CbuQa.jpg
 s	Signal	S		/xURGDl0GdHVdoKbxwh3HmZKPilR.jpg
-s	O Senhor dos Anéis: Os Anéis de Poder	O	2022	/8FPCnfOftiLTHg5wnJxVdtlF8EN.jpg
-s	Joia Sagrada	J		/bDQVBOWSUUXcweSQhCPmWM97xtB.jpg
-s	Tulsa King	T	2022	/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg
-s	O Assassinato de JonBenét Ramsey	O		/rFcjOMqDKumxow33dXVsV79wQVf.jpg
-s	Percy Jackson e os Olimpianos	P	2023	/i30zp0HtZ7FicUn065xrhnYKN90.jpg
-s	Origem	O	2022	/eK9ZDIq7gPFRJ0GGaWvgrXLZgXX.jpg
+s	O Espetáculo Vai Começar	O		/s1GE1D1xccQMhPVfhlCP87CbuQa.jpg
 s	Dexter: Ressurreição	D	2025	/wnQ99OpwyVUxRZbfeqhNE1aab6h.jpg
+s	Tulsa King	T	2022	/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg
+s	Only Murders in the Building	O		/cpwpCgSadr6BFSyY7PGs74PbiV9.jpg
+s	C. B. Strike	C		/jDGxGHw7P9pLgBYowyTPzCih6lv.jpg
+s	O Assassinato de JonBenét Ramsey	O		/rFcjOMqDKumxow33dXVsV79wQVf.jpg
+s	Origem	O		/eK9ZDIq7gPFRJ0GGaWvgrXLZgXX.jpg
+s	Percy Jackson e os Olimpianos	P	2023	/i30zp0HtZ7FicUn065xrhnYKN90.jpg
+s	Rauls	R		/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg
 s	Maxton Hall - O mundo entre nós	M	2024	/vTZ7BZfySG7yL05q6mLKnrkz0YM.jpg
-s	Presente	P		/dGrbl1IeozpIZxCFyX7szPsN95s.jpg
-s	Only Murders in the Building	O	2021	/cpwpCgSadr6BFSyY7PGs74PbiV9.jpg
-s	Rauls	R	2026	/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg
 s	VisionQuest	V	2026	/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg
-s	O Corpo	O	2026	/iHG87S3P8409qOFtYA616BiNLPj.jpg
-s	Dragon Ball Super: Beerus	D	2026	/w5ai45092PIlV1Vbt7kswry2C03.jpg
-s	Diários de uma Apotecária	D	2023	/t8fC3K3XnwE6Iso6b1bi5Fdo93n.jpg
-s	Bleach	B	2004	/dx28DE7EgLy0FatOvnaUg0k9j92.jpg
-s	As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World	A		/yF9t1erLr7qZu17cTiXggyUcS3R.jpg
-s	JoJo's Bizarre Adventure	J	2012	/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg
-s	Strike	S		/jDGxGHw7P9pLgBYowyTPzCih6lv.jpg
+s	Joia Sagrada	J		/bDQVBOWSUUXcweSQhCPmWM97xtB.jpg
 s	Terra da Máfia	T	2025	/jM7bH9b9QT22PtkTyHzxbXx4lDI.jpg
-s	A Hora do Diabo	A	2022	/qFHKmswojrg4PmZOAgJ1oqVnrWS.jpg
-s	Lupin	L	2021	/sOUWRai0215iUSMackrZx3Y1j05.jpg
 s	Overgeared	O	2026	/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg
-s	Bad Monkey	B	2024	/aUayfOi4dlABgsmBfND0oi2IIDc.jpg
-s	Noturno	N	2026	/lVoPRl5RXH2U7XJUQJnl3z0au89.jpg
-s	Black Clover	B	2017	/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg
+s	Bleach	B	2004	/dx28DE7EgLy0FatOvnaUg0k9j92.jpg
+s	Diários de uma Apotecária	D	2023	/t8fC3K3XnwE6Iso6b1bi5Fdo93n.jpg
+s	Trinity	T		/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg
 s	Yellowjackets	Y	2021	/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg
+s	Black Clover	B	2017	/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg
+s	A Idade Dourada	A	2022	/9o2AsYUGahwHFrler8NGEwFBiBj.jpg
+s	Marshals: Uma História de Yellowstone	M	2026	/kqzWUZKQYomcJhXA5mDcaZFTWiG.jpg
+s	Bad Monkey	B	2024	/aUayfOi4dlABgsmBfND0oi2IIDc.jpg
+s	Crystal Lake	C	2026	/gaq4lJRMkQmlhVtEwdKVT4RjfdE.jpg
+s	O Senhor dos Anéis: Os Anéis de Poder	O	2022	/8FPCnfOftiLTHg5wnJxVdtlF8EN.jpg
 s	The Chosen: Os Escolhidos	T	2019	/9lL4etMuaZnqlSzkf0zEm3gbvlR.jpg
+s	A Casa do Dragão	A	2022	/oKJDm4QCKbp6mR4FnxXrFlPJP8Y.jpg
+s	Ranma1/2	R	2024	/2xhhNHGVeNzUSqHU8etqTsu30Fg.jpg
+s	Dragon Ball Super: Beerus	D	2026	/w5ai45092PIlV1Vbt7kswry2C03.jpg
+s	As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World	A		/yF9t1erLr7qZu17cTiXggyUcS3R.jpg
+s	The Pitt	T	2025	/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg
 s	Os Simpsons	O	1989	/1jGPgDDcmg3Xgs3WO8sfYfbnFoA.jpg
+s	A Hora do Diabo	A	2022	/qFHKmswojrg4PmZOAgJ1oqVnrWS.jpg
+s	Stranger Things	S		/twfKp60THrcOIep9sjHODOOfO8d.jpg
+s	Lupin	L	2021	/sOUWRai0215iUSMackrZx3Y1j05.jpg
+s	Sweetpea	S		/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg
 s	Scrubs	S		/vYmEEiuYU3O1BmlHhJwnNEOOTxn.jpg
-s	Fantasmas	F	2021	/plHXxDancifffCR249yhkfoqteZ.jpg
-s	A Wild Last Boss Appeared	A		/uLkimDmIWb4VdgFUuiMlS8wGi5S.jpg
-s	Detetive Conan	D		/gW14n6xxONXrya8CIDhRe5Ada7U.jpg
-s	Fool Night	F		/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg
-s	Stranger Things	S	2016	/twfKp60THrcOIep9sjHODOOfO8d.jpg
-s	Nove às Seis	N	2026	/wRKzSp3u0SWqs4dihRttb8rJ1FW.jpg
+s	The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life	T		/lEUUMZ8zylAPP797UMugdYjuxRP.jpg
+s	Afinal, Quem é Hamish?	A		/5NDWKDVLBdOBnWGSY8WMa3fFifE.jpg
 s	Pride and Prejudice	P		/uKYeTJYLlIzGsk7ajKQ3c5vGPdl.jpg
-s	South Park	S	1997	/ojwZ7dO7CUVUjbUDW81XaBjqy6h.jpg
 fila	Lançamentos de 2026
-f	Cara-de-Barro (2026)	C	2026	/fkZHzhSdw7Du19Uju2pHgTVUAJB.jpg
+f	Cara-de-Barro (2026)	C	2026	/dqvHs2YXks989ScXvsngbqAeBHX.jpg
 f	A Odisseia (2026)	A	2026	/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg
 f	Homem-Aranha Um Novo Dia	H		/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg
-f	Jogos Vorazes: Amanhecer na Colheita (2026)	J	2026	/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg
 f	Dia Ruim (2026)	D	2026	/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg
+f	Jogos Vorazes: Amanhecer na Colheita (2026)	J	2026	/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg
+f	O Bosque Selvagem (2026)	O	2026	/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg
 f	Como Roubar um Banco (2026)	C	2026	/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg
 f	Missão Resgate de Natal (2026)	M	2026	/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg
-f	O Bosque Selvagem (2026)	O	2026	/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg
-f	Tudo Pode Ser Visto	T		/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg
 f	Em Nome de Outro (2026)	E	2026	/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg
+f	Tudo Pode Ser Visto	T		/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg
+f	Resident Evil (2026)	R	2026	/AvyELIxZaRnctGLp1rOqbNbXxP8.jpg
 f	Devoradores de Estrelas (2026)	D	2026	/2i8uru7rlbHKaoIbC2V4FZLT7uW.jpg
-f	Resident Evil (2026)	R	2026	/bvBTdNaWVPrHKjyPFnsigZJsKdD.jpg
-f	Dentro da Baleia (2026)	D	2026	/66fDoNVCtPrP6jIqMpV1sUEcciw.jpg
-f	A Galerista	A		/1vX2Eb8v6uRRWuXokg5vCNIkl5a.jpg
 f	Obsessão (2026)	O	2026	/k8o9SAPxgSxmMCVhEdwSx3ctmd9.jpg
+f	Batman: A Queda do Morcego - Parte 2	B		/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg
 f	Hope: O Primeiro Impacto (2026)	H	2026	/yfWe8Vaac8b8f9dagmzBWOroUcg.jpg
+f	Permafrost (2026)	P	2026	/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg
 f	Enfeitiçadas: Bem-vindos a Hexe	E		/lhDdE2Uvis4Khtr1o366cAbnb57.jpg
+f	Godzilla Minus Zero (2026)	G	2026	/s2A0cWaNVhF1K7CWPFrdTasWirH.jpg
+f	Dentro da Baleia (2026)	D	2026	/66fDoNVCtPrP6jIqMpV1sUEcciw.jpg
 f	Klara e o Sol (2026)	K	2026	/8wRXqNTdKx2pkbijp35liBQ50Ml.jpg
-f	Permafrost (2026)	P	2026	/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg
 f	Tipo Irmãs (2026)	T	2026	/fLOzL7A81v6V0BKWXXjfeT1ehkw.jpg
-f	Godzilla Minus Zero (2026)	G	2026	/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg
 f	Ebenezer e os Fantasmas do Natal (2026)	E	2026	/7MBeM27NNcCYUszjTNYJUycPDhV.jpg
-f	A Bola Preta	A		/kTI5tOaiirNjusWIagVhIeiXuw3.jpg
+f	Digger	D		/2qelG58fO3tOSPrDVzOW8hfxY3V.jpg
 f	Other Mommy	O		/hiuBB4ZqGbL7uihdVPUahFtg7Zr.jpg
-f	Noite Ainda Mais Infeliz	N		/e2olETeXHDasOr30feVU7JCxFJN.jpg
+f	A Bola Preta	A		/kTI5tOaiirNjusWIagVhIeiXuw3.jpg
 f	Toy Story 5 (2026)	T	2026	/jTN1hdfP88Km63waezqIN1uUqT3.jpg
-f	O Fim da Rua (2026)	O	2026	/aqEPRht1pZR653rmU7eHyk8wSNP.jpg
-f	Protegendo Estrelas (2026)	P	2026	/lcjabMgrRfWGs81vq9vGK0tERDo.jpg
-f	Wicker	W		/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg
+f	Noite Ainda Mais Infeliz	N		/e2olETeXHDasOr30feVU7JCxFJN.jpg
 f	Backrooms: Um Não-Lugar (2026)	B	2026	/3Rd8YUpupcJh0jxjqLn79UHb2in.jpg
+f	O Fim da Rua (2026)	O	2026	/aqEPRht1pZR653rmU7eHyk8wSNP.jpg
 f	Avatar Aang: O Último Mestre do Ar (2026)	A	2026	/tiUtJXN4OZaK2PQM0q8mbbBgKS4.jpg
-f	O Pequeno Guerreiro (2026)	O	2026	/79VKzdDYRCvfZWNAEYBoPxeEHm6.jpg
-f	Dia D (2026)	D	2026	/pmff1wjKrgJi92PPr346lAifzlg.jpg
 f	Código: Vingança (2026)	C	2026	/gVZgjKIsXZOT3cNZm5PJZBtQRaG.jpg
+f	Wicker	W		/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg
+f	Dia D (2026)	D	2026	/pmff1wjKrgJi92PPr346lAifzlg.jpg
 f	Michael (2026)	M	2026	/gKWVxVJ5Q0JcQKj2Z8Hu5Qwo7s2.jpg
-f	Breeder	B		/ucLqqVgNsB0rym9OYgkX5vfGfWb.jpg
 f	Batman: A Queda do Morcego - Parte 1 (2026)	B	2026	/kOeLi6uIhAlWchS7ZkgDwWSavYT.jpg
-f	Um Sonho de Férias	U		/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg
-f	The Invite	T		/yXLx87GoPrM1ofZyIdFJOaqCjKP.jpg
+f	A Queda 2: No Limite (2026)	A	2026	/xtxEvJACNnbz3WYmJ5mYT1a0KGk.jpg
+f	O Criadouro (2026)	O	2026	/ucLqqVgNsB0rym9OYgkX5vfGfWb.jpg
+f	O Pequeno Guerreiro (2026)	O	2026	/79VKzdDYRCvfZWNAEYBoPxeEHm6.jpg
 f	A Dog's Perfect Christmas	A		/2YhgEEGYOQfl3CzoRcYys8b6JxH.jpg
+f	Um Sonho de Férias	U		/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg
 fila	Séries novas de 2026
-s	Marshals: Uma História de Yellowstone	M	2026	/kqzWUZKQYomcJhXA5mDcaZFTWiG.jpg
 s	Cabo do Medo	C	2026	/2gi4vszQOpVsB33FDgt000VIQMo.jpg
-s	Hana-Kimi	H	2026	/4BoA0q0oh1FJiRe9PlZCxlqX26T.jpg
 s	A Vingança de Yunchu	A		/kdUDKVVInYbFEeYv5a52U8Ib1A0.jpg
-s	O Corpo	O	2026	/iHG87S3P8409qOFtYA616BiNLPj.jpg
+s	Marshals: Uma História de Yellowstone	M	2026	/kqzWUZKQYomcJhXA5mDcaZFTWiG.jpg
 s	O Espetáculo Vai Começar	O		/s1GE1D1xccQMhPVfhlCP87CbuQa.jpg
-s	Noturno	N	2026	/lVoPRl5RXH2U7XJUQJnl3z0au89.jpg
+s	A Madrasta	A		/sw44pwJl7K2j7ZI2kmLnVJzOM1M.jpg
+s	Rauls	R		/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg
+s	Hana-Kimi	H	2026	/4BoA0q0oh1FJiRe9PlZCxlqX26T.jpg
 s	Fool Night	F		/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg
-s	I Want to Love You Till Your Dying Day	I	2026	/73DZoZWswGICwZ8G287avfBUeYj.jpg
+s	Rio Sem Retorno	R		/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg
 s	VisionQuest	V	2026	/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg
 s	Joia Sagrada	J		/bDQVBOWSUUXcweSQhCPmWM97xtB.jpg
-s	Trinity	T		/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg
-s	Rauls	R	2026	/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg
-s	A Imperatriz Se Casou Novamente	A	2026	/lzS8kJgL5pNlX25iVVjafhvQGBy.jpg
+s	I Want to Love You Till Your Dying Day	I	2026	/73DZoZWswGICwZ8G287avfBUeYj.jpg
 s	O Assassinato de JonBenét Ramsey	O		/rFcjOMqDKumxow33dXVsV79wQVf.jpg
+s	Trinity	T		/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg
+s	A Imperatriz Se Casou Novamente	A		/lzS8kJgL5pNlX25iVVjafhvQGBy.jpg
 s	Off Campus: Amores Improváveis	O	2026	/iQ1WbmoC08ql4qRZkfUD2LlzNOL.jpg
-s	Scrubs	S		/vYmEEiuYU3O1BmlHhJwnNEOOTxn.jpg
-s	A Nobreza do Amor	A	2026	/eKWeDBBVlFTeBjCJKr9Dc7A1OGz.jpg
-s	Parede de Gelo	P	2026	/d03KBIFklbUjz3aHP77dqo9iagN.jpg
-s	Pride and Prejudice	P		/uKYeTJYLlIzGsk7ajKQ3c5vGPdl.jpg
-s	O Cavaleiro dos Sete Reinos	O	2026	/whIZtYminSyVOwjxhjxYcOaCuBg.jpg
+s	Overgeared	O	2026	/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg
+s	Aprendendo a Lição	A		/oXjXhXUzwlRevYcFapt1Q2R9WRF.jpg
 s	Fool in love	F		/qQgFY9HNKC1nuBLQB7frqb7jjx7.jpg
-s	Aprendendo a Lição	A	2026	/oXjXhXUzwlRevYcFapt1Q2R9WRF.jpg
-s	Campus Drivers	C	2026	/oPltcyfWWfVmxB6lV8JZZJV3m7Q.jpg
+s	Scrubs	S		/vYmEEiuYU3O1BmlHhJwnNEOOTxn.jpg
+s	O Cavaleiro dos Sete Reinos	O	2026	/whIZtYminSyVOwjxhjxYcOaCuBg.jpg
 s	Firefly Wedding (2026)	F	2026	/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg
-s	Rio Sem Retorno	R		/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg
-s	Quem Ama Cuida	Q	2026	/p97unAJ9n9gpNrICCwEKuZdrb1t.jpg
+s	A Nobreza do Amor	A		/eKWeDBBVlFTeBjCJKr9Dc7A1OGz.jpg
+s	Campus Drivers	C		/oPltcyfWWfVmxB6lV8JZZJV3m7Q.jpg
+s	Pride and Prejudice	P		/uKYeTJYLlIzGsk7ajKQ3c5vGPdl.jpg
+s	Quem Ama Cuida	Q		/p97unAJ9n9gpNrICCwEKuZdrb1t.jpg
+s	Dragon Ball Super: Beerus	D	2026	/w5ai45092PIlV1Vbt7kswry2C03.jpg
+s	Parede de Gelo	P	2026	/d03KBIFklbUjz3aHP77dqo9iagN.jpg
 s	CIA	C	2026	/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg
 s	O Segredo de Widow's Bay	O	2026	/hazWZ75ml5Er3MQsFetIzoeWs99.jpg
-s	Rancho Dutton	R	2026	/aJVroxZZKReiSlASpODQ23qrdGa.jpg
 s	Lanternas	L	2026	/735vF021KbR8cg3Mlb3v4ajTGSY.jpg
-s	Best Medicine	B		/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg
-s	Overgeared	O	2026	/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg
+s	Coração Acelerado	C		/dwSw1affkj4DfdqkCfyhpSa4ueP.jpg
+s	Rancho Dutton	R	2026	/aJVroxZZKReiSlASpODQ23qrdGa.jpg
+s	Sevdigim Sensin	S		/eVMb930nCNRYGhPlAVRI5hsMdAz.jpg
 s	Isekai Office Worker: The Other World's Books Depend on the Bean Counter	I		/6qHQE99ZdgJ2R4QxHXOw9CcJflg.jpg
 s	Star Detective Precure	S		/zuPQ9R5x17EM6xEA37TLRkL2BGD.jpg
-s	Todo o Amor dos Nossos Corações	T		/sHqDopp99Q7S07u8maGNaM3aGSy.jpg
-s	Coração Acelerado	C	2026	/dwSw1affkj4DfdqkCfyhpSa4ueP.jpg
-s	Spider-Noir	S	2026	/rfrzXSaiuvRMLo8PRQds0TfFrZC.jpg
-s	Sevdigim Sensin	S		/eVMb930nCNRYGhPlAVRI5hsMdAz.jpg
-s	Dragon Ball Super: Beerus	D	2026	/w5ai45092PIlV1Vbt7kswry2C03.jpg
+s	Best Medicine	B		/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg
+s	Monstro: A História de Lizzie Borden	M	2026	/cLP2z0O78DLiMqH8pvtB8EYq8KY.jpg
+s	Carrie, a Estranha	C	2026	/pgi67D7ERtedbywBHXY9Tj2vk2L.jpg
+s	Luz em Dias de Chuva	L		/ex26ZwCJmwUkIAbSf8s0TQpTegZ.jpg
 fila	Animes
 a	Solo Leveling		2024	/eCD7WS9h4lCT8N4Xavc9u8R1IGk.jpg
 a	Jujutsu Kaisen		2020	/8R1mMSC1gX1cg5ed7ns49JOEqw3.jpg

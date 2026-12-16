@@ -30,15 +30,15 @@ You Should Have Left	dub=22:48234,26:48234,32:96275	leg=32:96275,http://encontre
 You Tubers (2020)	dub=18:738739,20:278642,22:353687,26:353687
 Youngblood	dub=22:378250,26:378250,32:255470	leg=32:255470,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796276.mp4
 Your Lucky Day	dub=22:246965,26:246965,32:96297	leg=32:96297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793971.mp4
-Your Mother Your Mother Your Mother	dub=22:402814,26:402814	leg=18:1437396.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802876.mp4
-Your Name (2016)	dub=18:372058
+Your Mother Your Mother Your Mother	dub=18:1437396,22:402814,26:402814	leg=18:1437396.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802876.mp4
+Your Name (2016)	dub=18:372058,https://embedplayer2.xyz/cdn/hls/40356c7004dec9597eb6c47b0ca00cf9/master.txt
 Your name. (2016)	dub=18:372058,20:280198
 Your Name Engraved Herein	dub=22:90758,26:90758,32:96286	leg=32:96286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793990.mp4
 Youth	dub=22:389681,26:389681,32:310633	leg=32:310633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800269.mp4
-Yu-Gi-Oh! O Filme: Piramide de Luz (2004)	dub=18:11052,22:375064,26:375064,32:253329,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795257.mp4
-Yu-Gi-Oh! O Lado Negro das Dimensões (2016)	dub=18:366170
-Yu-Gi-Oh! Vínculos Além do Tempo (2010)	dub=18:72013	leg=18:72013.mp4?lang=leg
-Yu Yu Hakusho: Invasores do Inferno (1994)	dub=18:45279
+Yu-Gi-Oh! O Filme: Piramide de Luz (2004)	dub=18:11052,22:375064,26:375064,32:253329,https://embedplayer2.xyz/cdn/hls/04d62f1312ce08f0043f4e82adf358dc/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795257.mp4
+Yu-Gi-Oh! O Lado Negro das Dimensões (2016)	dub=18:366170	leg=https://embedplayer2.xyz/cdn/hls/7a52357c8a9818964bc392b9d0e44696/master.txt
+Yu-Gi-Oh! Vínculos Além do Tempo (2010)	dub=18:72013,https://embedplayer2.xyz/cdn/hls/2329cb3bb1254fc5a84628e3ed8401ef/master.txt	leg=18:72013.mp4?lang=leg,https://embedplayer2.xyz/cdn/hls/c107b5f972f23f4ea7878662a51e7e59/master.txt
+Yu Yu Hakusho: Invasores do Inferno (1994)	dub=18:45279,https://embedplayer2.xyz/cdn/hls/449c8690f4e664a45c53a0fdecddac5a/master.txt	leg=https://embedplayer2.xyz/cdn/hls/468d27954cd8f688dcb1a62980bfce93/master.txt
 Yu Yu Hakusho: O Rapto de Koenma	dub=18:45278
 Yucatán	dub=18:517324,22:76921,26:76921,32:20957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777025.mp4
 Yummy	dub=22:68473,26:68473,32:96292	leg=32:96292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794014.mp4

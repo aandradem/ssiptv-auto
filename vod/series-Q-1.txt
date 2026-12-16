@@ -1,3 +1,38 @@
+@Quem Matou Otto Mueller? (2022)
+1	1	dub	23:388988,27:388988
+1	2	dub	23:388989,27:388989
+1	3	dub	23:388990,27:388990
+1	4	dub	23:388991,27:388991
+1	5	dub	23:388992,27:388992
+1	6	dub	23:388993,27:388993
+1	7	dub	23:388994,27:388994
+1	8	dub	23:388995,27:388995
+@Quem Matou Sara?
+1	1	dub	21:19347,23:100272,27:100272,33:153390,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858672.mp4
+1	2	dub	21:19348,23:100273,27:100273,33:153391,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858673.mp4
+1	3	dub	21:19349,23:100274,27:100274,33:153392,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858674.mp4
+1	4	dub	21:19350,23:100275,27:100275,33:153393,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858675.mp4
+1	5	dub	21:19351,23:100276,27:100276,33:153394,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858676.mp4
+1	6	dub	21:19352,23:100277,27:100277,33:153395,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858677.mp4
+1	7	dub	21:19353,23:100278,27:100278,33:153396,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858678.mp4
+1	8	dub	21:19354,23:100279,27:100279,33:153397,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858679.mp4
+1	9	dub	21:19355,23:100280,27:100280,33:153398,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858680.mp4
+1	10	dub	21:19356,23:100281,27:100281,33:153399,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858681.mp4
+2	1	dub	21:102742,23:107477,27:107477,33:153400,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858682.mp4
+2	2	dub	21:102743,23:107478,27:107478,33:153401,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858683.mp4
+2	3	dub	21:102744,23:107479,27:107479,33:153402,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858684.mp4
+2	4	dub	21:102745,23:107480,27:107480,33:153403,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858685.mp4
+2	5	dub	21:102746,23:107481,27:107481,33:153404,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858686.mp4
+2	6	dub	21:102747,23:107482,27:107482,33:153405,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858687.mp4
+2	7	dub	21:102748,23:107483,27:107483,33:153406,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858688.mp4
+2	8	dub	21:102749,23:107484,27:107484,33:153407,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858689.mp4
+3	1	dub	21:129568,23:160711,27:160711,33:153408,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858690.mp4
+3	2	dub	21:129567,23:160712,27:160712,33:153409,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858691.mp4
+3	3	dub	21:129566,23:160713,27:160713,33:153410,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858692.mp4
+3	4	dub	21:129565,23:160714,27:160714,33:153411,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858693.mp4
+3	5	dub	21:129564,23:160715,27:160715,33:153412,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858694.mp4
+3	6	dub	21:129563,23:160716,27:160716,33:153413,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858695.mp4
+3	7	dub	21:129562,23:160717,27:160717,33:153414,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858696.mp4
 @Quem Somos Nós? Edição de Colecionado
 1	1	dub	21:118777
 1	2	dub	21:118778
@@ -443,7 +478,7 @@
 1	15	dub	21:149647
 1	16	dub	21:149686
 @Quilos Mortais
-1	1	dub	21:216111
+1	1	dub	21:216111,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	19:66014/1/1.mp4?lang=leg
 1	2	dub	21:216119
 1	2	leg	19:66014/1/2.mp4?lang=leg

@@ -40,7 +40,7 @@ Talking Tom and Friends	2014	0	130
 Talvez Amanhã		0	12
 Talvez Amanhã	2025	0	12
 Tamako Market		0	12
-Tamed		0	8
+Tamed		0	9
 Taming of the Heir		0	16
 Tamon's B-Side	2026	0	13
 TANK CHAIR	2026	0	1
@@ -140,7 +140,7 @@ Terapia de Casal		1	10
 Terça do Terror		1	8
 Terça do Terror	2024	1	8
 Terceira Metade		1	11
-Terceira Metade	2025	1	10
+Terceira Metade	2025	1	11
 Teresa		1	152
 Teresa	2010	1	152
 Terra à Venda		1	8
@@ -161,7 +161,7 @@ Terra do Ouro		1	10
 Terra do Ouro	2026	1	10
 Terra dos Meninos Pelados		1	4
 Terra e Paixão		1	221
-Terra e Paixão	2023	1	172
+Terra e Paixão	2023	1	219
 Terra Incógnita	2022	1	16
 Terra Indomável	2025	1	6
 Terra Nostra		1	150
@@ -196,7 +196,7 @@ Thank You, Goodnight: A História de Bon Jovi	2024	1	4
 TharnType The Series		1	13
 That 90s Show		1	26
 That Damn Michael Che		1	6
-That Time I Got Reincarnated as a Slime	2018	1	100
+That Time I Got Reincarnated as a Slime	2018	1	101
 The 4400		1	43
 The 8 Show		2	8
 The 90s The Pagode Explosion		2	3
@@ -226,7 +226,7 @@ The Beatles: Get Back		2	3
 The Beauty: Lindos de Morrer	2026	2	11
 The Beginning After the End	2025	2	24
 The Best Thing		2	28
-The Best Thing	2025	2	3
+The Best Thing	2025	2	28
 The Betrayal Knows My Name (Uragiri wa Boku no Namae wo Shitteiru)		2	24
 The Big Cigar: a Fuga		2	6
 The Big Cigar: a Fuga	2024	2	6
@@ -268,6 +268,7 @@ The Choe Show		2	4
 The Chosen: Os Escolhidos	2019	2	47
 The Circle		2	64
 The Circle Brasil		2	12
+The Classroom of a Black Cat and a Witch		2	23
 The Cleveland Show	2009	2	88
 The Closer		2	109
 The Club		2	18
@@ -290,14 +291,15 @@ The Dark Romance	2026	2	22
 The Dawn of the Witch		2	10
 The Day I Became a God		2	12
 The Defective		2	16
+The Demon Kings Daughter is Too Kind		2	12
 The Demon Prince of Momochi House		2	12
 The Detective Is Already Dead		2	18
 The Deuce		2	25
 The Devil is a Part-Timer!		2	30
 The Devil Punisher		2	20
 The Disappearance		2	7
-The Do-Over Damsel Conquers the Dragon Emperor		2	12
-The Double Game		2	20
+The Do-Over Damsel Conquers the Dragon Emperor		3	12
+The Double Game		3	20
 The Double Game	2026	3	19
 The Dreamer Memorias de Uma Escritora		3	6
 The Drop: Uma Saga Snowfall		3	8
@@ -396,8 +398,8 @@ The Grand-ioso Tour	2026	3	3
 The Grand Tour		3	46
 The Great	2020	3	30
 The Great Grape Ape Show		3	16
-The Great North		3	97
-The Great North	2021	3	93
+The Great North		4	97
+The Great North	2021	4	93
 The Great Pottery Throw Down		4	10
 The Greatest Demon Lord Is Reborn as a Typical Nobody		4	12
 The Guilty		4	14
@@ -410,9 +412,9 @@ The Helpful Fox Senko-san		4	12
 The Hidden Dungeon Only I Can Enter		4	12
 The High School Heroes	2021	4	8
 The Holy Grail of Eris		4	12
-The Home Edit: A Arte de Organizar		4	16
+The Home Edit: A Arte de Organizar		4	17
 The Hot Zone		4	12
-The Hot Zone	2019	4	6
+The Hot Zone	2019	4	12
 The Hour		4	12
 The House		4	1
 The Human Crazy University		4	12
@@ -496,8 +498,8 @@ The New Employee		4	7
 THE NEW GATE		4	12
 The New Look		4	10
 The New Look	2024	4	3
-The Newsreader		4	18
-The Newsroom	2012	4	25
+The Newsreader		5	18
+The Newsroom	2012	5	25
 The Night I Got Pregnant by the CEO		5	8
 The Night I Got Pregnant by the CEO	2026	5	9
 The Night Of		5	8
@@ -574,7 +576,7 @@ The Royals		5	40
 The Sacred Blacksmith		5	12
 The Saint's Magic Power is Omnipotent		5	24
 The Sandman		5	23
-The Scent of Karma		5	7
+The Scent of Karma		5	9
 The Science Club	2024	5	10
 The Secret of Us		5	8
 The Servant Prince	2026	5	7
@@ -596,8 +598,8 @@ The Stand	2020	5	9
 The Strain	2014	5	46
 The Stranger		5	5
 The Strongest Job is Apparently Not a Hero or a Sage but an Appraiser		5	5
-The Strongest Magician in the Demon Lord's Army Was a Human		5	12
-The Strongest Sage With the Weakest Crest		5	12
+The Strongest Magician in the Demon Lord's Army Was a Human		6	12
+The Strongest Sage With the Weakest Crest		6	12
 The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party-		6	12
 The Super Globetrotters	1979	6	13
 The Swarm		6	8
@@ -635,7 +637,7 @@ The Villainess Is Adored by the Prince of the Neighbor Kingdom		6	6
 The Vince Staples Show		6	5
 The Vince Staples Show	2024	6	5
 The Vineyard Man		6	16
-The Voice		6	19
+The Voice		6	29
 The Voice Brasil		6	108
 The Voice Kids		6	73
 The Vow		6	15
@@ -650,7 +652,7 @@ The Wall BR		6	13
 The Warrior Princess and the Barbaric King		6	12
 The Watch		6	8
 The Water Magician		6	12
-The Way Back to You		6	1
+The Way Back to You		6	6
 The Way Back to You	2026	6	6
 The Weakest Tamer Began a Journey to Pick Up Trash		6	12
 The White Lotus	2021	6	21
@@ -672,7 +674,7 @@ The Wrong Way to Use Healing Magic	2024	6	8
 The Yakuza Boss’s Beloved	2025	6	8
 The Yakuza's Guide to Babysitting		6	11
 The Yearbook		6	8
-The Yuzuki Family's Four Sons		6	11
+The Yuzuki Family's Four Sons		6	12
 Them		6	10
 Theodosia		6	26
 There Was a Cute Girl in the Heros Party So I Tried Confessing to Her		6	7
@@ -687,6 +689,7 @@ This Monster Wants to Eat Me		6	13
 Those About to Die		6	10
 Though I Am an Inept Villainess	2026	6	11
 Three Busy Debras		6	16
+Three Leaves,Three Colors		6	12
 Three Pines	2022	6	8
 Through the Darkness		6	12
 Thumping Spike		6	40
@@ -695,9 +698,9 @@ Thundarr, O bárbaro	1980	6	13
 Thunder 3	2026	6	12
 ThunderCats		6	130
 ThunderCats	1985	6	130
-ThunderCats	2011	6	59
-ThunderCats Roar		6	52
-Ti Ti Ti		6	209
+ThunderCats	2011	7	124
+ThunderCats Roar		7	52
+Ti Ti Ti		7	209
 Tico e Teco: Defensores da Lei	1989	7	65
 Tico e Teco: Vida no Parque		7	25
 Tico e Teco: Vida no Parque	2021	7	25
@@ -710,7 +713,7 @@ Timberlake		7	2
 Time		7	8
 Time Between Dog and Wolf		7	16
 Time Patrol Bon		7	24
-Time Rescue		7	3
+Time Rescue		7	18
 Time Rescue	2026	7	18
 Time The Series		7	2
 Time Travel Girl		7	10
@@ -734,7 +737,7 @@ Titãs	2018	7	48
 Titio Avô	2013	7	119
 TO BE HERO X		7	24
 Tô de Graça		7	225
-Tô de Graça	2017	7	135
+Tô de Graça	2017	7	203
 To Lose - Ayrilik da Sevdaya Dahil		7	8
 To Love & Cherish	2026	7	4
 To My Beloved Thief		7	16
@@ -742,13 +745,14 @@ To My Star		7	20
 To Nessa		7	4
 To Your Eternity		7	62
 To Your Eternity	2021	7	57
-Toaru Ossan no VRMMO Katsudouki		7	11
+Toaru Ossan no VRMMO Katsudouki		7	12
 Toda Família Tem		7	7
 Toda Família Tem	2024	7	6
 Toda Luz que Não Podemos Ver		7	4
 Toda Luz que Não Podemos Ver	2023	7	4
 Todas as Flores		7	85
 Todas as Mulheres do Mundo		7	12
+Today's Menu for the Emiya Family		7	12
 Todo Dia a Mesma Noite		7	5
 Todo Dia a Mesma Noite	2023	7	5
 Todo Mundo Adora o Raymond		7	212
@@ -786,7 +790,7 @@ Tokyo Revengers	2021	7	93
 Tokyo Salad Bowl	2025	7	9
 Tokyo Underground		7	26
 Tokyo Vice		7	18
-Tokyo Vice	2022	7	11
+Tokyo Vice	2022	7	15
 Tom e Jerry em Nova Iorque		7	13
 Tom Jones		7	4
 Tom Swift		7	10
@@ -794,10 +798,10 @@ Tom Swift	2022	7	10
 Tom Tem Dez Anos		7	20
 Toma Lá, Dá Cá		7	91
 Tomb Raider: A Lenda de Lara Croft		7	16
-Tomb Raider: A Lenda de Lara Croft	2024	7	16
-Tomb Raider King	2026	7	12
-Tomo-chan Is a Girl!		7	13
-Tomo-chan Is a Girl!	2023	7	13
+Tomb Raider: A Lenda de Lara Croft	2024	8	16
+Tomb Raider King	2026	8	12
+Tomo-chan Is a Girl!		8	13
+Tomo-chan Is a Girl!	2023	8	13
 Tomodachi Game		8	12
 Tonagura		8	13
 Tonari no Kyuuketsuki-san		8	12
@@ -894,10 +898,10 @@ Transplant: Uma Nova Vida		8	39
 Trapaceiros - Fraudadores - Sahtekarlar		8	22
 Trapped		8	20
 Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs	2022	8	24
-Tratamento de Choque		8	168
-Tratamento de Choque	2012	8	100
-Trato Feito	2009	8	20
-Trato Feito: Pé Na Estrada	2022	8	8
+Tratamento de Choque		9	168
+Tratamento de Choque	2012	9	100
+Trato Feito	2009	9	20
+Trato Feito: Pé Na Estrada	2022	9	8
 Travelers		9	32
 Travessia		9	258
 Travessuras da Menina Ma		9	20
@@ -994,10 +998,10 @@ Tucci na Itália		9	9
 Tucci na Itália	2025	9	5
 Tudo Aquilo Que Nunca Foi Dito		9	9
 Tudo Aquilo Que Nunca Foi Dito	2022	9	8
-Tudo Bem, Isso é Amor		9	16
-Tudo Bem Nao Ser Normal		9	16
-Tudo Culpa Dela		9	8
-Tudo é Justo	2025	9	17
+Tudo Bem, Isso é Amor		10	16
+Tudo Bem Nao Ser Normal		10	16
+Tudo Culpa Dela		10	8
+Tudo é Justo	2025	10	17
 Tudo Igual… SQN		10	18
 Tudo Igual… SQN	2022	10	18
 Tudo leva a Merdenburgo		10	9
@@ -1045,7 +1049,7 @@ Twilight Out of Focus		10	12
 Twin Peaks	1990	10	48
 Twin Star Exorcists		10	50
 Twisted Metal		10	22
-Twisted Metal	2023	10	5
+Twisted Metal	2023	10	22
 Twisted Tie (2026)		10	5
 Two Weeks to Live		10	6
 Twogether		10	8

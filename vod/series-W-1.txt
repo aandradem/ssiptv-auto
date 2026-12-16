@@ -1,3 +1,25 @@
+@Will You Be My Manager
+1	1	dub	23:361802,27:361802,33:245967
+1	1	leg	21:282504,33:245967
+1	2	dub	23:361803,27:361803,33:245968
+1	2	leg	21:282505,33:245968
+1	3	dub	23:361804,27:361804,33:245969
+1	3	leg	21:282506,33:245969
+1	4	dub	23:361805,27:361805,33:245970
+1	4	leg	21:282507,33:245970
+1	5	dub	23:361806,27:361806,33:245971
+1	5	leg	21:282508,33:245971
+1	6	dub	23:361807,27:361807,33:245972
+1	6	leg	21:282509,33:245972
+@Willow
+1	1	dub	19:111837/1/1,23:181236,27:181236,33:76389,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2913989.mp4
+1	2	dub	19:111837/1/2,23:181237,27:181237,33:76390,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2913990.mp4
+1	3	dub	19:111837/1/3,23:181984,27:181984,33:76392,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2913991.mp4
+1	4	dub	19:111837/1/4,23:182542,27:182542,33:76393,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2913992.mp4
+1	5	dub	19:111837/1/5,23:183413,27:183413,33:76394,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2913993.mp4
+1	6	dub	19:111837/1/6,23:183414,27:183414,33:76395,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2913994.mp4
+1	7	dub	19:111837/1/7,23:184421,27:184421,33:76397,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2913995.mp4
+1	8	dub	19:111837/1/8,23:185161,27:185161,33:76398,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2913996.mp4
 @Willow	2022
 1	1	dub	21:147057
 1	2	dub	21:147055
@@ -107,6 +129,16 @@
 @Wintertime
 1	1	dub	19:322052/1/1
 1	1	leg	19:322052/1/1.mp4?lang=leg
+1	2	dub	19:322052/1/2
+1	2	leg	19:322052/1/2.mp4?lang=leg
+1	3	dub	19:322052/1/3
+1	3	leg	19:322052/1/3.mp4?lang=leg
+1	4	dub	19:322052/1/4
+1	4	leg	19:322052/1/4.mp4?lang=leg
+1	5	dub	19:322052/1/5
+1	5	leg	19:322052/1/5.mp4?lang=leg
+1	6	dub	19:322052/1/6
+1	6	leg	19:322052/1/6.mp4?lang=leg
 @Wise Man&#039;s Grandchild
 1	2	dub	19:85844/1/2
 1	3	dub	19:85844/1/3
@@ -1247,6 +1279,20 @@
 1	4	dub	23:226710,27:226710,33:224210,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2949598.mp4
 1	5	dub	23:226711,27:226711,33:224211,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2949599.mp4
 1	6	dub	23:226712,27:226712,33:224212,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2949600.mp4
+@WWW.WAGNARIA!!
+1	1	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=1&versao=dub
+1	2	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=2&versao=dub
+1	3	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=3&versao=dub
+1	4	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=4&versao=dub
+1	5	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=5&versao=dub
+1	6	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=6&versao=dub
+1	7	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=7&versao=dub
+1	8	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=8&versao=dub
+1	9	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=9&versao=dub
+1	10	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=10&versao=dub
+1	11	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=11&versao=dub
+1	12	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=12&versao=dub
+1	13	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=68070&s=1&e=13&versao=dub
 @Wylde Pak	2025
 1	1	dub	19:286170/1/1,21:284960,23:362723,27:362723,33:246724,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993748.mp4
 1	2	dub	19:286170/1/2,21:284961,23:362724,27:362724,33:246725,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993749.mp4
