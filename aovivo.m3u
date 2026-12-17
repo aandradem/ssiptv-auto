@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-br.xml,https://www.open-epg.com/files/brazil3.xml,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml" x-tvg-url="https://iptv-epg.org/files/epg-br.xml,https://www.open-epg.com/files/brazil3.xml,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml" name="Canais Ao Vivo Play"
-# Lista dedicada exclusivamente a canais de TV ao vivo
+# Lista dedicada exclusivamente a canais de TV ao vivo (livre de conteúdo adulto)
 
 #EXTINF:-1 tvg-chno="1" tvg-name="Band" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/band.png" group-title="TV Aberta",Band
 https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8
@@ -19,6 +19,8 @@ https://live.lixe.net/hls/g1/BAND%20RJ%20TV/index.m3u8
 https://live.lixe.net/hls/g3/BAND%20RJ%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="7" tvg-name="Band RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta",Band RJ (Opção 3)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/38a63ad4bccbce107cc8852c973fd99c/error.txt
+#EXTINF:-1 tvg-chno="7" tvg-name="Band RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta",Band RJ (Opção 4)
+https://grupoa.satlabscloud.com.br/BAND_RIO/tracks-v1a1/mono.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="8" tvg-name="Band RN" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/Rr5vFH/logo.png" group-title="TV Aberta",Band RN
 https://live.lixe.net/hls/g3/BAND%20NATAL%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="9" tvg-name="Band RS" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/7CRrBB/logo.webp" group-title="TV Aberta",Band RS
@@ -26,11 +28,11 @@ https://live.lixe.net/hls/g3/BAND%20PORTO%20ALEGRE%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-name="Band SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta",Band SP (Opção 1)
 https://live.lixe.net/hls/g3/BAND%20HDTV%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-name="Band SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta",Band SP (Opção 2)
-https://live.lixe.net/hls/g3/BAND%20HDTV%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="10" tvg-name="Band SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta",Band SP (Opção 3)
-https://live.lixe.net/hls/g3/BAND%20HDTV%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="10" tvg-name="Band SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta",Band SP (Opção 4)
 https://live.lixe.net/hls/g3/BAND%20SAT%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="10" tvg-name="Band SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta",Band SP (Opção 3)
+https://live.lixe.net/hls/g3/BAND%20HDTV%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="10" tvg-name="Band SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta",Band SP (Opção 4)
+https://live.lixe.net/hls/g3/BAND%20HDTV%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-name="Band SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta",Band SP (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/559504bb69fe9fa73090c99eabee0372/error.txt
 #EXTINF:-1 tvg-chno="10" tvg-name="Band SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta",Band SP (Opção 6)
@@ -58,9 +60,9 @@ https://live.lixe.net/hls/g3/Globo%20Rede%20Amaz%C3%B4nica%20Manaus%20TV/index.m
 #EXTINF:-1 tvg-chno="17" tvg-name="Globo AM" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo AM (Opção 2)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/b9d3bf856fda85c308f53bc6a669cb77/error.txt
 #EXTINF:-1 tvg-chno="18" tvg-name="Globo Bahia Salvador" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo Bahia Salvador (Opção 1)
-https://live.lixe.net/hls/g3/TV%20BAHIA%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="18" tvg-name="Globo Bahia Salvador" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo Bahia Salvador (Opção 2)
 https://live.lixe.net/hls/g3/TV%20BAHIA%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="18" tvg-name="Globo Bahia Salvador" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo Bahia Salvador (Opção 2)
+https://live.lixe.net/hls/g3/TV%20BAHIA%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="19" tvg-name="Globo CE" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo CE (Opção 1)
 https://live.lixe.net/hls/g3/Globo%20TV%20Verdes%20Mares%20Fortaleza%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="19" tvg-name="Globo CE" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo CE (Opção 2)
@@ -80,9 +82,9 @@ https://live.lixe.net/hls/g3/EPTV%20Central%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="23" tvg-name="Globo EPTV Ribeirão Preto" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo EPTV Ribeirão Preto
 https://live.lixe.net/hls/g3/EPTV%20Ribeirao%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="24" tvg-name="Globo EPTV Sul de Minas" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo EPTV Sul de Minas (Opção 1)
-https://live.lixe.net/hls/g3/EPTV%20Sul%20de%20Minas%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="24" tvg-name="Globo EPTV Sul de Minas" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo EPTV Sul de Minas (Opção 2)
 https://live.lixe.net/hls/g3/Globo%20EPTV%20Varginha%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="24" tvg-name="Globo EPTV Sul de Minas" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo EPTV Sul de Minas (Opção 2)
+https://live.lixe.net/hls/g3/EPTV%20Sul%20de%20Minas%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="25" tvg-name="Globo ES" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo ES (Opção 1)
 https://live.lixe.net/hls/g3/Globo%20TV%20Gazeta%20Vitoria%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="25" tvg-name="Globo ES" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo ES (Opção 2)
@@ -102,9 +104,9 @@ https://live.lixe.net/hls/g3/INTERTV%20COSTA%20BRANCA%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="30" tvg-name="Globo Inter TV Serra Mar" tvg-type="live" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta",Globo Inter TV Serra Mar
 https://live.lixe.net/hls/g3/InterTV%20Serra%20Mar%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="31" tvg-name="Globo MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo MG (Opção 1)
-https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="31" tvg-name="Globo MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo MG (Opção 2)
 https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="31" tvg-name="Globo MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo MG (Opção 2)
+https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="31" tvg-name="Globo MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo MG (Opção 3)
 https://live.lixe.net/hls/g3/GLOBO%20MINAS%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="31" tvg-name="Globo MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo MG (Opção 4)
@@ -118,11 +120,11 @@ https://live.lixe.net/hls/g3/NSC%20TV%20FLORIANOPOLIS%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="34" tvg-name="Globo NSC TV Florianópolis" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo NSC TV Florianópolis (Opção 2)
 https://live.lixe.net/hls/g3/NSC%20TV%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="35" tvg-name="Globo PE" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo PE (Opção 1)
-https://live.lixe.net/hls/g3/GLOBO%20RECIFE%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="35" tvg-name="Globo PE" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo PE (Opção 2)
 https://live.lixe.net/hls/g3/TV%20GLOBO%20PERNAMBUCO%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="35" tvg-name="Globo PE" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo PE (Opção 3)
+#EXTINF:-1 tvg-chno="35" tvg-name="Globo PE" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo PE (Opção 2)
 https://live.lixe.net/hls/g3/GLOBO%20Nordeste%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="35" tvg-name="Globo PE" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo PE (Opção 3)
+https://live.lixe.net/hls/g3/GLOBO%20RECIFE%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="35" tvg-name="Globo PE" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo PE (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/84e778183de57c355f4c6d5dae9876a6/error.txt
 #EXTINF:-1 tvg-chno="36" tvg-name="Globo PE Asa Branca" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo PE Asa Branca
@@ -132,13 +134,13 @@ https://live.lixe.net/hls/g3/REDE%20AMAZONICA%20RIO%20BRANCO%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="38" tvg-name="Globo Rede Amazônica Rondônia" tvg-type="live" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta",Globo Rede Amazônica Rondônia
 https://live.lixe.net/hls/g3/Rede%20Amaz%C3%B4nica%20Porto%20Velho%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 1)
-https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 2)
 https://live.lixe.net/hls/g5/GLOBO%20RJ%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 2)
+https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 3)
 https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 4)
-https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8
+https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/8f1a18853497650025f5f0ed9d946c3c/error.txt
 #EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 6)
@@ -148,9 +150,9 @@ https://net11.sattvgo.com.br/GLOBO_RIO/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpV
 #EXTINF:-1 tvg-chno="40" tvg-name="Globo RPC Curitiba" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo RPC Curitiba (Opção 1)
 https://live.lixe.net/hls/g3/RPC%20Curitiba%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="40" tvg-name="Globo RPC Curitiba" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo RPC Curitiba (Opção 2)
-https://live.lixe.net/hls/g3/GLOBO%20PR%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="40" tvg-name="Globo RPC Curitiba" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo RPC Curitiba (Opção 3)
 https://live.lixe.net/hls/g3/RPC%20Curitiba%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="40" tvg-name="Globo RPC Curitiba" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo RPC Curitiba (Opção 3)
+https://live.lixe.net/hls/g3/GLOBO%20PR%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="40" tvg-name="Globo RPC Curitiba" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo RPC Curitiba (Opção 4)
 https://live.lixe.net/hls/g3/RPC%20Curitiba%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="41" tvg-name="Globo RPC Foz do Iguaçu" tvg-type="live" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta",Globo RPC Foz do Iguaçu
@@ -166,11 +168,11 @@ https://live.lixe.net/hls/g5/GLOBO%20RS%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="43" tvg-name="Globo RS" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo RS (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/b428787eb7b3d015d383290a37f8c805/error.txt
 #EXTINF:-1 tvg-chno="44" tvg-name="Globo SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo SP (Opção 1)
-https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="44" tvg-name="Globo SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo SP (Opção 2)
-https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="44" tvg-name="Globo SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo SP (Opção 3)
 https://live.lixe.net/hls/g3/GLOBO%20SP%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="44" tvg-name="Globo SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo SP (Opção 2)
+https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="44" tvg-name="Globo SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo SP (Opção 3)
+https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="44" tvg-name="Globo SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo SP (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/17048eb8751d66f0c96c4400fb528433/error.txt
 #EXTINF:-1 tvg-chno="45" tvg-name="Globo TV Anhanguera Palmas" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo TV Anhanguera Palmas
@@ -232,9 +234,9 @@ https://live.lixe.net/hls/g3/Record%20Litoral%20e%20Vale%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="67" tvg-name="Record Manaus" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Manaus
 https://live.lixe.net/hls/g3/RECORD%20MANAUS%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="68" tvg-name="Record MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record MG (Opção 1)
-https://live.lixe.net/hls/g3/TV%20Record%20Minas%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="68" tvg-name="Record MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record MG (Opção 2)
 https://live.lixe.net/hls/g3/RECORD%20BH%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="68" tvg-name="Record MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record MG (Opção 2)
+https://live.lixe.net/hls/g3/TV%20Record%20Minas%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="68" tvg-name="Record MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record MG (Opção 3)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/6eb77175c56e500ee67036e1b647cda8/error.txt
 #EXTINF:-1 tvg-chno="69" tvg-name="Record Recife" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Recife (Opção 1)
@@ -252,19 +254,19 @@ https://live.lixe.net/hls/g6/Record%20TV%20SP%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 2)
 https://live.lixe.net/hls/g3/Record%20TV%20SP%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 3)
-https://live.lixe.net/hls/g3/Record%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 4)
-https://live.lixe.net/hls/g3/RECORD%20NACIONAL%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 5)
-https://live.lixe.net/hls/g3/Record%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 6)
 https://live.lixe.net/hls/g3/Record%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 4)
+https://live.lixe.net/hls/g3/Record%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 5)
+https://live.lixe.net/hls/g3/Record%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 6)
+https://live.lixe.net/hls/g3/RECORD%20NACIONAL%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 7)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/2ba58bd441d3415c9d6e31ce009e1224/error.txt
 #EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 8)
-https://grupoa.satlabscloud.com.br/RECORD_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 9)
 https://eitvplay.appmembers.com.br/event96/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 9)
+https://grupoa.satlabscloud.com.br/RECORD_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="73" tvg-name="Record TV Atalaia" tvg-type="live" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record TV Atalaia
 https://live.lixe.net/hls/g3/Record%20TV%20Atalaia%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="74" tvg-name="Record TV Cidade Ceará" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record TV Cidade Ceará
@@ -282,11 +284,11 @@ https://live.lixe.net/hls/g3/REDE%20FAMILIA%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="78" tvg-name="Rede Minas" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/hLpVvR/logo.png" group-title="TV Aberta",Rede Minas
 https://live.lixe.net/hls/g3/REDE%20MINAS%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="79" tvg-name="RedeTV!" tvg-type="live" tvg-logo="https://www.tvlogo.org/brazil/rede-tv-br.png" group-title="TV Aberta",RedeTV! (Opção 1)
-https://live.lixe.net/hls/g3/Rede%20TV!%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="79" tvg-name="RedeTV!" tvg-type="live" tvg-logo="https://www.tvlogo.org/brazil/rede-tv-br.png" group-title="TV Aberta",RedeTV! (Opção 2)
-https://live.lixe.net/hls/g3/Rede%20TV!%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="79" tvg-name="RedeTV!" tvg-type="live" tvg-logo="https://www.tvlogo.org/brazil/rede-tv-br.png" group-title="TV Aberta",RedeTV! (Opção 3)
 https://live.lixe.net/hls/g3/Rede%20TV!%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="79" tvg-name="RedeTV!" tvg-type="live" tvg-logo="https://www.tvlogo.org/brazil/rede-tv-br.png" group-title="TV Aberta",RedeTV! (Opção 2)
+https://live.lixe.net/hls/g3/Rede%20TV!%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="79" tvg-name="RedeTV!" tvg-type="live" tvg-logo="https://www.tvlogo.org/brazil/rede-tv-br.png" group-title="TV Aberta",RedeTV! (Opção 3)
+https://live.lixe.net/hls/g3/Rede%20TV!%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="79" tvg-name="RedeTV!" tvg-type="live" tvg-logo="https://www.tvlogo.org/brazil/rede-tv-br.png" group-title="TV Aberta",RedeTV! (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/e69fbd636277863e152735406e836cf0/error.txt
 #EXTINF:-1 tvg-chno="80" tvg-name="SBT" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/sbt.png" group-title="TV Aberta",SBT
@@ -302,9 +304,9 @@ https://live.lixe.net/hls/g3/SBT%20TV%20NORTE%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="85" tvg-name="SBT Pará" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff8002171452.19958932.png" group-title="TV Aberta",SBT Pará
 https://live.lixe.net/hls/g3/SBT%20BELEM%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="86" tvg-name="SBT RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT RJ (Opção 1)
-https://live.lixe.net/hls/g5/SBT%20RJ%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="86" tvg-name="SBT RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT RJ (Opção 2)
 https://live.lixe.net/hls/g3/SBT%20RJ%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="86" tvg-name="SBT RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT RJ (Opção 2)
+https://live.lixe.net/hls/g5/SBT%20RJ%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="86" tvg-name="SBT RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT RJ (Opção 3)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/dcffdc37b7c5e792e23355f7eb8ccb62/error.txt
 #EXTINF:-1 tvg-chno="87" tvg-name="SBT RN" tvg-type="live" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV Aberta",SBT RN
@@ -314,11 +316,11 @@ https://live.lixe.net/hls/g3/SBT%20RS%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="89" tvg-name="SBT Serra Dourada" tvg-type="live" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV Aberta",SBT Serra Dourada
 https://live.lixe.net/hls/g3/TV%20SERRA%20DOURADA%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="90" tvg-name="SBT SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT SP (Opção 1)
-https://live.lixe.net/hls/g3/SBT%20HD%20TV/index.m3u8
+https://live.lixe.net/hls/g3/SBT%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="90" tvg-name="SBT SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT SP (Opção 2)
 https://live.lixe.net/hls/g3/SBT%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="90" tvg-name="SBT SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT SP (Opção 3)
-https://live.lixe.net/hls/g3/SBT%20UHD%20TV/index.m3u8
+https://live.lixe.net/hls/g3/SBT%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="90" tvg-name="SBT SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT SP (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/b03fd8455c2f6548b4d0334b77fbd588/error.txt
 #EXTINF:-1 tvg-chno="91" tvg-name="SBT TV Alterosa Leste" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/SgugkL/logo.png" group-title="TV Aberta",SBT TV Alterosa Leste
@@ -350,11 +352,11 @@ https://live.lixe.net/hls/g3/Tv%20Clube%20Web%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="101" tvg-name="TV Cultura" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura (Opção 1)
 https://live.lixe.net/hls/g3/TV%20Cultura%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="101" tvg-name="TV Cultura" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura (Opção 2)
-https://grupoa.satlabscloud.com.br/TV_CULTURA_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-chno="101" tvg-name="TV Cultura" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura (Opção 3)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/19eafa67311eb5ab0cff59747089fb90/error.txt
-#EXTINF:-1 tvg-chno="101" tvg-name="TV Cultura" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura (Opção 4)
+#EXTINF:-1 tvg-chno="101" tvg-name="TV Cultura" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura (Opção 3)
 https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-chno="101" tvg-name="TV Cultura" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura (Opção 4)
+https://grupoa.satlabscloud.com.br/TV_CULTURA_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="101" tvg-name="TV Cultura" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura (Opção 5)
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-chno="102" tvg-name="TV Câmara" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/7RJcwu/logo.png" group-title="TV Aberta",TV Câmara
@@ -364,23 +366,23 @@ https://live.lixe.net/hls/g3/TV%20Diario%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="103" tvg-name="TV Diário Fortaleza" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/Qtyeb2/logo.png" group-title="TV Aberta",TV Diário Fortaleza (Opção 2)
 https://live.lixe.net/hls/g3/TV%20Diario%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="104" tvg-name="TV Gazeta" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/tv-gazeta.png" group-title="TV Aberta",TV Gazeta (Opção 1)
-https://live.lixe.net/hls/g3/Gazeta%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="104" tvg-name="TV Gazeta" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/tv-gazeta.png" group-title="TV Aberta",TV Gazeta (Opção 2)
 https://live.lixe.net/hls/g6/Gazeta%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="104" tvg-name="TV Gazeta" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/tv-gazeta.png" group-title="TV Aberta",TV Gazeta (Opção 2)
+https://live.lixe.net/hls/g3/Gazeta%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="104" tvg-name="TV Gazeta" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/tv-gazeta.png" group-title="TV Aberta",TV Gazeta (Opção 3)
 https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8
 #EXTINF:-1 tvg-chno="104" tvg-name="TV Gazeta" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/tv-gazeta.png" group-title="TV Aberta",TV Gazeta (Opção 4)
 https://video08.logicahost.com.br/tvc21/tvc21/chunklist_w930922724.m3u8
 #EXTINF:-1 tvg-chno="105" tvg-name="TV Justiça" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/tv-justica.png" group-title="TV Aberta",TV Justiça (Opção 1)
-https://live.lixe.net/hls/g3/TV%20Justica%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="105" tvg-name="TV Justiça" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/tv-justica.png" group-title="TV Aberta",TV Justiça (Opção 2)
 https://live.lixe.net/hls/g5/TV%20Justica%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="105" tvg-name="TV Justiça" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/tv-justica.png" group-title="TV Aberta",TV Justiça (Opção 2)
+https://live.lixe.net/hls/g3/TV%20Justica%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="105" tvg-name="TV Justiça" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/tv-justica.png" group-title="TV Aberta",TV Justiça (Opção 3)
 https://grupoa.satlabscloud.com.br/TV_JUSTICA/index.m3u8?token=TLGacFXd0gIXIuo2u8Zj7f4FE5J2vtgf
 #EXTINF:-1 tvg-chno="106" tvg-name="TV Senado" tvg-type="live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-senado-br.png" group-title="TV Aberta",TV Senado (Opção 1)
-https://live.lixe.net/hls/g3/TV%20Senado%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="106" tvg-name="TV Senado" tvg-type="live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-senado-br.png" group-title="TV Aberta",TV Senado (Opção 2)
 https://live.lixe.net/hls/g6/TV%20Senado%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="106" tvg-name="TV Senado" tvg-type="live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-senado-br.png" group-title="TV Aberta",TV Senado (Opção 2)
+https://live.lixe.net/hls/g3/TV%20Senado%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="106" tvg-name="TV Senado" tvg-type="live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-senado-br.png" group-title="TV Aberta",TV Senado (Opção 3)
 https://eitvplay.appmembers.com.br/event11/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-chno="107" tvg-name="TV Sudoeste" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/Hh9vdm/logo.png" group-title="TV Aberta",TV Sudoeste
@@ -408,19 +410,19 @@ https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/c072
 #EXTINF:-1 tvg-chno="116" tvg-name="AXN" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/axn.png" group-title="Filmes e Séries",AXN (Opção 1)
 https://live.lixe.net/hls/g3/AXN%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="116" tvg-name="AXN" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/axn.png" group-title="Filmes e Séries",AXN (Opção 2)
-https://live.lixe.net/hls/g3/AXN%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="116" tvg-name="AXN" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/axn.png" group-title="Filmes e Séries",AXN (Opção 3)
 https://live.lixe.net/hls/g3/AXN%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="116" tvg-name="AXN" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/axn.png" group-title="Filmes e Séries",AXN (Opção 3)
+https://live.lixe.net/hls/g3/AXN%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="116" tvg-name="AXN" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/axn.png" group-title="Filmes e Séries",AXN (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/07d9b63760b8b6f1fa82d4234825b187/error.txt
 #EXTINF:-1 tvg-chno="116" tvg-name="AXN" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/axn.png" group-title="Filmes e Séries",AXN (Opção 5)
-https://grupoa.satlabscloud.com.br/AXN_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8
-#EXTINF:-1 tvg-chno="116" tvg-name="AXN" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/axn.png" group-title="Filmes e Séries",AXN (Opção 6)
 https://eitvplay.appmembers.com.br/event59/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-chno="116" tvg-name="AXN" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/axn.png" group-title="Filmes e Séries",AXN (Opção 6)
+https://grupoa.satlabscloud.com.br/AXN_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8
 #EXTINF:-1 tvg-chno="117" tvg-name="Canal Brasil" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/Sc6VVp/logo.png" group-title="Filmes e Séries",Canal Brasil (Opção 1)
-https://live.lixe.net/hls/g3/CANAL%20BRASIL%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="117" tvg-name="Canal Brasil" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/Sc6VVp/logo.png" group-title="Filmes e Séries",Canal Brasil (Opção 2)
 https://live.lixe.net/hls/g3/CANAL%20BRASIL%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="117" tvg-name="Canal Brasil" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/Sc6VVp/logo.png" group-title="Filmes e Séries",Canal Brasil (Opção 2)
+https://live.lixe.net/hls/g3/CANAL%20BRASIL%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="118" tvg-name="Cinemax" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cinemax.png" group-title="Filmes e Séries",Cinemax (Opção 1)
 https://live.lixe.net/hls/g3/CineMax%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="118" tvg-name="Cinemax" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cinemax.png" group-title="Filmes e Séries",Cinemax (Opção 2)
@@ -442,11 +444,11 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ds9ertnhrl/
 #EXTINF:-1 tvg-chno="120" tvg-name="Globoplay Novelas" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globonovelas.prev.png" group-title="Filmes e Séries",Globoplay Novelas (Opção 6)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/3d568ef10d885e132017ac3adb8e5f70/error.txt
 #EXTINF:-1 tvg-chno="121" tvg-name="HBO" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo.png" group-title="Filmes e Séries",HBO (Opção 1)
-https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="121" tvg-name="HBO" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo.png" group-title="Filmes e Séries",HBO (Opção 2)
-https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="121" tvg-name="HBO" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo.png" group-title="Filmes e Séries",HBO (Opção 3)
 https://live.lixe.net/hls/g3/HBO%20DUB.%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="121" tvg-name="HBO" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo.png" group-title="Filmes e Séries",HBO (Opção 2)
+https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="121" tvg-name="HBO" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo.png" group-title="Filmes e Séries",HBO (Opção 3)
+https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="121" tvg-name="HBO" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo.png" group-title="Filmes e Séries",HBO (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/8399d196f3f0c1e7e130163ab1f3f08f/error.txt
 #EXTINF:-1 tvg-chno="122" tvg-name="HBO Family" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbofamily.png" group-title="Filmes e Séries",HBO Family (Opção 1)
@@ -464,61 +466,61 @@ https://grupoa.satlabscloud.com.br/HBO_FAMILY/index.m3u8?token=RGnYBgq1dxRk5Eur6
 #EXTINF:-1 tvg-chno="123" tvg-name="HBO Mundi" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi (Opção 1)
 https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="123" tvg-name="HBO Mundi" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi (Opção 2)
-https://live.lixe.net/hls/g3/HBO%20MUNDI%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="123" tvg-name="HBO Mundi" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi (Opção 3)
 https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="123" tvg-name="HBO Mundi" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi (Opção 3)
+https://live.lixe.net/hls/g3/HBO%20MUNDI%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="123" tvg-name="HBO Mundi" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/3f2a4acbcab903cdf72e9653ac8aec54/error.txt
 #EXTINF:-1 tvg-chno="123" tvg-name="HBO Mundi" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi (Opção 5)
 https://cdn-rs1.satlabscloud.com.br/HBO_MUNDI_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="124" tvg-name="HBO Plus" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hboplus.png" group-title="Filmes e Séries",HBO Plus (Opção 1)
-https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="124" tvg-name="HBO Plus" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hboplus.png" group-title="Filmes e Séries",HBO Plus (Opção 2)
-https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="124" tvg-name="HBO Plus" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hboplus.png" group-title="Filmes e Séries",HBO Plus (Opção 3)
 https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="124" tvg-name="HBO Plus" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hboplus.png" group-title="Filmes e Séries",HBO Plus (Opção 2)
+https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="124" tvg-name="HBO Plus" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hboplus.png" group-title="Filmes e Séries",HBO Plus (Opção 3)
+https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="124" tvg-name="HBO Plus" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hboplus.png" group-title="Filmes e Séries",HBO Plus (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/ab7fa9ac36d126fdaf91b26ea6006aab/error.txt
 #EXTINF:-1 tvg-chno="124" tvg-name="HBO Plus" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hboplus.png" group-title="Filmes e Séries",HBO Plus (Opção 5)
 https://grupoa.satlabscloud.com.br/HBO_PLUS/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="125" tvg-name="HBO Pop" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbopop.png" group-title="Filmes e Séries",HBO Pop (Opção 1)
-https://live.lixe.net/hls/g3/HBO%20POP%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="125" tvg-name="HBO Pop" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbopop.png" group-title="Filmes e Séries",HBO Pop (Opção 2)
-https://live.lixe.net/hls/g3/HBO%20POP%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="125" tvg-name="HBO Pop" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbopop.png" group-title="Filmes e Séries",HBO Pop (Opção 3)
 https://live.lixe.net/hls/g3/HBO%20POP%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="125" tvg-name="HBO Pop" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbopop.png" group-title="Filmes e Séries",HBO Pop (Opção 2)
+https://live.lixe.net/hls/g3/HBO%20POP%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="125" tvg-name="HBO Pop" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbopop.png" group-title="Filmes e Séries",HBO Pop (Opção 3)
+https://live.lixe.net/hls/g3/HBO%20POP%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="125" tvg-name="HBO Pop" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbopop.png" group-title="Filmes e Séries",HBO Pop (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/2142815188de09864e8d6ac2d2bc0133/error.txt
 #EXTINF:-1 tvg-chno="125" tvg-name="HBO Pop" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbopop.png" group-title="Filmes e Séries",HBO Pop (Opção 5)
 https://gvtelecom.satlabscloud.com.br/HBO_POP_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="126" tvg-name="HBO Signature" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Opção 1)
-https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="126" tvg-name="HBO Signature" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Opção 2)
-https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="126" tvg-name="HBO Signature" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Opção 3)
 https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="126" tvg-name="HBO Signature" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Opção 2)
+https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="126" tvg-name="HBO Signature" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Opção 3)
+https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="126" tvg-name="HBO Signature" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Opção 4)
-https://grupoa.satlabscloud.com.br/HBO_SIGNATURE/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
-#EXTINF:-1 tvg-chno="126" tvg-name="HBO Signature" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Opção 5)
 https://eitvplay.appmembers.com.br/event91/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-chno="126" tvg-name="HBO Signature" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Opção 5)
+https://grupoa.satlabscloud.com.br/HBO_SIGNATURE/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
 #EXTINF:-1 tvg-chno="126" tvg-name="HBO Signature" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Opção 6)
 https://net11.sattvgo.com.br/HBO_SIGNATURE/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="127" tvg-name="HBO Xtreme" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-xtreme.png" group-title="Filmes e Séries",HBO Xtreme (Opção 1)
-https://live.lixe.net/hls/g3/HBO%20XTREME%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="127" tvg-name="HBO Xtreme" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-xtreme.png" group-title="Filmes e Séries",HBO Xtreme (Opção 2)
 https://live.lixe.net/hls/g0/HBO%20XTREME%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="127" tvg-name="HBO Xtreme" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-xtreme.png" group-title="Filmes e Séries",HBO Xtreme (Opção 2)
+https://live.lixe.net/hls/g3/HBO%20XTREME%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="127" tvg-name="HBO Xtreme" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-xtreme.png" group-title="Filmes e Séries",HBO Xtreme (Opção 3)
 https://live.lixe.net/hls/g3/HBO%20XTREME%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="127" tvg-name="HBO Xtreme" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-xtreme.png" group-title="Filmes e Séries",HBO Xtreme (Opção 4)
-https://live.lixe.net/hls/g3/HBO%20XTREME%20UHD%20TV/index.m3u8
+https://live.lixe.net/hls/g3/HBO%20XTREME%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="128" tvg-name="HBO2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO2 (Opção 1)
 https://live.lixe.net/hls/g3/HBO%202%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="128" tvg-name="HBO2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO2 (Opção 2)
-https://live.lixe.net/hls/g3/HBO%202%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="128" tvg-name="HBO2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO2 (Opção 3)
-https://live.lixe.net/hls/g3/HBO%202%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="128" tvg-name="HBO2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO2 (Opção 4)
 https://live.lixe.net/hls/g2/HBO%202%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="128" tvg-name="HBO2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO2 (Opção 3)
+https://live.lixe.net/hls/g3/HBO%202%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="128" tvg-name="HBO2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO2 (Opção 4)
+https://live.lixe.net/hls/g3/HBO%202%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="128" tvg-name="HBO2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO2 (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/d9cb002c9d87330842ce0a736bc4d9f7/error.txt
 #EXTINF:-1 tvg-chno="128" tvg-name="HBO2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO2 (Opção 6)
@@ -538,15 +540,15 @@ https://live.lixe.net/hls/g3/HBO%20MAX%203%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="132" tvg-name="MAX 03" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/max.png" group-title="Filmes e Séries",MAX 03 (Opção 2)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/422505af5f1583abfc5e690ed53a1841/error.txt
 #EXTINF:-1 tvg-chno="133" tvg-name="Megapix" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix (Opção 1)
-https://live.lixe.net/hls/g3/MEGAPIX%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="133" tvg-name="Megapix" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix (Opção 2)
-https://live.lixe.net/hls/g3/MEGAPIX%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="133" tvg-name="Megapix" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix (Opção 3)
-https://live.lixe.net/hls/g3/MEGAPIX%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="133" tvg-name="Megapix" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix (Opção 4)
-https://live.lixe.net/hls/g5/MEGAPIX%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="133" tvg-name="Megapix" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix (Opção 5)
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/21ilsertww/out/v1/124c84cbafc745b6b2c47fc9be606727/cenc.mpd
+#EXTINF:-1 tvg-chno="133" tvg-name="Megapix" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix (Opção 2)
+https://live.lixe.net/hls/g3/MEGAPIX%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="133" tvg-name="Megapix" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix (Opção 3)
+https://live.lixe.net/hls/g3/MEGAPIX%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="133" tvg-name="Megapix" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix (Opção 4)
+https://live.lixe.net/hls/g3/MEGAPIX%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="133" tvg-name="Megapix" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix (Opção 5)
+https://live.lixe.net/hls/g5/MEGAPIX%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="133" tvg-name="Megapix" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix (Opção 6)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/815ea621ccac65d9ea9430b6fc187bbb/error.txt
 #EXTINF:-1 tvg-chno="134" tvg-name="Paramount + 4" tvg-type="live" tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Filmes e Séries",Paramount + 4 (Opção 1)
@@ -566,11 +568,11 @@ https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/6e07
 #EXTINF:-1 tvg-chno="138" tvg-name="Sony Movies" tvg-type="live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvVNvA9xkaJssacSJ4G9lPoD_iR7NQoR30kArHG_OYg&s=10" group-title="Filmes e Séries",Sony Movies
 https://grupoa.satlabscloud.com.br/SONY_MOVIES/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
 #EXTINF:-1 tvg-chno="139" tvg-name="Space" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/space.png" group-title="Filmes e Séries",Space (Opção 1)
-https://live.lixe.net/hls/g3/SPACE%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="139" tvg-name="Space" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/space.png" group-title="Filmes e Séries",Space (Opção 2)
-https://live.lixe.net/hls/g3/SPACE%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="139" tvg-name="Space" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/space.png" group-title="Filmes e Séries",Space (Opção 3)
 https://live.lixe.net/hls/g3/SPACE%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="139" tvg-name="Space" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/space.png" group-title="Filmes e Séries",Space (Opção 2)
+https://live.lixe.net/hls/g3/SPACE%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="139" tvg-name="Space" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/space.png" group-title="Filmes e Séries",Space (Opção 3)
+https://live.lixe.net/hls/g3/SPACE%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="139" tvg-name="Space" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/space.png" group-title="Filmes e Séries",Space (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/dbc7dff9d8cefeb38ff7be0414f4537d/error.txt
 #EXTINF:-1 tvg-chno="140" tvg-name="Studio Universal" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/studiouniversal.png" group-title="Filmes e Séries",Studio Universal (Opção 1)
@@ -578,19 +580,19 @@ https://live.lixe.net/hls/g3/STUDIO%20UNIVERSAL%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="140" tvg-name="Studio Universal" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/studiouniversal.png" group-title="Filmes e Séries",Studio Universal (Opção 2)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/d8bcb4cc05a87ab09c084f8548975431/error.txt
 #EXTINF:-1 tvg-chno="141" tvg-name="TCM" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tcm.png" group-title="Filmes e Séries",TCM (Opção 1)
-https://live.lixe.net/hls/g1/TCM%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="141" tvg-name="TCM" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tcm.png" group-title="Filmes e Séries",TCM (Opção 2)
 https://live.lixe.net/hls/g3/TCM%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="141" tvg-name="TCM" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tcm.png" group-title="Filmes e Séries",TCM (Opção 2)
+https://live.lixe.net/hls/g1/TCM%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="141" tvg-name="TCM" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tcm.png" group-title="Filmes e Séries",TCM (Opção 3)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/f1915e6c0c1725b102139fb381989634/error.txt
 #EXTINF:-1 tvg-chno="142" tvg-name="Telecine Action" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecineaction.png" group-title="Filmes e Séries",Telecine Action (Opção 1)
 https://live.lixe.net/hls/g5/Telecine%20Action%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="142" tvg-name="Telecine Action" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecineaction.png" group-title="Filmes e Séries",Telecine Action (Opção 2)
-https://live.lixe.net/hls/g3/Telecine%20Action%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="142" tvg-name="Telecine Action" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecineaction.png" group-title="Filmes e Séries",Telecine Action (Opção 3)
-https://live.lixe.net/hls/g3/Telecine%20Action%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="142" tvg-name="Telecine Action" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecineaction.png" group-title="Filmes e Séries",Telecine Action (Opção 4)
 https://live.lixe.net/hls/g3/Telecine%20Action%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="142" tvg-name="Telecine Action" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecineaction.png" group-title="Filmes e Séries",Telecine Action (Opção 3)
+https://live.lixe.net/hls/g3/Telecine%20Action%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="142" tvg-name="Telecine Action" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecineaction.png" group-title="Filmes e Séries",Telecine Action (Opção 4)
+https://live.lixe.net/hls/g3/Telecine%20Action%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="142" tvg-name="Telecine Action" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecineaction.png" group-title="Filmes e Séries",Telecine Action (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/03f8067a61af81b1b3aefe786abcc354/error.txt
 #EXTINF:-1 tvg-chno="143" tvg-name="Telecine Cult" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinecult.png" group-title="Filmes e Séries",Telecine Cult (Opção 1)
@@ -604,9 +606,9 @@ https://live.lixe.net/hls/g3/Telecine%20Cult%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="143" tvg-name="Telecine Cult" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinecult.png" group-title="Filmes e Séries",Telecine Cult (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/95742f22f578b5a00f5b81146dd50bdf/error.txt
 #EXTINF:-1 tvg-chno="144" tvg-name="Telecine Fun" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinefun.png" group-title="Filmes e Séries",Telecine Fun (Opção 1)
-https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="144" tvg-name="Telecine Fun" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinefun.png" group-title="Filmes e Séries",Telecine Fun (Opção 2)
 https://live.lixe.net/hls/g3/Telecine%20FUN%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="144" tvg-name="Telecine Fun" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinefun.png" group-title="Filmes e Séries",Telecine Fun (Opção 2)
+https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="144" tvg-name="Telecine Fun" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinefun.png" group-title="Filmes e Séries",Telecine Fun (Opção 3)
 https://live.lixe.net/hls/g3/Telecine%20FUN%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="144" tvg-name="Telecine Fun" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinefun.png" group-title="Filmes e Séries",Telecine Fun (Opção 4)
@@ -626,25 +628,25 @@ https://live.lixe.net/hls/g3/Telecine%20Premium%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="146" tvg-name="Telecine Premium" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinepremium.png" group-title="Filmes e Séries",Telecine Premium (Opção 2)
 https://live.lixe.net/hls/g1/Telecine%20Premium%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="146" tvg-name="Telecine Premium" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinepremium.png" group-title="Filmes e Séries",Telecine Premium (Opção 3)
-https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="146" tvg-name="Telecine Premium" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinepremium.png" group-title="Filmes e Séries",Telecine Premium (Opção 4)
 https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="146" tvg-name="Telecine Premium" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinepremium.png" group-title="Filmes e Séries",Telecine Premium (Opção 4)
+https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="146" tvg-name="Telecine Premium" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinepremium.png" group-title="Filmes e Séries",Telecine Premium (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/3a6c4740e3b53d051f798c591df5cc8e/error.txt
 #EXTINF:-1 tvg-chno="147" tvg-name="Telecine Touch" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinetouch.png" group-title="Filmes e Séries",Telecine Touch (Opção 1)
 https://live.lixe.net/hls/g3/Telecine%20Touch%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="147" tvg-name="Telecine Touch" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinetouch.png" group-title="Filmes e Séries",Telecine Touch (Opção 2)
-https://live.lixe.net/hls/g3/Telecine%20Touch%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="147" tvg-name="Telecine Touch" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinetouch.png" group-title="Filmes e Séries",Telecine Touch (Opção 3)
 https://live.lixe.net/hls/g3/Telecine%20Touch%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="147" tvg-name="Telecine Touch" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinetouch.png" group-title="Filmes e Séries",Telecine Touch (Opção 3)
+https://live.lixe.net/hls/g3/Telecine%20Touch%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="147" tvg-name="Telecine Touch" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/telecinetouch.png" group-title="Filmes e Séries",Telecine Touch (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/9eb5a5f6a573b7703a7e331f7de5ca59/error.txt
 #EXTINF:-1 tvg-chno="148" tvg-name="TNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tnt.png" group-title="Filmes e Séries",TNT (Opção 1)
-https://live.lixe.net/hls/g3/TNT%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="148" tvg-name="TNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tnt.png" group-title="Filmes e Séries",TNT (Opção 2)
 https://live.lixe.net/hls/g3/TNT%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="148" tvg-name="TNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tnt.png" group-title="Filmes e Séries",TNT (Opção 3)
+#EXTINF:-1 tvg-chno="148" tvg-name="TNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tnt.png" group-title="Filmes e Séries",TNT (Opção 2)
 https://live.lixe.net/hls/g3/TNT%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="148" tvg-name="TNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tnt.png" group-title="Filmes e Séries",TNT (Opção 3)
+https://live.lixe.net/hls/g3/TNT%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="148" tvg-name="TNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tnt.png" group-title="Filmes e Séries",TNT (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/78ccc3327961abc677d3cf00604a8cdd/error.txt
 #EXTINF:-1 tvg-chno="148" tvg-name="TNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tnt.png" group-title="Filmes e Séries",TNT (Opção 5)
@@ -656,15 +658,15 @@ https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="149" tvg-name="TNT Novelas" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tntnovelas.png" group-title="Filmes e Séries",TNT Novelas (Opção 2)
 https://live.lixe.net/hls/g3/TNT%20Novelas%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="149" tvg-name="TNT Novelas" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tntnovelas.png" group-title="Filmes e Séries",TNT Novelas (Opção 3)
-https://eitvplay.appmembers.com.br/event157/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-#EXTINF:-1 tvg-chno="149" tvg-name="TNT Novelas" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tntnovelas.png" group-title="Filmes e Séries",TNT Novelas (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/4c711e8145561ceaecf5545f0e158b6e/error.txt
+#EXTINF:-1 tvg-chno="149" tvg-name="TNT Novelas" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tntnovelas.png" group-title="Filmes e Séries",TNT Novelas (Opção 4)
+https://eitvplay.appmembers.com.br/event157/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-chno="150" tvg-name="TNT Séries" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tntseries.png" group-title="Filmes e Séries",TNT Séries (Opção 1)
 https://live.lixe.net/hls/g3/TNT%20SERIES%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="150" tvg-name="TNT Séries" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tntseries.png" group-title="Filmes e Séries",TNT Séries (Opção 2)
-https://live.lixe.net/hls/g3/TNT%20SERIES%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="150" tvg-name="TNT Séries" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tntseries.png" group-title="Filmes e Séries",TNT Séries (Opção 3)
 https://live.lixe.net/hls/g3/TNT%20SERIES%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="150" tvg-name="TNT Séries" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tntseries.png" group-title="Filmes e Séries",TNT Séries (Opção 3)
+https://live.lixe.net/hls/g3/TNT%20SERIES%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="150" tvg-name="TNT Séries" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tntseries.png" group-title="Filmes e Séries",TNT Séries (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/ea8d1dba4ddc5953af660154377dba7b/error.txt
 #EXTINF:-1 tvg-chno="151" tvg-name="TV Cine Action" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/7u3dQv/logo.png" group-title="Filmes e Séries",TV Cine Action
@@ -686,11 +688,11 @@ https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/dff0
 #EXTINF:-1 tvg-chno="156" tvg-name="USA Network" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/usa.png" group-title="Filmes e Séries",USA Network
 https://live.lixe.net/hls/g3/USA%20Network%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="157" tvg-name="Warner" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/warnerchannel.png" group-title="Filmes e Séries",Warner (Opção 1)
-https://live.lixe.net/hls/g3/Warner%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="157" tvg-name="Warner" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/warnerchannel.png" group-title="Filmes e Séries",Warner (Opção 2)
-https://live.lixe.net/hls/g3/Warner%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="157" tvg-name="Warner" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/warnerchannel.png" group-title="Filmes e Séries",Warner (Opção 3)
 https://live.lixe.net/hls/g3/Warner%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="157" tvg-name="Warner" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/warnerchannel.png" group-title="Filmes e Séries",Warner (Opção 2)
+https://live.lixe.net/hls/g3/Warner%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="157" tvg-name="Warner" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/warnerchannel.png" group-title="Filmes e Séries",Warner (Opção 3)
+https://live.lixe.net/hls/g3/Warner%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="157" tvg-name="Warner" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/warnerchannel.png" group-title="Filmes e Séries",Warner (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/578101216c49f885ffe5c9444547ad8a/error.txt
 #EXTINF:-1 tvg-chno="158" tvg-name="MAX 01" tvg-type="live" tvg-logo="http://www.fontedecanais.gs/logos/canais/max.png" group-title="Filmes e Séries",MAX 01
@@ -710,15 +712,15 @@ https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%204%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="163" tvg-name="Apple TV 01" tvg-type="live" tvg-logo="https://1.embedcanaisdetv.com/images/appletv1.png" group-title="Esportes",Apple TV 01
 https://live.lixe.net/hls/g3/Apple%20TV%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="164" tvg-name="Band Sports" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports (Opção 1)
-https://live.lixe.net/hls/g3/BAND%20Sports%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="164" tvg-name="Band Sports" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports (Opção 2)
 https://live.lixe.net/hls/g3/BAND%20Sports%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="164" tvg-name="Band Sports" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports (Opção 2)
+https://live.lixe.net/hls/g3/BAND%20Sports%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="164" tvg-name="Band Sports" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports (Opção 3)
 https://live.lixe.net/hls/g3/BAND%20Sports%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="164" tvg-name="Band Sports" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports (Opção 4)
-https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/f9de8f5eff875f0d247d9364438f9026/error.txt
-#EXTINF:-1 tvg-chno="164" tvg-name="Band Sports" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports (Opção 5)
 https://video41.mais.uol.com.br/live/290.mpd
+#EXTINF:-1 tvg-chno="164" tvg-name="Band Sports" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports (Opção 5)
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/f9de8f5eff875f0d247d9364438f9026/error.txt
 #EXTINF:-1 tvg-chno="164" tvg-name="Band Sports" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports (Opção 6)
 https://eitvplay.appmembers.com.br/event29/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-chno="165" tvg-name="Canal GOAT" tvg-type="live" tvg-logo="https://pub.itheone.org/epg-logos/2026-10-20-v2/canal-goat.png" group-title="Esportes",Canal GOAT
@@ -794,17 +796,17 @@ https://live.lixe.net/hls/g3/Paramount%2B%203%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="190" tvg-name="Paramount+ 05" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/ugUsUx/logo.png" group-title="Esportes",Paramount+ 05
 https://live.lixe.net/hls/g3/Paramount%2B%205%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="191" tvg-name="Premiere 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 2 (Opção 1)
-https://live.lixe.net/hls/g3/PREMIERE%202%20HD%20TV/index.m3u8
+https://live.lixe.net/hls/g3/PREMIERE%202%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="191" tvg-name="Premiere 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 2 (Opção 2)
 https://live.lixe.net/hls/g3/PREMIERE%202%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="191" tvg-name="Premiere 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 2 (Opção 3)
-https://live.lixe.net/hls/g3/PREMIERE%202%20HD%2B%20TV/index.m3u8
+https://live.lixe.net/hls/g3/PREMIERE%202%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="191" tvg-name="Premiere 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 2 (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/0f9fd10ff63092f5f7c331793495a9e9/error.txt
 #EXTINF:-1 tvg-chno="192" tvg-name="Premiere 3" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 3 (Opção 1)
-https://live.lixe.net/hls/g3/PREMIERE%203%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="192" tvg-name="Premiere 3" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 3 (Opção 2)
 https://live.lixe.net/hls/g3/PREMIERE%203%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="192" tvg-name="Premiere 3" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 3 (Opção 2)
+https://live.lixe.net/hls/g3/PREMIERE%203%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="192" tvg-name="Premiere 3" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 3 (Opção 3)
 https://live.lixe.net/hls/g3/PREMIERE%203%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="192" tvg-name="Premiere 3" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 3 (Opção 4)
@@ -822,11 +824,11 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/tirjor64kh/
 #EXTINF:-1 tvg-chno="193" tvg-name="Premiere 4" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 4 (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/e43ae98d8e7e336dc810eb4361667b78/error.txt
 #EXTINF:-1 tvg-chno="194" tvg-name="Premiere 5" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 5 (Opção 1)
-https://live.lixe.net/hls/g3/PREMIERE%205%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="194" tvg-name="Premiere 5" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 5 (Opção 2)
-https://live.lixe.net/hls/g3/PREMIERE%205%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="194" tvg-name="Premiere 5" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 5 (Opção 3)
 https://live.lixe.net/hls/g3/PREMIERE%205%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="194" tvg-name="Premiere 5" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 5 (Opção 2)
+https://live.lixe.net/hls/g3/PREMIERE%205%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="194" tvg-name="Premiere 5" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 5 (Opção 3)
+https://live.lixe.net/hls/g3/PREMIERE%205%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="194" tvg-name="Premiere 5" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 5 (Opção 4)
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd
 #EXTINF:-1 tvg-chno="194" tvg-name="Premiere 5" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 5 (Opção 5)
@@ -834,9 +836,9 @@ https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/e275
 #EXTINF:-1 tvg-chno="195" tvg-name="Premiere 6" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/premiere.png" group-title="Esportes",Premiere 6 (Opção 1)
 https://live.lixe.net/hls/g3/PREMIERE%206%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="195" tvg-name="Premiere 6" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/premiere.png" group-title="Esportes",Premiere 6 (Opção 2)
-https://live.lixe.net/hls/g3/PREMIERE%206%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="195" tvg-name="Premiere 6" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/premiere.png" group-title="Esportes",Premiere 6 (Opção 3)
 https://live.lixe.net/hls/g3/PREMIERE%206%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="195" tvg-name="Premiere 6" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/premiere.png" group-title="Esportes",Premiere 6 (Opção 3)
+https://live.lixe.net/hls/g3/PREMIERE%206%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="195" tvg-name="Premiere 6" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/premiere.png" group-title="Esportes",Premiere 6 (Opção 4)
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/0bmtb2fxcj/out/v1/b5f50c3632264d32bf857652f631b0fb/cenc.mpd
 #EXTINF:-1 tvg-chno="196" tvg-name="Premiere 7" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 7 (Opção 1)
@@ -848,9 +850,9 @@ https://live.lixe.net/hls/g3/PREMIERE%208%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="197" tvg-name="Premiere 8" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/premiere.png" group-title="Esportes",Premiere 8 (Opção 2)
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/2s8gkqz2id/out/v1/41da2546a9a34238b8615d3beb4ee600/cenc.mpd
 #EXTINF:-1 tvg-chno="198" tvg-name="Premiere Clubes" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere Clubes (Opção 1)
-https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="198" tvg-name="Premiere Clubes" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere Clubes (Opção 2)
 https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="198" tvg-name="Premiere Clubes" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere Clubes (Opção 2)
+https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="198" tvg-name="Premiere Clubes" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere Clubes (Opção 3)
 https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="198" tvg-name="Premiere Clubes" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere Clubes (Opção 4)
@@ -874,19 +876,19 @@ https://live.lixe.net/hls/g3/Sport%20TV%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="206" tvg-name="SporTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Esportes",SporTV (Opção 1)
 https://live.lixe.net/hls/g3/SporTV%204K%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="206" tvg-name="SporTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Esportes",SporTV (Opção 2)
-https://live.lixe.net/hls/g3/SporTV%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="206" tvg-name="SporTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Esportes",SporTV (Opção 3)
-https://live.lixe.net/hls/g3/SporTV%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="206" tvg-name="SporTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Esportes",SporTV (Opção 4)
 https://live.lixe.net/hls/g3/SporTV%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="206" tvg-name="SporTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Esportes",SporTV (Opção 3)
+https://live.lixe.net/hls/g3/SporTV%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="206" tvg-name="SporTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Esportes",SporTV (Opção 4)
+https://live.lixe.net/hls/g3/SporTV%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="206" tvg-name="SporTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Esportes",SporTV (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/6e200002c87d2ffec1bc71ec94eca317/error.txt
 #EXTINF:-1 tvg-chno="207" tvg-name="SporTV 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv2.png" group-title="Esportes",SporTV 2 (Opção 1)
 https://live.lixe.net/hls/g3/SporTV2%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="207" tvg-name="SporTV 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv2.png" group-title="Esportes",SporTV 2 (Opção 2)
-https://live.lixe.net/hls/g3/SporTV2%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="207" tvg-name="SporTV 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv2.png" group-title="Esportes",SporTV 2 (Opção 3)
 https://live.lixe.net/hls/g3/SporTV2%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="207" tvg-name="SporTV 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv2.png" group-title="Esportes",SporTV 2 (Opção 3)
+https://live.lixe.net/hls/g3/SporTV2%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="207" tvg-name="SporTV 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv2.png" group-title="Esportes",SporTV 2 (Opção 4)
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc.mpd
 #EXTINF:-1 tvg-chno="207" tvg-name="SporTV 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv2.png" group-title="Esportes",SporTV 2 (Opção 5)
@@ -894,17 +896,17 @@ https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/c199
 #EXTINF:-1 tvg-chno="208" tvg-name="SporTV 3" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv3.png" group-title="Esportes",SporTV 3 (Opção 1)
 https://live.lixe.net/hls/g3/SporTV3%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="208" tvg-name="SporTV 3" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv3.png" group-title="Esportes",SporTV 3 (Opção 2)
-https://live.lixe.net/hls/g3/SporTV3%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="208" tvg-name="SporTV 3" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv3.png" group-title="Esportes",SporTV 3 (Opção 3)
 https://live.lixe.net/hls/g3/SporTV3%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="208" tvg-name="SporTV 3" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv3.png" group-title="Esportes",SporTV 3 (Opção 3)
+https://live.lixe.net/hls/g3/SporTV3%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="208" tvg-name="SporTV 3" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv3.png" group-title="Esportes",SporTV 3 (Opção 4)
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
 #EXTINF:-1 tvg-chno="208" tvg-name="SporTV 3" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportv3.png" group-title="Esportes",SporTV 3 (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/900d557431515ae28a9458d6a2995e19/error.txt
 #EXTINF:-1 tvg-chno="209" tvg-name="SportyNet" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportynet.png" group-title="Esportes",SportyNet (Opção 1)
-https://live.lixe.net/hls/g3/Sportynet%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="209" tvg-name="SportyNet" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportynet.png" group-title="Esportes",SportyNet (Opção 2)
 https://live.lixe.net/hls/g6/Sportynet%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="209" tvg-name="SportyNet" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportynet.png" group-title="Esportes",SportyNet (Opção 2)
+https://live.lixe.net/hls/g3/Sportynet%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="209" tvg-name="SportyNet" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportynet.png" group-title="Esportes",SportyNet (Opção 3)
 https://live.lixe.net/hls/g3/Sportynet%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="209" tvg-name="SportyNet" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sportynet.png" group-title="Esportes",SportyNet (Opção 4)
@@ -916,9 +918,9 @@ https://live.lixe.net/hls/g3/TNT%20SPORTS%203%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="212" tvg-name="TNT Sports 4" tvg-type="live" group-title="Esportes",TNT Sports 4
 https://live.lixe.net/hls/g3/TNT%20SPORTS%204%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="213" tvg-name="Woohoo" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/woohoo.png" group-title="Esportes",Woohoo (Opção 1)
-https://live.lixe.net/hls/g3/Woohoo%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="213" tvg-name="Woohoo" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/woohoo.png" group-title="Esportes",Woohoo (Opção 2)
 https://live.lixe.net/hls/g4/Woohoo%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="213" tvg-name="Woohoo" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/woohoo.png" group-title="Esportes",Woohoo (Opção 2)
+https://live.lixe.net/hls/g3/Woohoo%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="214" tvg-name="X Sports" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/xsports.png" group-title="Esportes",X Sports (Opção 1)
 https://live.lixe.net/hls/g2/VIVO%209%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="214" tvg-name="X Sports" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/xsports.png" group-title="Esportes",X Sports (Opção 2)
@@ -948,11 +950,11 @@ https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%205%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="226" tvg-name="A Fazenda 18 Sinal 6" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/bhFGgQqR/logo.png" group-title="PPV",A Fazenda 18 Sinal 6
 https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%206%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="227" tvg-name="Combate" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/combate.png" group-title="PPV",Combate (Opção 1)
-https://live.lixe.net/hls/g3/COMBATE%20HD%2B%20TV/index.m3u8
+https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="227" tvg-name="Combate" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/combate.png" group-title="PPV",Combate (Opção 2)
 https://live.lixe.net/hls/g3/COMBATE%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="227" tvg-name="Combate" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/combate.png" group-title="PPV",Combate (Opção 3)
-https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8
+https://live.lixe.net/hls/g3/COMBATE%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="227" tvg-name="Combate" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/combate.png" group-title="PPV",Combate (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/afac70cb1b0cc510f4e25ff13414ef4b/error.txt
 #EXTINF:-1 tvg-chno="228" tvg-name="UFC Fight Pass" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/ufcfightpass.png" group-title="PPV",UFC Fight Pass
@@ -998,17 +1000,17 @@ https://live.lixe.net/hls/g3/Cartoonito%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="243" tvg-name="Cartoonito" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cartoonito.png" group-title="Infantil",Cartoonito (Opção 2)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/7e4ff1e3663d774593f12765cb7e5885/error.txt
 #EXTINF:-1 tvg-chno="244" tvg-name="Discovery Kids" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverykids.png" group-title="Infantil",Discovery Kids (Opção 1)
-https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="244" tvg-name="Discovery Kids" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverykids.png" group-title="Infantil",Discovery Kids (Opção 2)
-https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="244" tvg-name="Discovery Kids" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverykids.png" group-title="Infantil",Discovery Kids (Opção 3)
 https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="244" tvg-name="Discovery Kids" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverykids.png" group-title="Infantil",Discovery Kids (Opção 4)
+#EXTINF:-1 tvg-chno="244" tvg-name="Discovery Kids" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverykids.png" group-title="Infantil",Discovery Kids (Opção 2)
+https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="244" tvg-name="Discovery Kids" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverykids.png" group-title="Infantil",Discovery Kids (Opção 3)
 https://live.lixe.net/hls/g6/DISCOVERY%20KIDS%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="244" tvg-name="Discovery Kids" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverykids.png" group-title="Infantil",Discovery Kids (Opção 4)
+https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="244" tvg-name="Discovery Kids" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverykids.png" group-title="Infantil",Discovery Kids (Opção 5)
-https://eitvplay.appmembers.com.br/event42/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-#EXTINF:-1 tvg-chno="244" tvg-name="Discovery Kids" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverykids.png" group-title="Infantil",Discovery Kids (Opção 6)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/90f2bd69f5e8c28fbbd43bbe4dd623f8/error.txt
+#EXTINF:-1 tvg-chno="244" tvg-name="Discovery Kids" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverykids.png" group-title="Infantil",Discovery Kids (Opção 6)
+https://eitvplay.appmembers.com.br/event42/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-chno="245" tvg-name="Disney Cartoon" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/ycwNvm/logo.png" group-title="Infantil",Disney Cartoon
 https://live.lixe.net/hls/g3/Disney%20Cartoon%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="246" tvg-name="DreamWorks" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/q9SRdS/logo.png" group-title="Infantil",DreamWorks
@@ -1026,9 +1028,9 @@ https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/a171
 #EXTINF:-1 tvg-chno="249" tvg-name="Gloobinho" tvg-type="live" tvg-logo="https://logos.imperioapps.top/GLOBINHO.png" group-title="Infantil",Gloobinho
 https://live.lixe.net/hls/g3/GLOOBINHO%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="250" tvg-name="Hallo Anime" tvg-type="live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7ADMIKcoWq4aOfpDE2I_NGVWNksEjU8Vwx8eRJKtrg&s=10" group-title="Infantil",Hallo Anime (Opção 1)
-https://eitvplay.appmembers.com.br/event120/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-#EXTINF:-1 tvg-chno="250" tvg-name="Hallo Anime" tvg-type="live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7ADMIKcoWq4aOfpDE2I_NGVWNksEjU8Vwx8eRJKtrg&s=10" group-title="Infantil",Hallo Anime (Opção 2)
 https://grupoa.satlabscloud.com.br/HALLO_ANIME/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-chno="250" tvg-name="Hallo Anime" tvg-type="live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7ADMIKcoWq4aOfpDE2I_NGVWNksEjU8Vwx8eRJKtrg&s=10" group-title="Infantil",Hallo Anime (Opção 2)
+https://eitvplay.appmembers.com.br/event120/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-chno="251" tvg-name="Leo & Lully TV" tvg-type="live" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mNFNHKsUigLPQnS8S2soUnUSTBLCMpm0WD89iDmER7=s900-c-k-c0x00ffffff-no-rj" group-title="Infantil",Leo & Lully TV
 https://grupoa.satlabscloud.com.br/LEO_E_LULLY/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="252" tvg-name="NBX TV Kids" tvg-type="live" tvg-logo="https://i.imgur.com/SRX6EPY.png" group-title="Infantil",NBX TV Kids
@@ -1070,17 +1072,17 @@ https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/74a5
 #EXTINF:-1 tvg-chno="261" tvg-name="Discovery Science" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoveryscience.png" group-title="Documentários",Discovery Science (Opção 1)
 https://live.lixe.net/hls/g3/DISCOVERY%20SCIENCE%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="261" tvg-name="Discovery Science" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoveryscience.png" group-title="Documentários",Discovery Science (Opção 2)
-https://eitvplay.appmembers.com.br/event37/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-#EXTINF:-1 tvg-chno="261" tvg-name="Discovery Science" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoveryscience.png" group-title="Documentários",Discovery Science (Opção 3)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/dab187ffc924f21e93cd552f50d77a46/error.txt
+#EXTINF:-1 tvg-chno="261" tvg-name="Discovery Science" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoveryscience.png" group-title="Documentários",Discovery Science (Opção 3)
+https://eitvplay.appmembers.com.br/event37/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-chno="262" tvg-name="Discovery Theater" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Documentários",Discovery Theater (Opção 1)
-https://live.lixe.net/hls/g5/DISCOVERY%20THEATER%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="262" tvg-name="Discovery Theater" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Documentários",Discovery Theater (Opção 2)
 https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="262" tvg-name="Discovery Theater" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Documentários",Discovery Theater (Opção 2)
+https://live.lixe.net/hls/g5/DISCOVERY%20THEATER%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="262" tvg-name="Discovery Theater" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Documentários",Discovery Theater (Opção 3)
-https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="262" tvg-name="Discovery Theater" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Documentários",Discovery Theater (Opção 4)
 https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="262" tvg-name="Discovery Theater" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Documentários",Discovery Theater (Opção 4)
+https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="262" tvg-name="Discovery Theater" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Documentários",Discovery Theater (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/f53f9ba34d6b17da903d008b605fc5e0/error.txt
 #EXTINF:-1 tvg-chno="262" tvg-name="Discovery Theater" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Documentários",Discovery Theater (Opção 6)
@@ -1093,28 +1095,32 @@ https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/969a
 https://eitvplay.appmembers.com.br/event36/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-chno="263" tvg-name="Discovery Turbo" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoveryturbo.png" group-title="Documentários",Discovery Turbo (Opção 4)
 https://grupoa.satlabscloud.com.br/DISCOVERY_TURBO_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8
-#EXTINF:-1 tvg-chno="264" tvg-name="Discovery World" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoveryworld.png" group-title="Documentários",Discovery World
+#EXTINF:-1 tvg-chno="264" tvg-name="Discovery World" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoveryworld.png" group-title="Documentários",Discovery World (Opção 1)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/c11b3298266864b9b9e9aa2dc7d96154/error.txt
+#EXTINF:-1 tvg-chno="264" tvg-name="Discovery World" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/discoveryworld.png" group-title="Documentários",Discovery World (Opção 2)
+https://grupoa.satlabscloud.com.br/DISCOVERY_WORLD_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="265" tvg-name="History" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Documentários",History (Opção 1)
-https://live.lixe.net/hls/g3/History%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="265" tvg-name="History" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Documentários",History (Opção 2)
 https://live.lixe.net/hls/g3/History%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="265" tvg-name="History" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Documentários",History (Opção 2)
+https://live.lixe.net/hls/g3/History%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="265" tvg-name="History" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Documentários",History (Opção 3)
 https://live.lixe.net/hls/g3/History%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="265" tvg-name="History" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Documentários",History (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/9b10261aee3aa1077a89be6828bc6177/error.txt
+#EXTINF:-1 tvg-chno="265" tvg-name="History" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Documentários",History (Opção 5)
+https://grupoa.satlabscloud.com.br/HISTORY_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
 #EXTINF:-1 tvg-chno="266" tvg-name="History 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/history2.png" group-title="Documentários",History 2 (Opção 1)
-https://live.lixe.net/hls/g3/H2%20HD%2B%20TV/index.m3u8
+https://live.lixe.net/hls/g3/H2%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="266" tvg-name="History 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/history2.png" group-title="Documentários",History 2 (Opção 2)
 https://live.lixe.net/hls/g3/H2%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="266" tvg-name="History 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/history2.png" group-title="Documentários",History 2 (Opção 3)
-https://live.lixe.net/hls/g3/H2%20UHD%20TV/index.m3u8
+https://live.lixe.net/hls/g3/H2%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="266" tvg-name="History 2" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/history2.png" group-title="Documentários",History 2 (Opção 4)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/cb9dca1cfcd10f26810662c36e9dfb09/error.txt
 #EXTINF:-1 tvg-chno="267" tvg-name="Band News" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandnews.png" group-title="Notícias",Band News (Opção 1)
-https://live.lixe.net/hls/g3/BAND%20NEWS%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="267" tvg-name="Band News" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandnews.png" group-title="Notícias",Band News (Opção 2)
 https://live.lixe.net/hls/g3/BAND%20NEWS%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="267" tvg-name="Band News" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandnews.png" group-title="Notícias",Band News (Opção 2)
+https://live.lixe.net/hls/g3/BAND%20NEWS%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="267" tvg-name="Band News" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandnews.png" group-title="Notícias",Band News (Opção 3)
 https://live.lixe.net/hls/g4/BAND%20NEWS%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="267" tvg-name="Band News" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/bandnews.png" group-title="Notícias",Band News (Opção 4)
@@ -1142,15 +1148,15 @@ https://live.lixe.net/hls/g3/CNN%20INTERNATIONAL%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="273" tvg-name="EuroNews" tvg-type="live" tvg-logo="https://yt3.googleusercontent.com/mzF9dxkU1hpd_zUYk626Cz_GzyzMUjFjhbVauEiKazpyuOtOx8gRhiiLWpsdeVaD2TTFOBE=s900-c-k-c0x00ffffff-no-rj" group-title="Notícias",EuroNews
 https://eitvplay.appmembers.com.br/event141/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-chno="274" tvg-name="GloboNews" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Notícias",GloboNews (Opção 1)
-https://live.lixe.net/hls/g3/GLOBO%20NEWS%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="274" tvg-name="GloboNews" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Notícias",GloboNews (Opção 2)
 https://live.lixe.net/hls/g6/GLOBO%20News%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="274" tvg-name="GloboNews" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Notícias",GloboNews (Opção 3)
-https://live.lixe.net/hls/g3/GLOBO%20News%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="274" tvg-name="GloboNews" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Notícias",GloboNews (Opção 4)
-https://live.lixe.net/hls/g3/GLOBO%20NEWS%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="274" tvg-name="GloboNews" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Notícias",GloboNews (Opção 5)
+#EXTINF:-1 tvg-chno="274" tvg-name="GloboNews" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Notícias",GloboNews (Opção 2)
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/dsfrp5mjrb/out/v1/9fa07e663bc94e9f93c53726a558478a/cenc.mpd
+#EXTINF:-1 tvg-chno="274" tvg-name="GloboNews" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Notícias",GloboNews (Opção 3)
+https://live.lixe.net/hls/g3/GLOBO%20NEWS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="274" tvg-name="GloboNews" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Notícias",GloboNews (Opção 4)
+https://live.lixe.net/hls/g3/GLOBO%20News%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="274" tvg-name="GloboNews" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Notícias",GloboNews (Opção 5)
+https://live.lixe.net/hls/g3/GLOBO%20NEWS%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="274" tvg-name="GloboNews" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Notícias",GloboNews (Opção 6)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/f4464dfb776590d4b8fc2a4c02282eda/error.txt
 #EXTINF:-1 tvg-chno="275" tvg-name="Jovem Pan News" tvg-type="live" tvg-logo="https://www.tvlogo.org/brazil/jovem-pan-news-br.png" group-title="Notícias",Jovem Pan News (Opção 1)
@@ -1178,11 +1184,11 @@ https://live.lixe.net/hls/g3/SBT%20NEWS%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="278" tvg-name="SBT News" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/sbt-news.png" group-title="Notícias",SBT News (Opção 3)
 https://live.lixe.net/hls/g3/SBT%20NEWS%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="278" tvg-name="SBT News" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/sbt-news.png" group-title="Notícias",SBT News (Opção 4)
-https://sbtnews.maissbt.com/index.m3u8
-#EXTINF:-1 tvg-chno="278" tvg-name="SBT News" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/sbt-news.png" group-title="Notícias",SBT News (Opção 5)
 https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/69a6b0e7-9325-43ce-b174-f88524afda5b:ATL/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
-#EXTINF:-1 tvg-chno="278" tvg-name="SBT News" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/sbt-news.png" group-title="Notícias",SBT News (Opção 6)
+#EXTINF:-1 tvg-chno="278" tvg-name="SBT News" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/sbt-news.png" group-title="Notícias",SBT News (Opção 5)
 https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/159233f9-62d9-43b3-b0dd-480a97b0911e:CHS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
+#EXTINF:-1 tvg-chno="278" tvg-name="SBT News" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/sbt-news.png" group-title="Notícias",SBT News (Opção 6)
+https://sbtnews.maissbt.com/index.m3u8
 #EXTINF:-1 tvg-chno="278" tvg-name="SBT News" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/sbt-news.png" group-title="Notícias",SBT News (Opção 7)
 https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e66e4bbf-be3a-40ed-9f11-30148f86b0df:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
 #EXTINF:-1 tvg-chno="278" tvg-name="SBT News" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/sbt-news.png" group-title="Notícias",SBT News (Opção 8)
@@ -1196,9 +1202,9 @@ https://live.lixe.net/hls/g3/IMPD%20TV%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="282" tvg-name="Rede Gospel" tvg-type="live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rede-gospel-br.png" group-title="Religiosos",Rede Gospel
 https://live.lixe.net/hls/g3/TV%20Rede%20Gospel%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="283" tvg-name="Rede Vida" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/redevida.png" group-title="Religiosos",Rede Vida (Opção 1)
-https://live.lixe.net/hls/g3/Rede%20Vida%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="283" tvg-name="Rede Vida" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/redevida.png" group-title="Religiosos",Rede Vida (Opção 2)
 https://live.lixe.net/hls/g3/Rede%20Vida%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="283" tvg-name="Rede Vida" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/redevida.png" group-title="Religiosos",Rede Vida (Opção 2)
+https://live.lixe.net/hls/g3/Rede%20Vida%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="283" tvg-name="Rede Vida" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/redevida.png" group-title="Religiosos",Rede Vida (Opção 3)
 http://186.219.52.187/rede_vida/index.m3u8
 #EXTINF:-1 tvg-chno="283" tvg-name="Rede Vida" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/redevida.png" group-title="Religiosos",Rede Vida (Opção 4)
@@ -1228,9 +1234,9 @@ https://live.lixe.net/hls/g3/TV%20Pai%20Eterno%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="288" tvg-name="TV Pai Eterno" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tvpaieterno.png" group-title="Religiosos",TV Pai Eterno (Opção 2)
 https://live.lixe.net/hls/g5/TV%20Pai%20Eterno%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="288" tvg-name="TV Pai Eterno" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tvpaieterno.png" group-title="Religiosos",TV Pai Eterno (Opção 3)
-https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/1e48bbd671a8e3e0d09dd0acf41c42c3/error.txt
-#EXTINF:-1 tvg-chno="288" tvg-name="TV Pai Eterno" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tvpaieterno.png" group-title="Religiosos",TV Pai Eterno (Opção 4)
 https://eitvplay.appmembers.com.br/event142/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-chno="288" tvg-name="TV Pai Eterno" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tvpaieterno.png" group-title="Religiosos",TV Pai Eterno (Opção 4)
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/1e48bbd671a8e3e0d09dd0acf41c42c3/error.txt
 #EXTINF:-1 tvg-chno="289" tvg-name="BIS" tvg-type="live" tvg-logo="http://www.fontedecanais.me/logos/canais/bis.png" group-title="Músicas",BIS (Opção 1)
 https://live.lixe.net/hls/g6/BIS%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="289" tvg-name="BIS" tvg-type="live" tvg-logo="http://www.fontedecanais.me/logos/canais/bis.png" group-title="Músicas",BIS (Opção 2)
@@ -1238,13 +1244,13 @@ https://live.lixe.net/hls/g3/BIS%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="289" tvg-name="BIS" tvg-type="live" tvg-logo="http://www.fontedecanais.me/logos/canais/bis.png" group-title="Músicas",BIS (Opção 3)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/fca5cc8e1f2645650b5338e1a1d0dba6/error.txt
 #EXTINF:-1 tvg-chno="290" tvg-name="Multishow" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/multishow.png" group-title="Músicas",Multishow (Opção 1)
-https://live.lixe.net/hls/g3/MULTISHOW%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="290" tvg-name="Multishow" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/multishow.png" group-title="Músicas",Multishow (Opção 2)
-https://live.lixe.net/hls/g2/MULTISHOW%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="290" tvg-name="Multishow" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/multishow.png" group-title="Músicas",Multishow (Opção 3)
-https://live.lixe.net/hls/g3/MULTISHOW%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="290" tvg-name="Multishow" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/multishow.png" group-title="Músicas",Multishow (Opção 4)
 https://live.lixe.net/hls/g3/MULTISHOW%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="290" tvg-name="Multishow" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/multishow.png" group-title="Músicas",Multishow (Opção 2)
+https://live.lixe.net/hls/g3/MULTISHOW%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="290" tvg-name="Multishow" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/multishow.png" group-title="Músicas",Multishow (Opção 3)
+https://live.lixe.net/hls/g2/MULTISHOW%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="290" tvg-name="Multishow" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/multishow.png" group-title="Músicas",Multishow (Opção 4)
+https://live.lixe.net/hls/g3/MULTISHOW%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="290" tvg-name="Multishow" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/multishow.png" group-title="Músicas",Multishow (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/fc12eea41d7826687e8c88566ad137fb/error.txt
 #EXTINF:-1 tvg-chno="291" tvg-name="Music Box Brazil" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/j7NQGW/logo.png" group-title="Músicas",Music Box Brazil
@@ -1252,19 +1258,21 @@ https://live.lixe.net/hls/g3/Music%20Box%20Brazil%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="292" tvg-name="MTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/mtv.png" group-title="Músicas",MTV
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/7f16e1f171bded409add38122ee97e73/error.txt
 #EXTINF:-1 tvg-chno="293" tvg-name="Adult Swim" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/adultswim.png" group-title="Variedades",Adult Swim (Opção 1)
-https://live.lixe.net/hls/g4/Adult%20Swim%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="293" tvg-name="Adult Swim" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/adultswim.png" group-title="Variedades",Adult Swim (Opção 2)
 https://live.lixe.net/hls/g3/Adult%20Swim%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="293" tvg-name="Adult Swim" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/adultswim.png" group-title="Variedades",Adult Swim (Opção 2)
+https://live.lixe.net/hls/g4/Adult%20Swim%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="293" tvg-name="Adult Swim" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/adultswim.png" group-title="Variedades",Adult Swim (Opção 3)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/a8987a61dc14647073b322468ae7d703/error.txt
 #EXTINF:-1 tvg-chno="294" tvg-name="Agro+" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_6ac4676de98f19.60243337.jpg" group-title="Variedades",Agro+ (Opção 1)
-https://live.lixe.net/hls/g3/Agro%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="294" tvg-name="Agro+" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_6ac4676de98f19.60243337.jpg" group-title="Variedades",Agro+ (Opção 2)
 https://live.lixe.net/hls/g3/AgroMais%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="294" tvg-name="Agro+" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_6ac4676de98f19.60243337.jpg" group-title="Variedades",Agro+ (Opção 2)
+https://live.lixe.net/hls/g3/Agro%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="295" tvg-name="Arte 1" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/arte1.png" group-title="Variedades",Arte 1 (Opção 1)
 https://live.lixe.net/hls/g3/Arte%201%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="295" tvg-name="Arte 1" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/arte1.png" group-title="Variedades",Arte 1 (Opção 2)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/a5201397f8e8a8aeb745849ea97b8868/error.txt
+#EXTINF:-1 tvg-chno="295" tvg-name="Arte 1" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/arte1.png" group-title="Variedades",Arte 1 (Opção 3)
+https://grupoa.satlabscloud.com.br/ARTE_1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="296" tvg-name="Canal do Boi" tvg-type="live" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="Variedades",Canal do Boi
 https://live.lixe.net/hls/g3/Canal%20do%20Boi%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="297" tvg-name="Canal Rural" tvg-type="live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/canal-rural-br.png" group-title="Variedades",Canal Rural (Opção 1)
@@ -1294,27 +1302,27 @@ https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/9ebc
 #EXTINF:-1 tvg-chno="302" tvg-name="Food Network" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/foodnetwork.png" group-title="Variedades",Food Network (Opção 3)
 https://eitvplay.appmembers.com.br/event53/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-chno="303" tvg-name="GNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/gnt.png" group-title="Variedades",GNT (Opção 1)
-https://live.lixe.net/hls/g3/GNT%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="303" tvg-name="GNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/gnt.png" group-title="Variedades",GNT (Opção 2)
-https://live.lixe.net/hls/g3/GNT%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="303" tvg-name="GNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/gnt.png" group-title="Variedades",GNT (Opção 3)
 https://live.lixe.net/hls/g3/GNT%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="303" tvg-name="GNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/gnt.png" group-title="Variedades",GNT (Opção 2)
+https://live.lixe.net/hls/g3/GNT%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="303" tvg-name="GNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/gnt.png" group-title="Variedades",GNT (Opção 3)
+https://live.lixe.net/hls/g3/GNT%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="303" tvg-name="GNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/gnt.png" group-title="Variedades",GNT (Opção 4)
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/h9c8z9m1dq/out/v1/9b1b1aa15b4f471ea19674290554499e/cenc.mpd
 #EXTINF:-1 tvg-chno="303" tvg-name="GNT" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/gnt.png" group-title="Variedades",GNT (Opção 5)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/07568bb342c02b44cbe5ba97d9250b67/error.txt
 #EXTINF:-1 tvg-chno="304" tvg-name="HGTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hgtv.png" group-title="Variedades",HGTV (Opção 1)
-https://live.lixe.net/hls/g3/HGTV%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="304" tvg-name="HGTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hgtv.png" group-title="Variedades",HGTV (Opção 2)
 https://live.lixe.net/hls/g3/HGTV%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="304" tvg-name="HGTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hgtv.png" group-title="Variedades",HGTV (Opção 2)
+https://live.lixe.net/hls/g3/HGTV%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="304" tvg-name="HGTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hgtv.png" group-title="Variedades",HGTV (Opção 3)
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/aefb0b7c30a9a46cc92567d02c2a272a/error.txt
 #EXTINF:-1 tvg-chno="304" tvg-name="HGTV" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/hgtv.png" group-title="Variedades",HGTV (Opção 4)
 https://grupoa.satlabscloud.com.br/HGTV_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="305" tvg-name="Modo Viagem" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/t7eYc8/logo.png" group-title="Variedades",Modo Viagem (Opção 1)
-https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="305" tvg-name="Modo Viagem" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/t7eYc8/logo.png" group-title="Variedades",Modo Viagem (Opção 2)
 https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="305" tvg-name="Modo Viagem" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/t7eYc8/logo.png" group-title="Variedades",Modo Viagem (Opção 2)
+https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="306" tvg-name="Netflix Eventos 2026" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/daNhaz/logo.jpg" group-title="Variedades",Netflix Eventos 2026
 https://live.lixe.net/hls/g3/NETFLIX%20Eventos%202026%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="307" tvg-name="Rede Super" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/aUK9JR/logo.png" group-title="Variedades",Rede Super
@@ -1328,9 +1336,9 @@ https://grupoa.satlabscloud.com.br/SABOR_E_ARTE/index.m3u8?token=RGnYBgq1dxRk5Eu
 #EXTINF:-1 tvg-chno="309" tvg-name="Terra Viva" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/76MtB6/logo.png" group-title="Variedades",Terra Viva
 https://live.lixe.net/hls/g3/Terra%20Viva%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="310" tvg-name="TLC" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tlc.png" group-title="Variedades",TLC (Opção 1)
-https://live.lixe.net/hls/g3/TLC%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="310" tvg-name="TLC" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tlc.png" group-title="Variedades",TLC (Opção 2)
 https://live.lixe.net/hls/g3/TLC%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="310" tvg-name="TLC" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tlc.png" group-title="Variedades",TLC (Opção 2)
+https://live.lixe.net/hls/g3/TLC%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="310" tvg-name="TLC" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tlc.png" group-title="Variedades",TLC (Opção 3)
 https://live.lixe.net/hls/g3/TLC%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="310" tvg-name="TLC" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tlc.png" group-title="Variedades",TLC (Opção 4)
@@ -1338,9 +1346,9 @@ https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/194f
 #EXTINF:-1 tvg-chno="310" tvg-name="TLC" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/tlc.png" group-title="Variedades",TLC (Opção 5)
 https://grupoa.satlabscloud.com.br/TLC_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="311" tvg-name="Travel Box Brazil" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/JJBMrD/logo.png" group-title="Variedades",Travel Box Brazil (Opção 1)
-https://live.lixe.net/hls/g3/Travel%20Box%20Brazil%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="311" tvg-name="Travel Box Brazil" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/JJBMrD/logo.png" group-title="Variedades",Travel Box Brazil (Opção 2)
 https://live.lixe.net/hls/g3/Travel%20Box%20Brazil%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="311" tvg-name="Travel Box Brazil" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/JJBMrD/logo.png" group-title="Variedades",Travel Box Brazil (Opção 2)
+https://live.lixe.net/hls/g3/Travel%20Box%20Brazil%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="312" tvg-name="TV Climatempo" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/WqSfgU/logo.png" group-title="Variedades",TV Climatempo
 https://live.lixe.net/hls/g3/TV%20Climatempo%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="313" tvg-name="Kpop TV" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/4eqkzS/logo.png" group-title="Música",Kpop TV
