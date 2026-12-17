@@ -25,13 +25,11 @@ Cœur de Pirate aux Francofolies de La Rochelle	dub=22:333285,26:333285,32:38069
 Cabana 28 - Madrugada do Horror (2017)	dub=20:293743
 Cabana da Morte (2017)	dub=18:449535,20:249094
 Cabana da Possessão (2019)	dub=18:605540,20:42261,20:152819,22:93628,26:93628,32:48063,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783358.mp4
-Cabana do Inferno	dub=22:330011,22:330010,26:330011,26:330010,32:48073,32:66836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783417.mp4	leg=32:66836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787710.mp4
-Cabana do Inferno (2003)	dub=18:11547
+Cabana do Inferno (2003)	dub=18:11547,22:330011,22:330010,26:330011,26:330010,32:48073,32:66836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783417.mp4	leg=32:66836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787710.mp4
 Cabana do Inferno (2016)	dub=18:298584,20:152820
 Cabana do Medo: O Último Fim de Semana do Verão (2024)	dub=18:1363224,20:295220,22:375233,22:375232,26:375233,26:375232,32:253360,32:254714,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795511.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796068.mp4	leg=32:253355,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795266.mp4
 Cabaré com Leonardo & Eduardo Costa (2014)	dub=20:64808
-Cabaré Eldorado O Alvo dos Nazistas	dub=22:200323,22:200322,26:200323,26:200322,32:66833	leg=32:66833,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787679.mp4
-Cabaré Eldorado: O Alvo dos Nazistas (2023)	leg=20:154533
+Cabaré Eldorado: O Alvo dos Nazistas (2023)	dub=22:200323,22:200322,26:200323,26:200322,32:66833	leg=20:154533,32:66833,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787679.mp4
 Cabeça de Nêgo (2021)	dub=18:667241,20:74151,22:386239,22:186799,26:386239,26:186799,32:24431,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778010.mp4
 Cabeças	dub=22:408176,26:408176	leg=18:795087.mp4?lang=leg
 Cabelo & Bigode	dub=32:13674,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775104.mp4
@@ -41,18 +39,15 @@ Cabra-Cega (2004)	dub=18:199889,20:283616,22:125985,26:125985,32:37872,http://en
 Cabra Marcado Para Morrer	dub=18:86320,22:104400,26:104400
 Cabras da Morte (2023)	dub=18:1073079
 Cabras da Peste (2021)	dub=18:799497,20:42262,22:214017,26:214017,32:2571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803392.mp4
-Cabrini	dub=22:302720,22:302717,26:302720,26:302717,32:24435,32:66830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778036.mp4	leg=32:66830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787656.mp4
-Cabrini (2024)	dub=20:253321
-Cabrito	dub=22:295694,26:295694,32:37877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781262.mp4
-Cabrito (2020)	dub=20:250228,20:283626
+Cabrini (2024)	dub=20:253321,22:302720,22:302717,26:302720,26:302717,32:24435,32:66830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778036.mp4	leg=32:66830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787656.mp4
+Cabrito (2020)	dub=20:250228,20:283626,22:295694,26:295694,32:37877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781262.mp4
 Caça a Testemunha	dub=18:498849
 Caça ao Terrorista	dub=18:18355,22:396191,22:396190,26:396191,26:396190,32:315711,32:315679,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801450.mp4	leg=32:315679,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801375.mp4
 Caça aos Gângsteres	dub=18:82682,22:114380,26:114380,32:24587,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778177.mp4
 Caça às Bruxas	dub=18:23047,22:367028,22:367027,26:367028,26:367027,32:97831,32:97974,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804570.mp4	leg=32:97974,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794561.mp4
 Caça Explosiva (2021)	dub=18:797501,20:293836,22:372948,26:372948,32:251181,32:254716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796130.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804984.mp4
 Caca-Fantasmas (2016)	dub=18:43074,22:349034,22:349033,26:349034,26:349033,32:13839,32:67265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775418.mp4	leg=32:67265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787712.mp4
-Caca Fantasmas Na Trilha Do Gelo	dub=22:34179,26:34179,32:13678,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775131.mp4
-Caça-Fantasmas - Na Trilha do Gelo (2015)	dub=20:285317
+Caça-Fantasmas - Na Trilha do Gelo (2015)	dub=20:285317,22:34179,26:34179,32:13678,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775131.mp4
 Caça Implacável (2022)	dub=18:961484,20:145425,22:178825,22:178807,26:178825,26:178807,32:2703,32:67234,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803030.mp4	leg=20:154563,32:67234,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787781.mp4
 Caça Invisível (2021)	dub=18:853588,20:65551,22:127459,22:127437,26:127459,26:127437,32:2704,32:67239,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803060.mp4	leg=20:154555,32:67239,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787808.mp4
 Caça Jurássica	leg=18:848278.mp4?lang=leg
@@ -70,9 +65,7 @@ Caçada Humana (2019)	dub=18:639477,20:159111,22:219952,22:219951,26:219952,26:2
 Caçada Implacável (2010)	dub=18:46713,20:152838
 Caçada Jurássica	dub=22:124506,26:124506,32:67275	leg=32:67275,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787773.mp4
 Caçada Mortal (2014)	dub=20:216636
-Caçada Sangrenta	dub=18:192920,32:377,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804966.mp4	leg=32:67270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787744.mp4
-Caçada Sangrenta [1084222]	dub=18:1084222
-Caçada Sangrenta [155554]	dub=18:155554,22:387042,22:352274,26:387042,26:352274,32:377,32:67270
+Caçada Sangrenta	dub=18:192920,22:387042,22:352274,26:387042,26:352274,32:377,32:67270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804966.mp4	leg=32:67270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787744.mp4
 Caçada Selvagem (2019)	dub=18:525657,20:127401,22:167212,22:167211,26:167212,26:167211,32:2716,32:67290,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803150.mp4	leg=20:154562,32:67290,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787854.mp4
 Caçada Sem Regras	dub=18:152578,22:349036,22:349035,26:349036,26:349035,32:2720,32:67280,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803183.mp4	leg=32:67280,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787802.mp4
 Caçada sem Trégua	dub=22:386340,22:386339,26:386340,26:386339,32:308336,32:308360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805094.mp4	leg=32:308360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799961.mp4
@@ -104,23 +97,19 @@ Caçadores de Lobisomem (2022)	dub=18:870671,20:239447,20:218800
 Caçadores de Mentes (2004)	dub=18:16617,20:297541,22:313100,22:313099,26:313100,26:313099,32:44121,32:67320,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782377.mp4	leg=32:67320,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787455.mp4
 Caçadores de Obras-Primas (2014)	dub=18:152760,20:695,22:33978,26:33978,32:24583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778155.mp4
 Caçadores de Recompensa	dub=18:209504
-Caçadores de Recompensas	dub=22:62554,26:62554,32:2732,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803312.mp4
+Caçadores de Recompensas (2022)	dub=22:62554,26:62554,32:2732,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803312.mp4
 Caçadores de Tesouros	dub=18:435848,22:141524,26:141524,32:2746,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802947.mp4
-Caçadores de Trolls A Ascensão dos Titãs	dub=18:730840,22:113037,26:113037,32:9119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774462.mp4
-Caçadores de Trolls: A Ascensão dos Titãs (2021)	dub=20:42696
+Caçadores de Trolls: A Ascensão dos Titãs (2021)	dub=20:42696,18:730840,22:113037,26:113037,32:9119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774462.mp4
 Caçadores de Vampiros (2022)	dub=18:941495,20:143546
 Caçadores do Fim do Mundo (2025)	dub=18:507244,20:275558,22:363796,22:349692,26:363796,26:349692,32:35620,32:67325,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780657.mp4	leg=32:67325,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787485.mp4
-Caçados	dub=22:261637,22:261636,26:261637,26:261636,32:2744,32:67336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802915.mp4	leg=32:67336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787576.mp4
-Caçados (2007)	dub=18:14211,20:239650,20:152840
+Caçados (2007)	dub=18:14211,20:239650,20:152840,22:261637,22:261636,26:261637,26:261636,32:2744,32:67336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802915.mp4	leg=32:67336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787576.mp4
 Caçados (2022)	dub=18:935999,20:236528
-Caçando Assassinos Justiça Feita	dub=22:263782,22:263781,26:263782,26:263781,32:67331	leg=32:67331,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787547.mp4
-Caçando Assassinos: Justiça Feita (2022)	dub=20:238680
+Caçando Assassinos: Justiça Feita (2022)	dub=20:238680,22:263782,22:263781,26:263782,26:263781,32:67331	leg=32:67331,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787547.mp4
 Caçando Assassinos: Morte na Montanha (2022)	dub=18:1060469,20:151397,22:189945,26:189945
 Caçando Assassinos: O Homem Sem Rosto (2023)	dub=18:1098131,20:238689,22:263784,22:263783,26:263784,26:263783,32:67329	leg=32:67329,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787516.mp4
 Caçando Ava Bravo (2022)	dub=18:927341,20:129952,20:152841,22:169697,22:169633,26:169697,26:169633,32:48177,32:67346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783242.mp4	leg=20:154568,32:67346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787626.mp4
 Cacaso na Corda Bamba	dub=22:340423,26:340423
-Cachinhos Dourados e os Três Ursos Morte e Mingau	dub=18:1186274,22:347329,22:347328,26:347329,26:347328,32:48078,32:66841,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783447.mp4	leg=32:66841,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787743.mp4
-Cachinhos Dourados e os Três Ursos: Morte e Mingau (2024)	dub=20:276681
+Cachinhos Dourados e os Três Ursos: Morte e Mingau (2024)	dub=20:276681,18:1186274,22:347329,22:347328,26:347329,26:347328,32:48078,32:66841,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783447.mp4	leg=32:66841,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787743.mp4
 Cachorrinho & Cachorradas	dub=18:68501
 Cactus Jack, o Vilão (1979)	dub=18:163907,20:153371
 Caçula (2024)	dub=18:1158915,20:249104,22:289604,22:289603,26:289604,26:289603,32:313318,32:13856,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801198.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775100.mp4	leg=32:67341,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787604.mp4
@@ -132,21 +121,17 @@ Cada Um na Sua Casa (2015)	dub=18:228161,22:373813,22:373812,26:373813,26:373812
 Cada um Tem a Gêmea que Merece (2011)	dub=18:71880,20:262312,22:20547,26:20547,32:13682,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775159.mp4
 Cada Um Vive Como Quer	dub=18:26617
 Cadafalso	dub=18:1329223,22:409076,22:409075,26:409076,26:409075
-Cadáver	dub=22:202577,22:202576,26:202577,26:202576,32:48083,32:66852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783635.mp4	leg=32:66852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787403.mp4
-Cadaver (2012)	dub=20:64848
+Cadaver (2012)	dub=20:64848,22:202577,22:202576,26:202577,26:202576,32:48083,32:66852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783635.mp4	leg=32:66852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787403.mp4
 Cadáver (2018)	dub=18:434555
 Cadáver (2020)	dub=20:153056,20:285690
 Cadáveres 2	dub=18:14209
 Cadáveres (2006)	dub=18:10085,22:141528,26:141528
-Cadáveres - A Reunião Dos Mortos	dub=18:417180
-Cadáveres - A Reunião Dos Mortos (2016)	dub=20:152822
-Cade a Minha Entrega	dub=22:24931,26:24931,32:13691,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775222.mp4
-Cadê a Minha Entrega (2009)	dub=20:2541
+Cadáveres - A Reunião Dos Mortos (2016)	dub=20:152822,18:417180
+Cadê a Minha Entrega (2009)	dub=20:2541,22:24931,26:24931,32:13691,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775222.mp4
 Cadê Meu Cachorro	dub=18:272726,32:13687,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775191.mp4
 Cadê o Amarildo (2023)	dub=18:1151569,20:153544,22:202731,26:202731
 Cadê os Homens?	dub=18:68202
-Cadê os Morgan	dub=22:108281,26:108281,32:13700,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775293.mp4
-Cadê os Morgan? (2009)	dub=20:285299
+Cadê os Morgan? (2009)	dub=20:285299,22:108281,26:108281,32:13700,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775293.mp4
 Cadê Você Agora!	dub=18:833516,32:9090,32:66855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774056.mp4	leg=32:66855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787429.mp4
 Cadê Você, Bernadette (2019)	dub=20:65062,22:46135,26:46135
 Cadeado do Amor	dub=18:428586
@@ -155,8 +140,7 @@ Cadillac Preto (2003)	dub=18:69217,20:293612,22:337583,22:337582,26:337583,26:33
 Cadillac Records	dub=18:14299,22:242182,26:242182,32:24454,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778125.mp4
 Cães Assassinos (2006)	dub=18:10063,20:278256
 Cães de Aluguel (1992)	dub=18:500,20:249135,22:110243,26:110243,32:44287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782580.mp4
-Cães de Guerra	dub=22:318545,22:318544,26:318545,26:318544,32:3061,32:68932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803377.mp4	leg=32:68932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788069.mp4
-Cães de Guerra (1980)	dub=18:308266,20:2559
+Cães de Guerra (1980)	dub=18:308266,20:2559,22:318545,22:318544,26:318545,26:318544,32:3061,32:68932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803377.mp4	leg=32:68932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788069.mp4
 Cães de Guerra (2016)	dub=20:239465,20:2560
 Cães de Guerra (2024)	dub=20:248605,32:301069	leg=32:301069,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797001.mp4
 Caes de Luta (2013)	dub=18:184712
@@ -178,38 +162,30 @@ Caindo Como Flocos de Neve	dub=18:1298472,22:406950,22:406948,26:406950,26:40694
 Caindo em Pe (2020)	dub=18:597231
 Caindo na Estrada 2: O Jogo da Cerveja	dub=18:20618
 Caindo na Estrada (2000)	dub=18:9285,20:285306,22:376767,22:111584,26:376767,26:111584,32:300910,32:13695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775259.mp4
-Caindo na Real	dub=22:307744,26:307744,32:37886,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781311.mp4
-Caindo na Real (2024)	dub=20:254379	leg=18:2788.mp4?lang=leg
+Caindo na Real (2024)	dub=20:254379,22:307744,26:307744,32:37886,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781311.mp4	leg=18:2788.mp4?lang=leg
 Caipira	dub=18:94363
 CAIR NA DOCE ARMADILHA	dub=32:302849	leg=32:302849,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798663.mp4
 Caiu do Céu	dub=18:13373
 Caixa de Memórias (2022)	dub=20:145888
-Caixa de Passaros	dub=22:21722,26:21722,32:55045,32:48088,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784773.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783659.mp4
-Caixa de Pássaros (2018)	dub=20:3069,20:152823
+Caixa de Pássaros (2018)	dub=20:3069,20:152823,22:21722,26:21722,32:55045,32:48088,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784773.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783659.mp4
 Caixa de Pássaros 4K	dub=22:192109,26:192109,32:55045
 Caixa Postal 1142: O Campo Secreto para Nazistas nos EUA (2021)	dub=18:888910,20:74171.mkv
-Caixa Preta	dub=22:365247,22:365246,26:365247,26:365246,32:48092,32:96748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783679.mp4	leg=32:96748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794104.mp4
-Caixa Preta (2020)	dub=18:663260,20:152824
-Caixa Preta (2021)	dub=20:65063
+Caixa Preta (2020)	dub=18:663260,20:152824,22:365247,22:365246,26:365247,26:365246,32:48092,32:96748
+Caixa Preta (2021)	dub=20:65063,32:48092,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783679.mp4	leg=32:96748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794104.mp4
 Caju, Meu Amigo (2026)	dub=18:1615284,20:282901,22:363179,26:363179
 Cake: Uma Razao para Viver (2014)	dub=18:284276
 CALA A BOCA E CASA COMIGO - SHUT UP AND MARRY ME	dub=32:302083	leg=32:302083,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798146.mp4
-Calafrios	dub=18:27429,32:48095,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783703.mp4	leg=32:66863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787491.mp4
-Calafrios [65989]	dub=18:65989,22:354214,22:354213,26:354214,26:354213,32:48095,32:66863
-Cálculo Mortal	dub=22:112465,22:107780,26:112465,26:107780,32:25069,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778351.mp4
-Cálculo Mortal (2002)	dub=18:11892
+Calafrios	dub=18:27429,22:354214,22:354213,26:354214,26:354213,32:48095,32:66863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783703.mp4	leg=32:66863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787491.mp4
+Cálculo Mortal (2002)	dub=18:11892,22:112465,22:107780,26:112465,26:107780,32:25069,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778351.mp4
 Cálculo Mortal (2020)	dub=18:463870,20:42622
 Caleuche: O Chamado do Mar	dub=18:259586
 Calibre (2018)	dub=18:474051,20:260562
-Calibre 9	dub=22:196780,22:196760,26:196780,26:196760,32:2575,32:66847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802916.mp4	leg=32:66847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787372.mp4
-Calibre 9 (2020)	dub=20:260563
-Califórnia	dub=22:30376,26:30376,32:37895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781356.mp4
-Califórnia (1947)	dub=18:111459,20:153370
-Califórnia (2015)	dub=18:362876,20:283625
+Calibre 9 (2020)	dub=20:260563,22:196780,22:196760,26:196780,26:196760,32:2575,32:66847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802916.mp4	leg=32:66847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787372.mp4
+Califórnia (1947)	dub=18:111459,20:153370,22:30376,26:30376,32:37895
+Califórnia (2015)	dub=18:362876,20:283625,32:37895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781356.mp4
 Califórnia, Terra do Ouro	dub=18:20237,22:112965,26:112965
-Calígula O Corte Final	dub=22:347330,26:347330,32:66874	leg=32:66874,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787580.mp4
 Calígula: O Corte Final (2023) (2024)	leg=20:257704
-Calígula: O Corte Final (2024)	dub=20:257261
+Calígula: O Corte Final (2024)	dub=20:257261,22:347330,26:347330,32:66874	leg=32:66874,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787580.mp4
 Call in the Cheapskates	dub=18:858213,22:342745,22:342744,26:342745,26:342744,32:66858	leg=32:66858,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787460.mp4
 Call Jane LEG (2022)	leg=20:145979
 Call Me by Your Name	dub=22:101672,26:101672,32:66868	leg=32:66868,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787522.mp4
@@ -217,8 +193,7 @@ Call Me Mother	dub=22:394310,26:394310,32:313717	leg=32:313717,http://encontreaq
 Call of the Unseen (2022)	leg=20:154532
 Call to Duty - Fora de Alcance	dub=18:382542,22:384661,22:384660,26:384661,26:384660,32:307364,32:307392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805046.mp4	leg=32:307392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799582.mp4
 Calm with Horses	dub=18:574396
-Calmaria	dub=22:23818,26:23818,32:44078,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782492.mp4
-Calmaria (2019)	dub=18:452832,20:3070
+Calmaria (2019)	dub=18:452832,20:3070,22:23818,26:23818,32:44078,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782492.mp4
 Calor Mortal (2022)	dub=18:1015963,20:217764,22:239783,22:239782,26:239783,26:239782,32:2579,32:66869,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802948.mp4	leg=32:66869,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787551.mp4
 Calor Mortífero (2024)	dub=18:1108566,20:248762,22:287377,22:287375,26:287377,26:287375,32:55050,32:44082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784800.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782520.mp4	leg=32:66876,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787605.mp4
 Calor Mortífero 4K	dub=22:287376,26:287376,32:55050
@@ -234,8 +209,7 @@ Câmera Mortal (2022)	dub=18:759426,20:250167,22:295384,22:295383,26:295384,26:2
 Câmera Oculta	dub=18:215341
 CamGirls	dub=22:403784,22:403783,26:403784,26:403783	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806019.mp4
 Camila Sairá Esta Noite (2022)	dub=18:812089,20:265520,22:329826,22:329825,26:329826,26:329825,32:24449,32:66890,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778103.mp4	leg=32:66890,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787671.mp4
-Camille	dub=22:97598,26:97598,32:66894	leg=32:66894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787724.mp4
-Camille (2019)	leg=20:154534
+Camille (2019)	dub=22:97598,26:97598,32:66894	leg=20:154534,32:66894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787724.mp4
 Camille Claudel	leg=18:11709.mp4?lang=leg
 Camille Claudel Sem Voz	dub=22:392787,26:392787,32:312546,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800981.mp4
 Caminhando com Dinossauros (2013)	dub=18:77951,22:25098,26:25098,32:9094,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774090.mp4
@@ -246,11 +220,9 @@ Caminho Para A Felicidade Perseguicao Da Felicidade	dub=22:389510,22:389509,26:3
 Caminho Para a Liberdade (2022)	dub=18:925341,20:152430,22:197138,22:197136,26:197138,26:197136,32:53043,32:302275,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784495.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797964.mp4	leg=20:154535,32:66896,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787754.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799403.mp4
 CAMINHO PARA FELICIDADE (2020)	dub=32:302164	leg=32:302164,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797860.mp4
 Caminho Selvagem	dub=18:147967
-Caminho Sem Volta	dub=18:19457,32:97023,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794111.mp4	leg=32:97050,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794240.mp4
-Caminho Sem Volta [20782]	dub=18:20782,22:366089,22:366088,26:366089,26:366088,32:97023,32:97050
+Caminho Sem Volta	dub=18:19457,22:366089,22:366088,26:366089,26:366088,32:97023,32:97050,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794111.mp4	leg=32:97050,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794240.mp4
 Caminhos Ásperos	dub=18:6529
-Caminhos Cruzados	dub=22:335692,22:335691,26:335692,26:335691,32:24462,32:66901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777796.mp4	leg=32:66901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787415.mp4
-Caminhos Cruzados (2024)	dub=18:765421,20:267275
+Caminhos Cruzados (2024)	dub=18:765421,20:267275,22:335692,22:335691,26:335692,26:335691,32:24462,32:66901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777796.mp4	leg=32:66901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787415.mp4
 Caminhos da Floresta (2014)	dub=18:224141,22:380514,22:108696,26:380514,26:108696,32:33694,32:290756,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780043.mp4	leg=32:290756,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796913.mp4
 Caminhos da Memória (2021)	dub=18:579047,20:65561,20:126614,22:129575,22:129562,26:129575,26:129562,32:55055,32:35605,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784832.mp4	leg=20:154538,32:66906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787439.mp4
 Caminhos da Memória 4K	dub=22:129567,26:129567,32:55055
@@ -258,13 +230,11 @@ Caminhos da Sobrevivência (2023)	dub=18:973468,20:239491,20:218947,22:245495,22
 Caminhos da Sobrevivência 4K	dub=22:247264,26:247264,32:55065
 Caminhos da Violência (2022)	dub=18:1111330,22:375034,22:375033,26:375034,26:375033,32:253649,32:253340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795400.mp4	leg=32:253340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795385.mp4
 Caminhos De Sangue (2019)	dub=18:550156,22:288512,22:288511,26:288512,26:288511,32:2586,32:66917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803013.mp4	leg=32:66917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787500.mp4
-Caminhos do Crime	dub=22:372352,22:372351,26:372352,26:372351,32:250903,32:250644,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795187.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795591.mp4	leg=32:250630,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795276.mp4
-Caminhos do Crime (2026)	dub=18:1171145,20:293141
+Caminhos do Crime (2026)	dub=18:1171145,20:293141,22:372352,22:372351,26:372352,26:372351,32:250903,32:250644,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795187.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795591.mp4	leg=32:250630,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795276.mp4
 Caminhos do Crime 4K	dub=22:372408,26:372408,32:250903
 CAMINHOS LONGOS NOS DIAS RESTANTES	dub=32:301486,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797450.mp4
 Caminhos Opostos	dub=18:45022,22:405773,22:405772,26:405773,26:405772,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084963.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084984.mp4
-Caminhos para Olympia	dub=22:149410,22:149409,26:149410,26:149409,32:24471,32:66925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777853.mp4	leg=32:66925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787557.mp4
-Caminhos para Olympia (2019)	leg=20:154536
+Caminhos para Olympia (2019)	dub=22:149410,22:149409,26:149410,26:149409,32:24471,32:66925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777853.mp4	leg=20:154536,32:66925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787557.mp4
 Caminhos Perdidos	leg=18:360203.mp4?lang=leg
 Caminhos Perigosos	dub=18:203,22:112402,26:112402,32:24467,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777823.mp4
 Caminhos Tortos (2023)	dub=18:1018754,20:159797,22:221635,22:221634,26:221635,26:221634,32:55070,32:13704,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784950.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775325.mp4	leg=32:66922,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787529.mp4
@@ -274,8 +244,7 @@ Camisa de Força	dub=18:9667,22:320883,26:320883,32:24476,http://encontreaquix.o
 Camisa de Ouro (2022)	dub=18:679018,22:160441,22:160429,26:160441,26:160429,32:24487,32:66932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777967.mp4	leg=20:154539,32:66932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787610.mp4
 Camocim	dub=22:397894,26:397894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801600.mp4
 Camp	dub=18:527969,22:405341,22:405338,26:405341,26:405338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084598.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084606.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084609.mp4
-Camp Courage	dub=22:219959,22:219958,26:219959,26:219958,32:66928	leg=32:66928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787582.mp4
-Camp Courage (2023)	dub=20:159764
+Camp Courage (2023)	dub=20:159764,22:219959,22:219958,26:219959,26:219958,32:66928	leg=32:66928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787582.mp4
 Camp Hideout	dub=22:246545,22:246544,26:246545,26:246544,32:13709,32:66936,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775350.mp4	leg=32:66936,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787631.mp4
 Camp Pleasant Lake (2024)	dub=18:1196646
 Camp Rock 1	dub=22:20548,26:20548,32:13715,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775375.mp4
@@ -286,8 +255,7 @@ Camp Rock 3 (2026)	dub=18:1493400,20:304587,22:392491,22:392490,26:392491,26:392
 Campeão	dub=32:313397,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801040.mp4
 CAMPEAO, ELA NAO E A PESSOA CERTA - CHAMPION, SHE'S NOT THE ONE	dub=32:302839	leg=32:302839,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798825.mp4
 Campeões (2023)	dub=18:933419,20:152587,22:198687,22:198682,26:198687,26:198682,32:13724,32:66943,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775491.mp4	leg=32:66943,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787674.mp4
-Campeonato dos Sonhos	dub=22:204464,22:204463,26:204464,26:204463,32:24481,32:66938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777912.mp4	leg=32:66938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787652.mp4
-Campeonato dos Sonhos (2023)	dub=20:154124
+Campeonato dos Sonhos (2023)	dub=20:154124,22:204464,22:204463,26:204464,26:204463,32:24481,32:66938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777912.mp4	leg=32:66938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787652.mp4
 Campeonex	dub=22:393492,22:393491,26:393492,26:393491,32:313108,32:313123,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801166.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801189.mp4	leg=32:313111,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800818.mp4
 Campo da Morte (2022)	dub=18:739643,22:337413,22:337412,26:337413,26:337412,32:48098,32:66948,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783726.mp4	leg=32:66948,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787700.mp4
 Campo de Batalha	dub=18:91245
@@ -297,12 +265,10 @@ Campo do Medo 4K	dub=22:46136,26:46136,32:55075
 Campo dos Mortos (2014)	dub=18:254426,20:152826
 Campo dos Sonhos	dub=22:313102,22:313101,26:313102,26:313101,32:24485,32:66953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777941.mp4	leg=32:66953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787731.mp4
 Campo Grande	dub=18:356202,22:129521,26:129521,32:24490,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777994.mp4
-Campo Minado	dub=22:21606,26:21606,32:44097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782601.mp4
-Campo Minado (2016)	dub=18:345009,20:287472
+Campo Minado (2016)	dub=18:345009,20:287472,22:21606,26:21606,32:44097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782601.mp4
 Camponeses (2023)	dub=18:734002,20:251538,22:297418,22:297417,26:297418,26:297417,32:24495,32:66963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778019.mp4	leg=32:66963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787792.mp4
 Campos de Esperança	dub=18:160234,22:34180,26:34180,32:24504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778075.mp4
-Camuflagem	dub=18:351984
-Camuflagem [56085]	dub=18:56085
+Camuflagem	dub=18:351984,18:56085
 Can You Ever Forgive Me Legendado	leg=22:22075,26:22075,32:66957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787762.mp4
 Canadá	dub=18:1113583,32:24499,32:66968,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778045.mp4	leg=32:66968,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787447.mp4
 Canadian, Sniper (2023)	dub=18:1148643,20:265562,20:266606
@@ -335,8 +301,7 @@ Canibais: A Selva Maldita (2024)	dub=18:1222064,22:400976,22:400975,26:400976,26
 Canibal	dub=18:209251
 Canina (2024)	dub=18:728949,20:254198,20:285302,22:306697,22:306696,26:306697,26:306696,32:55080,32:13729,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785010.mp4	leg=32:66973,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787509.mp4
 Canina 4K	dub=22:306845,26:306845,32:55080
-Caninos Brancos	dub=22:177166,22:25486,26:177166,26:25486,32:2590,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803045.mp4
-Caninos Brancos (1991)	dub=18:12227,20:304435
+Caninos Brancos (1991)	dub=18:12227,20:304435,22:177166,22:25486,26:177166,26:25486,32:2590,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803045.mp4
 Caninos Brancos 2: A Lenda do Lobo Branco (1994)	dub=18:43643,22:177167,26:177167,32:2583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802981.mp4
 Caninos Brancos (2018)	dub=18:456154
 Cannibal Girls	leg=18:58411.mp4?lang=leg
@@ -350,9 +315,8 @@ Cantos de Trabalho - Cacau	dub=22:341784,26:341784
 Cantos de Trabalho - Cana de Açúcar	dub=22:341785,26:341785
 Cantos de Trabalho - Mutirão	dub=22:341786,26:341786
 Cão Branco	dub=18:47955
-Cão de Briga	dub=22:312766,22:312765,26:312766,26:312765,32:2602,32:68947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803137.mp4	leg=32:68947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788157.mp4
-Cão de Briga (2005)	dub=18:10027
-Cão de Briga (2024)	dub=20:255711	leg=20:261323
+Cão de Briga (2005)	dub=18:10027,22:312766,22:312765,26:312766,26:312765,32:2602,32:68947
+Cão de Briga (2024)	dub=20:255711,32:2602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803137.mp4	leg=20:261323,32:68947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788157.mp4
 Cão De Guarda (2020)	dub=18:710717,20:151344
 Cão de Guerra O Melhor Amigo do Soldado	dub=22:382646,22:382645,26:382646,26:382645,32:301070	leg=32:301070,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797022.mp4
 Cão e Gato (2024)	dub=18:977331,20:239589,20:226699,22:253532,22:253531,26:253532,26:253531,32:14221,32:68937,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775467.mp4	leg=32:68937,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788102.mp4
@@ -380,25 +344,22 @@ Capital Humano (2020)	dub=18:569711,20:42263,22:90729,26:90729,32:2614,http://en
 Capital Inicial - Acústico MTV (2000)	dub=20:64780,22:21958,26:21958
 Capitalismo: Uma História de Amor	dub=18:22074
 Capitão	dub=32:24519,32:67002,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778163.mp4	leg=32:67002,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787640.mp4
-Capitão América	dub=32:35603,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780501.mp4	leg=32:67017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787721.mp4
 Capitão América [106355]	dub=18:106355
 Capitão América [197467]	dub=18:197467,22:315415,22:314663,26:315415,26:314663,32:35603,32:67017
 Capitão América (1979)	dub=20:282342
-Capitão América (1990)	dub=20:282341
+Capitão América (1990)	dub=20:282341,32:35603,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780501.mp4	leg=32:67017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787721.mp4
 Capitão América 2: O Soldado Invernal (2014)	dub=18:100402,20:63905,22:98653,26:98653,32:2622,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803300.mp4	leg=18:100402.mp4?lang=leg
 Capitao America 3: Guerra Civil (2016)	dub=18:271110	leg=18:271110.mp4?lang=leg
 Capitão América: Admirável Mundo Novo (2025)	dub=18:822119,20:261788,22:323810,22:323809,26:323810,26:323809,32:55099,32:35610,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785136.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805727.mp4	leg=18:822119.mp4?lang=leg,20:261360,32:67019,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787751.mp4
 Capitão América Admirável Mundo Novo 4K	dub=22:323953,26:323953,32:55099
-Capitão América Guerra Civil	dub=22:391892,22:391891,26:391892,26:391891,32:2626,32:311858,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803333.mp4	leg=32:311858,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800728.mp4
-Capitão América: Guerra Civil (2016)	dub=20:63906
+Capitão América: Guerra Civil (2016)	dub=20:63906,22:391892,22:391891,26:391892,26:391891,32:2626,32:311858,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803333.mp4	leg=32:311858,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800728.mp4
 Capitão América II (1979)	dub=18:197481,20:282333,22:314665,22:314664,26:314665,26:314664,32:35614,32:67029,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780595.mp4	leg=32:67029,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787809.mp4
 Capitão América: O Primeiro Vingador (2011)	dub=18:1771,20:63907,22:391894,22:391893,26:391894,26:391893,32:2630,32:311859,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803366.mp4	leg=18:1771.mp4?lang=leg,32:311859,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800753.mp4
 Capitão América O Soldado Invernal	dub=22:391896,22:391895,26:391896,26:391895,32:311828,32:311860,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805043.mp4	leg=32:311860,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800781.mp4
 Capitão Astúcia (2025)	dub=18:966149,20:299392,22:381783,22:381782,26:381783,26:381782,32:301371,32:301034,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797327.mp4	leg=32:301034,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796871.mp4
 Capitão Coragem	dub=18:60713
 Capitão Cueca - Feliz Mega natal	dub=18:768509,22:352903,22:352902,26:352903,26:352902,32:9097,32:67023,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774123.mp4	leg=32:67023,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787780.mp4
-Capitão Dentes de Sabre e o Diamante Mágico	dub=22:40584,26:40584,32:9105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774191.mp4
-Capitão Dentes de Sabre e o Diamante Mágico (2020)	dub=20:42050
+Capitão Dentes de Sabre e o Diamante Mágico (2020)	dub=20:42050,22:40584,26:40584,32:9105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774191.mp4
 Capitão Fantástico (2016)	dub=18:334533,20:2542,22:352198,22:352197,26:352198,26:352197,32:13746,32:67033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775149.mp4	leg=32:67033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787835.mp4
 Capitão Harlock Pirata do Espaço	dub=18:192577
 Capitão Hook: As Marés Malditas (2025)	dub=18:1511789,20:303188,22:388278,22:388277,26:388278,26:388277,32:309585,32:309592,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800245.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805210.mp4	leg=32:309587,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800090.mp4
@@ -446,8 +407,7 @@ Carga	dub=18:474245
 Carga Bruta	dub=22:22525,26:22525,32:2646,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803061.mp4
 Carga Explosiva 2 (2005)	dub=18:9335,20:258195,22:19965,26:19965,32:2662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803185.mp4
 Carga Explosiva (2002)	dub=18:4108,20:258193,22:19967,26:19967,32:2650,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803091.mp4
-Carga Explosiva 3	dub=22:349846,22:19966,26:349846,26:19966,32:2654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803121.mp4
-Carga Explosiva 3 (2008)	dub=20:258194
+Carga Explosiva 3 (2008)	dub=20:258194,22:349846,22:19966,26:349846,26:19966,32:2654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803121.mp4
 Carga Explosiva: O Legado (2015)	dub=18:287948,20:258192,22:406474,22:406473,26:406474,26:406473,32:2658,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803152.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085560.mp4
 Carga Final (2025)	dub=18:1444327,20:282640
 Carga Máxima (2023)	dub=18:818511,20:159578,22:216990,26:216990,32:55108,32:2666,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785195.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803217.mp4
@@ -463,9 +423,8 @@ Carlos Ghosn - The Last Flight	dub=22:142444,22:142416,26:142444,26:142416,32:67
 Carlos Lacerda - A Voz que Abalou o Brasil	dub=18:1793755,22:400311,22:400310,26:400311,26:400310,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802297.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802172.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802156.mp4
 Carlos Lacerda - A Voz que Abalou o Brasil 4K	dub=22:400480,26:400480
 CARMA NO DIA DO SEU CASAMENTO	dub=32:301874,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797601.mp4
-Carmen	dub=22:188915,22:188913,26:188915,26:188913,32:24523,32:67082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777803.mp4	leg=32:67082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787683.mp4
-Carmen (2022)	dub=18:763261	leg=20:154546
-Carmen (2023)	dub=20:159452
+Carmen (2022)	dub=18:763261,22:188915,22:188913,26:188915,26:188913,32:24523,32:67082	leg=20:154546
+Carmen (2023)	dub=20:159452,32:24523,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777803.mp4	leg=32:67082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787683.mp4
 Carmen Miranda	dub=22:395241,26:395241,32:314610,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801586.mp4
 Carmen Miranda: Bananas Is My Business	dub=18:255546,22:320220,26:320220
 Carmo	dub=18:120095,22:139238,26:139238,32:24528,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777831.mp4
@@ -479,14 +438,11 @@ Carol	dub=18:258480,22:301797,26:301797,32:41660,http://encontreaquix.org:80/mov
 Carolina Caroline	dub=22:398595,26:398595	leg=18:1329471.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801745.mp4
 Carona Aterrorizante (2023)	dub=18:957314,20:217747,22:239834,22:239832,26:239834,26:239832,32:55118,32:48123,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784805.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783338.mp4	leg=32:67102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787833.mp4
 Carona Aterrorizante 4K	dub=22:246546,26:246546,32:55118
-Caros Camaradas Trabalhadores em Luta	dub=22:113036,26:113036,32:24533,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777857.mp4
-Caros Camaradas! Trabalhadores em Luta (2020)	dub=20:42697
-Carrasco Americano	dub=22:203336,22:203335,26:203336,26:203335,32:44105,32:67097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782651.mp4	leg=32:67097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787806.mp4
-Carrasco Americano (2019)	dub=20:153576
+Caros Camaradas! Trabalhadores em Luta (2020)	dub=20:42697,22:113036,26:113036,32:24533,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777857.mp4
+Carrasco Americano (2019)	dub=20:153576,22:203336,22:203335,26:203336,26:203335,32:44105,32:67097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782651.mp4	leg=32:67097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787806.mp4
 CARREGANDO SEUS BEBES, ROUBANDO SEU CORACAO	dub=32:302259	leg=32:302259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797931.mp4
-Carrie A Estranha	dub=22:177696,26:177696,32:48128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783361.mp4
-Carrie: A Estranha (2002)	dub=18:7342
-Carrie: A Estranha (2013)	dub=18:7340,20:152832
+Carrie: A Estranha (2002)	dub=18:7342,22:177696,26:177696,32:48128
+Carrie: A Estranha (2013)	dub=18:7340,20:152832,32:48128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783361.mp4
 Carro Rei (2022)	dub=18:778629,20:125358,22:194873,26:194873,32:35617,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780624.mp4
 Carros 2 (2011)	dub=18:49013,20:21039,22:100007,26:100007,32:9106,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774225.mp4
 Carros (2006)	dub=18:920,20:2769,22:100006,26:100006,32:9101,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774156.mp4
@@ -510,14 +466,12 @@ Cartas de Redenção (2026)	dub=18:1458857,20:307564,22:399406,22:399405,26:3994
 Cartas de Redenção 4K	dub=22:399846,26:399846
 Cartas Marcadas (2022)	dub=18:1055064,20:145907
 Cartas na Mesa	dub=18:10220,22:394773,22:394772,26:394773,26:394772,32:24537,32:314490,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777889.mp4	leg=32:314490,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801575.mp4
-Cartas Para Deus	dub=22:108282,26:108282,32:40727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805370.mp4
-Cartas Para Deus (2010)	dub=18:1339423,20:239628,20:6048
+Cartas Para Deus (2010)	dub=18:1339423,20:239628,20:6048,22:108282,26:108282,32:40727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805370.mp4
 Cartas para Julieta (2010)	dub=18:37056,20:1021,22:376768,22:119731,26:376768,26:119731,32:13778,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775522.mp4
 Cartas Para Quem Ficou (2018)	dub=18:516516,22:68437,26:68437,32:24542,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777918.mp4
 Carteiro Paulo - O Filme	dub=18:245685
-Carter	dub=32:2688,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803380.mp4	leg=32:67087,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787745.mp4
 Carter [800345]	dub=18:800345,22:169139,22:169131,26:169139,26:169131,32:2688,32:67087
-Carter (2022)	dub=18:7214,20:128462	leg=20:154547
+Carter (2022)	dub=18:7214,20:128462,32:2688,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803380.mp4	leg=20:154547,32:67087,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787745.mp4
 Carter, o Vingador (1971)	dub=18:1485
 Cartões de Natal (2019)	dub=18:626319,22:161535,22:161534,26:161535,26:161534,32:39737,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781591.mp4	leg=20:154548
 Carvana	dub=22:371865,26:371865
@@ -528,9 +482,8 @@ Carved	dub=22:292827,26:292827,32:67107	leg=32:67107,http://encontreaquix.org:80
 Casa Amor (2015)	dub=18:1278666,20:285334
 Casa Amor Exclusive for Ladies	dub=22:141533,26:141533,32:13769,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775486.mp4
 ¡Casa Bonita Mi Amor!	dub=22:291252,26:291252,32:96393	leg=32:96393,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794043.mp4
-Casa Comigo	dub=22:21552,26:21552,32:41665,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781767.mp4
-Casa comigo? (2008)	dub=18:25195,20:1022
-Casa Comigo? (2010)	dub=20:284604
+Casa comigo? (2008)	dub=18:25195,20:1022,32:41665,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781767.mp4
+Casa Comigo? (2010)	dub=20:284604,22:21552,26:21552,32:41665
 Casa Comigo, Cara	dub=22:367030,22:367029,26:367030,26:367029,32:97853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794183.mp4
 Casa da Mae Joana	dub=22:333429,22:20552,26:333429,26:20552,32:13763,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775316.mp4
 Casa da Mae Joana 2	dub=22:20551,26:20551,32:13765,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775347.mp4
@@ -541,21 +494,18 @@ Casa de Areia	dub=18:29262,22:320221,26:320221,32:37919,http://encontreaquix.org
 Casa de Boneca (2022)	leg=20:154551
 Casa de Dinamite (2025)	dub=18:1290159,20:275936,22:349753,22:349752,26:349753,26:349752,32:55127,32:36878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784866.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780952.mp4	leg=32:67112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787479.mp4
 Casa de Dinamite 4K	dub=22:349766,26:349766,32:55127
-Casa de Ga’a	dub=22:276097,22:276096,26:276097,26:276096,32:2692,32:67117,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802931.mp4	leg=32:67117,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787510.mp4
-Casa de Ga’a (2024)	dub=20:245009	leg=20:261397
+Casa de Ga’a (2024)	dub=20:245009,22:276097,22:276096,26:276097,26:276096,32:2692,32:67117,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802931.mp4	leg=20:261397,32:67117,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787510.mp4
 Casa de Gaa (2024)	dub=18:1311550
 Casa De Novia	dub=22:404134,26:404134	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806451.mp4
 Casa de Vidro (2019)	dub=20:40627
-Casa do Carvalho - O Filme	dub=22:227006,26:227006,32:13773,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775505.mp4
-Casa do Carvalho - O Filme (2023)	dub=20:169596
+Casa do Carvalho - O Filme (2023)	dub=20:169596,22:227006,26:227006,32:13773,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775505.mp4
 Casa do Medo	dub=18:235046
 Casa do Tinto	dub=22:403867,26:403867,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805951.mp4
 Casa Encantada	dub=18:688730
 Casa Escura (2014)	dub=18:257093
 Casa Fantasma (2017)	dub=18:359228	leg=18:359228.mp4?lang=leg,20:155065
 Casa Grande (2014)	dub=18:268100,22:385713,26:385713,32:308114	leg=32:308114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800006.mp4
-Casa Gucci	dub=20:126640,22:382597,22:382596,26:382597,26:382596,32:55122,32:24556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784836.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778013.mp4	leg=32:67122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787541.mp4
-Casa Gucci (2021)	dub=20:76634	leg=20:154549
+Casa Gucci (2021)	dub=20:76634,20:126640,22:382597,22:382596,26:382597,26:382596,32:55122,32:24556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784836.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778013.mp4	leg=20:154549,32:67122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787541.mp4
 Casa Gucci 4K	dub=22:149246,26:149246,32:55122
 Casa se Comigo Quando a Neve Derreter	dub=32:303488	leg=32:303488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799679.mp4
 Casa vazia	dub=22:382388,22:378038,26:382388,26:378038,32:255401,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796352.mp4
@@ -584,9 +534,8 @@ Casamento Acidental com o CEO	dub=32:303440	leg=32:303440,http://encontreaquix.o
 CASAMENTO APAIXONADO	dub=22:389513,26:389513,32:303318,32:302836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799079.mp4	leg=32:302836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798728.mp4
 Casamento Apaixonado Dden Millionairess Never Forgive You	dub=22:389512,26:389512
 CASAMENTO ARDENTE	dub=32:302165,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797895.mp4
-Casamento Armado	dub=22:185817,22:185815,26:185817,26:185815,32:55136,32:2696,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784923.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802965.mp4	leg=32:67138,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787643.mp4
-Casamento Armado (2022)	leg=20:154552
-Casamento Armado (2023)	dub=20:148714
+Casamento Armado (2022)	dub=22:185817,22:185815,26:185817,26:185815,32:2696,32:67138	leg=20:154552
+Casamento Armado (2023)	dub=20:148714,32:55136,32:2696,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784923.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802965.mp4	leg=32:67138,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787643.mp4
 Casamento Armado 4K	dub=22:185816,26:185816,32:55136
 Casamento as Avessas (2010)	dub=18:144539
 Casamento às Cegas Brasil: Depois do Altar	dub=18:1220450,22:235119,26:235119
@@ -627,8 +576,7 @@ CASAMENTO RELAMPAGO COM UM HOMEM DE FORTUNA	dub=32:302537	leg=32:302537,http://e
 CASAMENTO RELAMPAGO MASCARAS CAINDO	dub=22:389517,26:389517,32:303301,32:302671,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798997.mp4	leg=32:302671,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798572.mp4
 Casamento Relampago Mimada Pelo Bilionario Senhor um Beijo	dub=32:303464	leg=32:303464,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799251.mp4
 CASAMENTO RELAMPAGO NA GRAVIDEZ	dub=32:301948,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798169.mp4
-Casamento Sangrento	dub=22:92010,26:92010,32:253399,32:48146,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795354.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783482.mp4
-Casamento Sangrento (2019)	dub=20:152835
+Casamento Sangrento (2019)	dub=20:152835,22:92010,26:92010,32:253399,32:48146,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795354.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783482.mp4
 Casamento Sangrento 4K	dub=22:376097,26:376097,32:253399
 Casamento Sangrento: A Viúva (2026)	dub=18:1266127,20:301321,22:385744,22:385743,26:385744,26:385743,32:308085,32:308144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799798.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799919.mp4	leg=32:254226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795952.mp4
 Casamento Sangrento A Viúva 4K	dub=22:385820,26:385820,32:308085
@@ -656,8 +604,7 @@ Caseira Expulsa: A Caipira Retorna Vitoriosa	dub=32:98457,http://encontreaquix.o
 Caseira Expulsa A Caipira Retorna Vitoriosa Dublado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802664.mp4
 Cash for Gold	dub=18:1280668,22:388407,22:388405,26:388407,26:388405,32:309784,32:309805,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800208.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800474.mp4	leg=32:309791,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800232.mp4
 Casi Divas (2008)	dub=18:21194,20:285319,22:339932,22:339931,26:339932,26:339931,32:13813,32:67179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775264.mp4	leg=32:67179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787505.mp4
-Casinha Pequenina	dub=22:394774,22:385782,26:394774,26:385782,32:308139,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799895.mp4
-Casinha Pequenina (1963)	dub=20:62629
+Casinha Pequenina (1963)	dub=20:62629,22:394774,22:385782,26:394774,26:385782,32:308139,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799895.mp4
 Casino Jack and the United States of Money	dub=18:44999
 Caso 137	dub=22:400312,26:400312	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802184.mp4
 Caso 39 (2009)	dub=18:28355,22:302425,26:302425,32:48142,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783454.mp4
@@ -680,12 +627,10 @@ Castelo do Medo	dub=18:48186
 Castelo Rá-Tim-Bum: O Filme (1999)	dub=18:82142,20:283628,22:313840,26:313840,32:37928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781544.mp4
 Castelo Rá-Tim-Bum: Reencontro (2023)	dub=18:1082299,20:150992
 Castelos de Gelo (2010)	dub=18:33570,22:162034,26:162034,32:24574,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778113.mp4
-Castigados	dub=22:323720,26:323720,32:13834,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775405.mp4
-Castigados (2017)	dub=20:2545
+Castigados (2017)	dub=20:2545,22:323720,26:323720,32:13834,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775405.mp4
 Castigo Implacável	dub=18:60520
-Castigos da Traição	dub=22:276099,22:276098,26:276099,26:276098,32:48151,32:67199,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783511.mp4	leg=32:67199,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787612.mp4
-Castigos da Traição (2023)	dub=18:1142414
-Castigos da Traição (2024)	dub=20:239679
+Castigos da Traição (2023)	dub=18:1142414,22:276099,22:276098,26:276099,26:276098,32:48151,32:67199
+Castigos da Traição (2024)	dub=20:239679,32:48151,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783511.mp4	leg=32:67199,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787612.mp4
 Castle Falls (2021)	dub=18:683311,20:126403
 Catacumbas	dub=18:14126,22:379451,22:379450,26:379451,26:379450,32:256510,32:256473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796525.mp4	leg=32:256473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796659.mp4
 Cataratas de Vitória: Jardim do Éden da África	dub=22:350900,26:350900
@@ -705,8 +650,7 @@ Cause of Death Unknown	dub=22:362252,26:362252,32:67220	leg=32:67220,http://enco
 Cáustico	dub=18:1262505,22:375089,26:375089,32:253346,32:254728,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795525.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796128.mp4
 Cavaleiro de Copas (2015)	dub=18:86835,20:71570,22:21553,26:21553,32:41670,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781794.mp4
 Cavaleiro Solitário	dub=18:69495
-Cavaleiros Desesperados	dub=22:150728,26:150728,32:34953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780608.mp4
-Cavaleiros Desesperados (2022)	dub=20:113109,20:153377
+Cavaleiros Desesperados (2022)	dub=20:113109,20:153377,22:150728,26:150728,32:34953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780608.mp4
 Cavaleiros do Zodiaco O Filme Prologo do Ceu	dub=18:50253,22:20335,26:20335,32:9115,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774460.mp4
 Cavalgada dos Proscritos	dub=18:14729
 Cavalgada Infernal	dub=18:44697
@@ -744,9 +688,8 @@ Cellar Door 4K	dub=22:292415,26:292415,32:55153
 Cells at Work! (2024)	dub=18:1303162,20:263335,22:328301,22:328300,26:328301,26:328300,32:2748,32:67368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802980.mp4	leg=32:67368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787790.mp4
 Celular Um Grito de Socorro	dub=22:379453,22:379452,26:379453,26:379452,32:256454,32:256474,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804986.mp4	leg=32:256474,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796692.mp4
 Cemitério	dub=22:275493,26:275493,32:67360	leg=32:67360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787764.mp4
-Cemiterio Maldito	dub=22:25100,26:25100,32:48202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783404.mp4
-Cemiterio Maldito (1989)	dub=18:8913
-Cemitério Maldito (2019)	dub=18:157433,20:780
+Cemiterio Maldito (1989)	dub=18:8913,22:25100,26:25100,32:48202
+Cemitério Maldito (2019)	dub=18:157433,20:780,32:48202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783404.mp4
 Cemitério Maldito: A Origem (2023)	dub=18:830764,20:159677,22:218886,22:218885,26:218886,26:218885,32:55148,32:48211,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785040.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783465.mp4	leg=32:67379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787488.mp4
 Cemitério Maldito A Origem 4K	dub=22:218884,26:218884,32:55148
 Cemitério Sem Cruzes	dub=18:20361
@@ -768,18 +711,15 @@ Ceo Disfarcada de Faxineira	dub=32:303479	leg=32:303479,http://encontreaquix.org
 CEO em Fuga: A História de Carlos Ghosn (2022)	dub=18:1028864,22:394771,22:394770,26:394771,26:394770,32:314492	leg=32:314492,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801634.mp4
 CEO MIMA SUA ESPOSA COM DUCURA	dub=32:302691	leg=32:302691,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798772.mp4
 Ceo Quer Meu Pequeno Rascal	dub=32:303273,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799040.mp4
-Cercados	dub=22:221923,22:221921,26:221923,26:221921,32:55158,32:34963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785100.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780668.mp4	leg=32:67395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787606.mp4
-Cercados (2023)	dub=18:759584,20:159820
+Cercados (2023)	dub=18:759584,20:159820,22:221923,22:221921,26:221923,26:221921,32:55158,32:34963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785100.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780668.mp4	leg=32:67395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787606.mp4
 Cercados 4K	dub=22:221922,26:221922,32:55158
-Cerco ao Terror Ataque ao Templo	dub=22:299195,22:299194,26:299195,26:299194,32:2759,32:67392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803100.mp4	leg=32:67392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787579.mp4
-Cerco ao Terror: Ataque ao Templo (2021)	dub=20:252181
+Cerco ao Terror: Ataque ao Templo (2021)	dub=20:252181,22:299195,22:299194,26:299195,26:299194,32:2759,32:67392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803100.mp4	leg=32:67392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787579.mp4
 Certas Pessoas (2023)	dub=18:866413,20:148715,22:185819,22:185818,26:185819,26:185818,32:55163,32:41675,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785132.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781825.mp4	leg=20:154572,32:67406,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787649.mp4
 Certas Pessoas 4K	dub=22:192617,26:192617,32:55163
 Césio 137 - O Pesadelo de Goiânia	dub=18:250231
 Cesium fallout (2025)	dub=18:1305642,20:295899,22:376512,22:376511,26:376512,26:376511,32:256161,32:256251,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796709.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805031.mp4	leg=32:253447,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795694.mp4
-Céu em Chamas	dub=22:92665,26:92665,32:3077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803640.mp4
 Céu em Chamas (2016)	dub=18:427433
-Ceu em Chamas (2019)	dub=18:604872
+Ceu em Chamas (2019)	dub=18:604872,22:92665,26:92665,32:3077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803640.mp4
 Céu em Fúria (2026)	dub=18:1323244,20:306484,22:397618,22:397617,26:397618,26:397617,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801904.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805265.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801614.mp4
 Céu Vermelho-Sangue (2021)	dub=18:760883,20:42698,22:113035,26:113035,32:55380,32:48409,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785347.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783559.mp4
 Céu Vermelho-Sangue 4K	dub=22:189902,26:189902,32:55380
@@ -802,14 +742,13 @@ Chamada Não Identificada	dub=18:328820
 Chamado Noturno (2024)	dub=18:1001274,20:261478,22:323709,22:323708,26:323709,26:323708,32:44126,32:67426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782403.mp4	leg=32:67426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787765.mp4
 Chamas da Fúria (2021)	dub=18:839065,22:193435,22:193434,26:193435,26:193434,32:21228,32:67416,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777233.mp4	leg=20:154574,32:67416,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787703.mp4
 Chamas da Paixão	dub=18:194481
-Chamas da Vingança	dub=22:379454,22:354216,26:379454,26:354216,32:48197,32:67442,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783374.mp4	leg=32:67442,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787866.mp4
-Chamas da Vingança (1984)	dub=18:11495,32:44130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782432.mp4
-Chamas da Vingança (2004)	dub=18:9509,20:3074,32:2769,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803162.mp4
+Chamas da Vingança (1984)	dub=18:11495,22:379454,22:354216,26:379454,26:354216,32:44130,32:48197,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782432.mp4
+Chamas da Vingança (2004)	dub=18:9509,20:3074,32:2769,32:48197,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803162.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783374.mp4	leg=32:67442,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787866.mp4
 Chamas da Vingança (2022)	dub=20:127794,32:44135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782460.mp4	leg=20:154576
 Chandramukhi 2: A Vingança	leg=18:987580.mp4?lang=leg
 Chantagem Fatal	dub=18:60505,22:359735,26:359735,32:52907,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784704.mp4
-Chão	dub=18:577024,22:401985,22:305213,26:401985,26:305213,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802710.mp4
-Chão (2019)	dub=20:42053
+Chão	dub=18:577024,22:401985,22:305213,26:401985,26:305213
+Chão (2019)	dub=20:42053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802710.mp4
 Chaos Glacier Country	dub=22:404518,26:404518	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806556.mp4
 Chaos Walking	dub=22:100919,26:100919,32:67436	leg=32:67436,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787819.mp4
 Chapecoense: O lado obscuro da tragédia	dub=18:531254	leg=18:531254.mp4?lang=leg
@@ -817,15 +756,13 @@ Chaperone	dub=22:361351,26:361351,32:67441	leg=18:1065661.mp4?lang=leg,32:67441,
 Chapeuzinho Vermelho: Herança de Família (2022)	dub=18:967561,20:256869,22:313285,22:313284,26:313285,26:313284,32:33699,32:67458,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780071.mp4	leg=32:67458,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787574.mp4
 Chapéuzinho Vermelho no Castelo das Trevas	dub=18:324787
 Chaplin (1992)	dub=18:10435,20:91331
-Chaplin e os Tempos Modernos	dub=22:387353,26:387353	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806543.mp4
-Chaplin e os Tempos Modernos (2024)	dub=32:309049	leg=32:309049,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800353.mp4
+Chaplin e os Tempos Modernos (2024)	dub=22:387353,26:387353,32:309049	leg=32:309049,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800353.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806543.mp4
 Chappie (2015)	dub=18:198184,20:2943,22:396197,22:396196,26:396197,26:396196,32:2781,32:315680,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803259.mp4	leg=32:315680,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801404.mp4
 Chapter X (2023)	dub=22:252785,26:252785,32:67452	leg=18:1187025.mp4?lang=leg,32:67452,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787539.mp4
 Charada	dub=22:371867,22:371866,26:371867,26:371866,32:250802,32:250459,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795333.mp4	leg=32:250459,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795021.mp4
 Chariot (2013)	dub=20:282390
 Charles: Do Berço ao Trono (2023)	dub=18:1120632,22:194877,26:194877
-Charlie Brown!	dub=32:55180,32:9127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785221.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773968.mp4	leg=32:67447,32:301058,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787508.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797654.mp4
-Charlie Brown (1967)	dub=18:51528,32:300867,32:301037,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796869.mp4	leg=32:301037,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797052.mp4
+Charlie Brown (1967)	dub=18:51528,32:300867,32:55180,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796869.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785221.mp4	leg=32:301037,32:67447,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797052.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787508.mp4
 Charlie Brown (1968)	dub=18:34228,32:300868,32:301038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797040.mp4	leg=32:301038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797082.mp4
 Charlie Brown (1969)	dub=32:300869,32:301039,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797217.mp4	leg=32:301039,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797138.mp4
 Charlie Brown (1971)	dub=32:300870,32:301040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797243.mp4	leg=32:301040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797215.mp4
@@ -865,8 +802,7 @@ Charlie, Um Grande Garoto (2008)	dub=18:8669,20:269636,22:365249,22:365248,26:36
 Charlie, Você Está Aí (2019)	dub=18:433989,20:248138,22:284516,22:284515,26:284516,26:284515
 Charlies Angels	dub=22:35964,26:35964,32:67488	leg=32:67488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787725.mp4
 CHARLOTTE E SEUS 7 IRMÃOS DA FRATERNIDADE	dub=32:302924	leg=32:302924,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798851.mp4
-Charm City Kings	dub=22:112976,26:112976,32:24610,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777944.mp4
-Charm City Kings (2020)	dub=20:42587
+Charm City Kings (2020)	dub=20:42587,22:112976,26:112976,32:24610,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777944.mp4
 Charro!	dub=18:18688
 Chasing the Dragon	dub=22:194182,26:194182
 Chat: A Sala Negra	dub=18:48946
@@ -899,9 +835,8 @@ Chemical Hearts	dub=22:68438,26:68438,32:67519	leg=32:67519,http://encontreaquix
 Chen Zhen: A Lenda dos Punhos de Aço (2010)	dub=18:47854,20:288002
 Cheque em Branco (1994)	dub=18:13962,20:285349,22:20554,26:20554,32:13882,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775286.mp4
 Cher e o Elefante Solitário	dub=18:765712,22:253272,22:253271,26:253272,26:253271,32:67514	leg=32:67514,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787880.mp4
-Chernobyl O Filme	dub=22:146820,22:146819,26:146820,26:146819,32:24619,32:67524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778000.mp4	leg=32:67524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787630.mp4
-Chernobyl: O Filme (2021)	dub=18:589761	leg=20:154580
-Chernobyl: O Filme (2022)	dub=20:82874
+Chernobyl: O Filme (2021)	dub=18:589761,22:146820,22:146819,26:146820,26:146819,32:24619,32:67524	leg=20:154580
+Chernobyl: O Filme (2022)	dub=20:82874,32:24619,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778000.mp4	leg=32:67524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787630.mp4
 Chernobyl Sinta a Radiação	dub=18:93856,22:174950,26:174950,32:48207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783434.mp4
 Chernovik	dub=22:62555,26:62555,32:67525	leg=32:67525,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787651.mp4
 Cherokee Kid: Promessa de Vingança	dub=18:56281
@@ -916,8 +851,7 @@ Chevalier 4K [Hybrid}	dub=22:199042,26:199042,32:55197
 Chevrolet Azul	dub=18:158739	leg=18:158739.mp4?lang=leg
 Chiara	dub=22:406158,22:406157,26:406158,26:406157,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084944.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084989.mp4
 Chiara Ferragni: De Frente	dub=18:1829270
-Chic Show	dub=22:219668,26:219668,32:37956,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781152.mp4
-Chic Show (2023)	dub=20:159759
+Chic Show (2023)	dub=20:159759,22:219668,26:219668,32:37956,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781152.mp4
 Chicago	dub=18:1574,22:110839,26:110839,32:13890,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775361.mp4
 Chichén Itzá: A Lenda da Caverna	dub=18:743270,22:310591,26:310591
 Chick Flick	dub=18:1689950
@@ -945,8 +879,7 @@ CHiPs: O Filme (2017)	dub=18:417644,20:285362
 Chiquinha Gonzaga - Música Substantivo Feminino	dub=22:247309,26:247309
 Chitãozinho & Xororó - 50 Anos de História (2022)	dub=18:983196,20:126361
 Chitas de Perto com Bertie Gregory	dub=22:362690,26:362690,32:67561	leg=18:1601082.mp4?lang=leg,32:67561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787861.mp4
-Chocante	dub=22:24932,26:24932,32:37965,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781205.mp4
-Chocante (2017)	dub=20:283618
+Chocante (2017)	dub=20:283618,22:24932,26:24932,32:37965,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781205.mp4
 Chocolate	dub=32:2794,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803128.mp4
 Chocolate [15003]	dub=18:15003,22:108134,22:62464,26:108134,26:62464,32:2794
 Chocolate (2000)	dub=18:392,20:285330,32:13886,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775323.mp4
@@ -964,8 +897,7 @@ Chorar de Rir (2019)	dub=20:40628,20:217480
 Chorus Line - Em Busca da Fama	dub=18:1816,22:310592,26:310592,32:24629,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778077.mp4
 Chris and Martina The Final Set (2026)	dub=22:384545,26:384545,32:307393	leg=18:1675177.mp4?lang=leg,32:307393,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799636.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806546.mp4
 Chris Brown: Uma História de Violência (2024)	dub=18:1364590,20:251030,22:297085,22:297084,26:297085,26:297084,32:67572	leg=32:67572,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787942.mp4
-Chris e Martina O Último Set	dub=32:311928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800674.mp4
-Chris e Martina: O Último Set (2026)	dub=20:300547
+Chris e Martina: O Último Set (2026)	dub=20:300547,32:311928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800674.mp4
 Chris e Martina O Último Set 4K	dub=22:392337,26:392337,32:311928
 Chris Fleming ao Vivo no Cadillac Palace	dub=22:369204,26:369204,32:99503	leg=18:1632879.mp4?lang=leg,32:99503,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794820.mp4
 Chris Hemsworth Uma Viagem para Recordar	dub=22:353767,26:353767,32:67565	leg=18:1563925.mp4?lang=leg,32:67565,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787886.mp4
@@ -997,8 +929,7 @@ Cia. de Comédia Os Melhores do Mundo - Hermanoteu na Terra de Godah (2009)	dub=
 Ciao (2024)	dub=18:1278866,20:297718
 CICADA	dub=22:194176,26:194176
 CICATRIZ SILENCIOSA DO AMOR	dub=32:302091	leg=32:302091,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797923.mp4
-Cicatrizes da Guerra	dub=22:318523,22:318522,26:318523,26:318522,32:24644,32:67595,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778166.mp4	leg=32:67595,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787747.mp4
-Cicatrizes da Guerra (2005)	dub=18:660004,20:258592
+Cicatrizes da Guerra (2005)	dub=18:660004,20:258592,22:318523,22:318522,26:318523,26:318522,32:24644,32:67595,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778166.mp4	leg=32:67595,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787747.mp4
 CICATRIZES DO DESTINO	dub=32:302219	leg=32:302219,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798244.mp4
 CICATRIZES QUE VOCE DEIXOU EM MIM	dub=32:301489,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797549.mp4
 Cícero Dias, o Compadre de Picasso	dub=22:335754,26:335754
@@ -1010,16 +941,13 @@ Cidade Baixa (2005)	dub=18:8443,20:261787
 Cidade; Campo (2024)	dub=18:749116,20:283631,22:399237,22:301843,26:399237,26:301843,32:37980,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781296.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802296.mp4
 Cidade da Máfia (2019)	dub=18:592128,20:257281,22:313844,22:313843,26:313844,26:313843,32:24648,32:67601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778184.mp4	leg=32:67601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787805.mp4
 Cidade das Ilusões	dub=18:16993,22:348144,22:348143,26:348144,26:348143,32:24643,32:67605,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778144.mp4	leg=32:67605,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787832.mp4
-Cidade das Sombras	dub=18:2666,32:2805,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803393.mp4	leg=32:67609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788066.mp4
-Cidade das Sombras [13600]	dub=18:13600,22:350922,22:350921,26:350922,26:350921,32:2805,32:67609
+Cidade das Sombras	dub=18:2666,22:350922,22:350921,26:350922,26:350921,32:2805,32:67609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803393.mp4	leg=32:67609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788066.mp4
 Cidade das Trevas (2020)	dub=18:854765,20:173073,22:229173,22:229147,26:229173,26:229147,32:48217,32:67616,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783525.mp4	leg=32:67616,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788127.mp4
 Cidade de Asfalto (2024)	dub=18:628922,20:251506,22:297420,22:297419,26:297420,26:297419,32:44140,32:67611,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782491.mp4	leg=32:67611,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788100.mp4
 Cidade de Deus: 10 Anos Depois (2013)	dub=18:300605,20:247472
 Cidade de Deus (2002)	dub=18:598,20:1822,22:19970,26:19970,32:2809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803401.mp4
-Cidade de Gelo	dub=22:110840,26:110840,32:2801,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803192.mp4
-Cidade de Gelo (2020)	dub=20:42268	leg=20:154585
-Cidade de Mentiras	dub=22:124513,22:124504,26:124513,26:124504,32:2797,32:67625,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803159.mp4	leg=32:67625,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788176.mp4
-Cidade de Mentiras (2018)	dub=20:49640.mkv	leg=20:154586
+Cidade de Gelo (2020)	dub=20:42268,22:110840,26:110840,32:2801,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803192.mp4	leg=20:154585
+Cidade de Mentiras (2018)	dub=20:49640.mkv,22:124513,22:124504,26:124513,26:124504,32:2797,32:67625,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803159.mp4	leg=20:154586,32:67625,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788176.mp4
 Cidade de Quem Corre	dub=18:1360063,22:286947,26:286947
 Cidade do Silêncio	dub=18:4351
 Cidade do Sol	dub=18:1300480,22:345080,26:345080,32:24652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777816.mp4
@@ -1037,8 +965,7 @@ Cidade Rabat (2024)	dub=18:1074727,20:306233,22:394389,26:394389,32:313730,32:31
 Cidade Sob Ameaça (2020)	dub=18:620924,20:65420
 Cidade Sombria	dub=22:392790,22:392789,26:392790,26:392789,32:312540,32:312552,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805263.mp4	leg=32:312552,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801161.mp4
 Cidade Virtual (2017)	dub=18:435366
-Cidades de Papel	dub=22:328974,22:328973,26:328974,26:328973,32:24676,32:67636,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777992.mp4	leg=32:67636,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788224.mp4
-Cidades de Papel (2015)	dub=20:260337
+Cidades de Papel (2015)	dub=20:260337,22:328974,22:328973,26:328974,26:328973,32:24676,32:67636,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777992.mp4	leg=32:67636,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788224.mp4
 Ciência da Resistência	dub=18:1356321
 Cigarros Mortais (2024)	dub=18:1314912,20:295327,22:375956,22:375955,26:375956,26:375955,32:253391,32:254719,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795503.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796215.mp4	leg=32:253372,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795413.mp4
 Cilada.com	dub=22:20556,26:20556,32:13903,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775433.mp4
@@ -1049,8 +976,7 @@ Cinco Centímetros por Segundo	dub=18:38142	leg=18:38142.mp4?lang=leg
 Cinco Chances Para Ser Feliz (2024)	dub=18:1231953,20:239517,20:220490,22:247311,22:247310,26:247311,26:247310,32:55207,32:41693,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784934.mp4	leg=32:67641,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787665.mp4
 Cinco Chances Para Ser Feliz 4K	dub=22:247937,26:247937,32:55207
 Cinco Tipos de Medo (2026)	dub=18:1432241,20:303832,22:389876,26:389876,32:310634,32:310636,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800295.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800346.mp4
-Cinderela	dub=20:126611,22:348061,22:348060,26:348061,26:348060,32:55212,32:33703,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784962.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780098.mp4	leg=32:67646,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787685.mp4
-Cinderela (1950)	dub=18:11224,20:21040,32:301059	leg=32:301059,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797684.mp4
+Cinderela (1950)	dub=18:11224,20:21040,20:126611,22:348061,22:348060,26:348061,26:348060,32:55212,32:33703,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784962.mp4	leg=32:301059,32:67646,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797684.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787685.mp4
 Cinderela 2: Os Sonhos Se Realizam (2002)	dub=18:14128
 Cinderela (2015)	dub=18:150689,32:41689,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781927.mp4
 Cinderela (2021)	dub=18:593910	leg=20:154589
@@ -1059,16 +985,13 @@ Cinderela Baiana	dub=18:81876
 Cinderela e o Príncipe Secreto (2018)	dub=18:543583,20:2773,22:24011,26:24011,32:9144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774105.mp4
 CINDERELA E SEU BILIONARIO ABENCOADO	dub=32:302431	leg=32:302431,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798187.mp4
 Cinderela em Paris (1957)	dub=18:13320,20:285244,22:112966,26:112966,32:13916,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775475.mp4
-Cinderela II Os Sonhos se Realizam	dub=22:90999,26:90999,32:37328,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780927.mp4
-Cinderela II: Os Sonhos se Realizam (2002)	dub=20:21041
+Cinderela II: Os Sonhos se Realizam (2002)	dub=20:21041,22:90999,26:90999,32:37328,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780927.mp4
 Cinderela III: Uma Volta no Tempo (2007)	dub=18:16119,20:21042,22:382395,22:382394,26:382395,26:382394,32:37333,32:301060,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780956.mp4	leg=32:301060,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797714.mp4
 Cinderela no Caribe (2023)	dub=18:1071339,20:290797,22:369160,26:369160,32:99727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794879.mp4
-Cinderela Pop	dub=22:22006,26:22006,32:37985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781325.mp4
-Cinderela Pop (2019)	dub=20:2944.mkv
+Cinderela Pop (2019)	dub=20:2944.mkv,22:22006,26:22006,32:37985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781325.mp4
 Cinderella	dub=22:21222,26:21222,32:33708,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780125.mp4
-Cine Holliudy	dub=22:22585,26:22585,32:37994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781370.mp4
 Cine Holliúdy 2: A Chibata Sideral (2019)	dub=18:555793,20:40630,22:24386,26:24386,32:37989,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781347.mp4
-Cine Holliúdy (2013)	dub=20:1823
+Cine Holliúdy (2013)	dub=20:1823,22:22585,26:22585,32:37994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781370.mp4
 Cine Holliúdy - O Astista Contra o Caba do Mal	dub=18:410760
 Cine Marrocos	dub=18:590506,22:373814,22:370139,26:373814,26:370139,32:249241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794645.mp4
 Cine Pesadelo (2018)	dub=18:480100,20:65066
@@ -1084,9 +1007,8 @@ Cinquenta Tons Mais Escuros (2017)	dub=18:341174,20:239632,20:1023,22:21555,26:2
 Cíntia - A Criatura (2018)	dub=18:514558,22:184041,22:184038,26:184041,26:184038,32:14226,32:68952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775493.mp4	leg=20:154742,32:68952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788187.mp4
 CINTILACAO COSMICA	dub=32:302996	leg=32:302996,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798767.mp4
 Cinturão Vermelho	dub=18:12400,22:112457,26:112457,32:24680,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778017.mp4
-Cinzas	dub=22:247267,22:247265,26:247267,26:247265,32:55213,32:41707,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785009.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782191.mp4	leg=32:67661,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787916.mp4
-Cinzas (2018)	dub=18:1230085,20:239510
-Cinzas (2024)	dub=20:220091
+Cinzas (2018)	dub=18:1230085,20:239510,22:247267,22:247265,26:247267,26:247265,32:41707,32:67661
+Cinzas (2024)	dub=20:220091,32:55213,32:41707,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785009.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782191.mp4	leg=32:67661,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787916.mp4
 Cinzas 4K	dub=22:247266,26:247266,32:55213
 Cinzas da Guerra (2001)	dub=18:15192
 CINZAS DA VINGANCA (2019)	dub=32:302088	leg=32:302088,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797823.mp4
@@ -1096,18 +1018,15 @@ Circle (2015)	dub=18:343668,22:131090,26:131090,32:67656	leg=20:154590,32:67656,
 Circo dos Horrores (1960)	dub=18:27405,20:91332
 Circo dos Horrores - Aprendiz de Vampiro (2009)	dub=18:24418,22:266031,26:266031,32:33709,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780163.mp4
 Circuito Fechado (2013)	dub=18:146223,20:287573,22:341788,22:341787,26:341788,26:341787,32:21223,32:67671,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777205.mp4	leg=32:67671,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787967.mp4
-Círculo de Espiões	dub=22:218890,22:218889,26:218890,26:218889,32:21278,32:68957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777182.mp4	leg=32:68957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788219.mp4
-Círculo de Espiões (2023)	dub=20:159667
-Círculo de Fogo	dub=22:19972,26:19972,32:55384,32:3069,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784920.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803572.mp4
-Círculo de Fogo (2001)	dub=18:853,20:217744
-Círculo de Fogo (2013)	dub=18:68726,20:239609,20:2952.mkv
+Círculo de Espiões (2023)	dub=20:159667,22:218890,22:218889,26:218890,26:218889,32:21278,32:68957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777182.mp4	leg=32:68957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788219.mp4
+Círculo de Fogo (2001)	dub=18:853,20:217744,22:19972,26:19972,32:3069
+Círculo de Fogo (2013)	dub=18:68726,20:239609,20:2952.mkv,32:55384,32:3069,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784920.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803572.mp4
 Círculo de Fogo 4K	dub=22:312861,26:312861,32:55384
 Círculo de Fogo: A Revolta (2018)	dub=18:268896,20:1909,20:2953,22:19971,26:19971,32:3081,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802918.mp4
 Círculo de Fogo - Pacific Rim	dub=22:19973,26:19973,32:3073,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803606.mp4
 Círculo de Monstros	dub=18:203351
 Círculo de Paixões	dub=18:12723,22:112393,26:112393,32:25078,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778040.mp4
-Círculo Vicioso	dub=22:112926,26:112926,32:14234,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775387.mp4
-Círculo Vicioso (2021)	dub=20:42602	leg=20:154744
+Círculo Vicioso (2021)	dub=20:42602,22:112926,26:112926,32:14234,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775387.mp4	leg=20:154744
 Circunstâncias individuais	leg=18:1434771.mp4?lang=leg
 Circus Kane O Circo dos Horrores (2017)	dub=18:459667
 Cirque du Soleil: Outros Mundos (2012)	dub=18:94352,20:238557
@@ -1127,8 +1046,7 @@ Clarão/Chuva Negra: A Destruição de Hiroshima e Nagasaki (2007)	dub=20:304595
 Clarice Niskier Teatro dos Pés à Cabeça	dub=18:1318389,22:365855,26:365855,32:97138,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794353.mp4
 Clarisse ou Alguma Coisa Sobre Nós Dois	dub=22:382973,26:382973,32:301301,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797035.mp4
 Clash of the Thundermans	dub=22:394992,22:394991,26:394992,26:394991,32:314464,32:314650,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801524.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801773.mp4	leg=32:314493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801663.mp4
-Classified	dub=32:67695	leg=32:67695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788126.mp4
-Classified (2022)	leg=20:155993
+Classified (2022)	dub=32:67695	leg=20:155993,32:67695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788126.mp4
 Classmates Minus	dub=22:96019,26:96019,32:67700	leg=32:67700,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788151.mp4
 Claudio	dub=22:400846,26:400846,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802330.mp4
 Claw (2017)	dub=18:850165,22:121159,26:121159,32:67708	leg=20:154591,32:67708,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788297.mp4
@@ -1138,26 +1056,21 @@ Clays Redemption	dub=22:77622,26:77622,32:67711	leg=18:754656.mp4?lang=leg,32:67
 Clean (2022)	leg=20:154593
 Clean Hands	dub=22:401709,26:401709	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802547.mp4
 Cleaner (2025)	leg=20:261387
-Clemencia [668892]	dub=18:668892
 Clemência	dub=18:565307,22:75036,26:75036,32:24689,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778118.mp4
 Clementina (2018)	dub=18:554976,22:223402,26:223402
-Cleópatra	dub=22:389521,22:328227,26:389521,26:328227,32:24691,32:67705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778266.mp4	leg=32:67705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788179.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798476.mp4
-Cleópatra (1963)	dub=18:8095,20:91333
+Cleópatra (1963)	dub=18:8095,20:91333,22:389521,22:328227,26:389521,26:328227,32:24691,32:67705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778266.mp4	leg=32:67705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788179.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798476.mp4
 Click (2006)	dub=18:9339,20:2549,22:20557,26:20557,32:13921,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775082.mp4
-Clickbait	dub=22:33979,26:33979,32:67722	leg=32:67722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787753.mp4
-Clickbait (2023)	dub=18:507245	leg=18:507245.mp4?lang=leg,20:154595
+Clickbait (2023)	dub=18:507245,22:33979,26:33979,32:67722	leg=18:507245.mp4?lang=leg,20:154595,32:67722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787753.mp4
 Cliente Morto Não Paga (1982)	dub=18:9442,20:285249,22:112946,26:112946,32:13929,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775146.mp4
 Clifford, o Gigante Cão Vermelho (2021)	dub=18:585245,20:91158,22:148611,22:144897,26:148611,26:144897	leg=20:154594
 Clika (2026)	dub=18:1450257,20:301181,22:385706,22:385704,26:385706,26:385704,32:308102,32:308156,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799942.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800230.mp4	leg=32:308116,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800075.mp4
-Climax	dub=22:162567,26:162567,32:67716	leg=32:67716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787722.mp4
-Climax (2018)	dub=18:507076	leg=20:154596
+Climax (2018)	dub=18:507076,22:162567,26:162567,32:67716	leg=20:154596,32:67716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787722.mp4
 Clinical	dub=18:433244
 Clockstoppers - O Filme	dub=18:15028
 Clonaram Tyrone! (2023)	dub=18:736769,20:153591,22:203507,22:203506,26:203507,26:203506,32:55218,32:35622,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785041.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780687.mp4	leg=20:154597,32:67727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787782.mp4
 Clonaram Tyrone! 4K	dub=22:208229,26:208229,32:55218
 Clonei Minha Mulher (2018)	dub=18:396622
-Close	dub=22:261639,22:261638,26:261639,26:261638,32:24699,32:67730,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778483.mp4	leg=32:67730,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787812.mp4
-Close (2019)	dub=18:460321,20:3076
+Close (2019)	dub=18:460321,20:3076,22:261639,22:261638,26:261639,26:261638,32:24699,32:67730,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778483.mp4	leg=32:67730,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787812.mp4
 Close (2022)	dub=18:901563,20:239709,20:238366	leg=20:154600
 Close the Eye to See	dub=22:402793,26:402793	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806023.mp4
 Closer	dub=32:24694,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778293.mp4
@@ -1186,11 +1099,9 @@ Clube do Desejo	dub=18:960292,22:359067,22:359066,26:359067,26:359066,32:384,32:
 Clube dos Anjos Caídos: Assassinatos Misteriosos (2022)	dub=18:957445,20:155824,22:208888,22:208887,26:208888,26:208887,32:44150,32:67775,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782552.mp4	leg=32:67775,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787696.mp4
 Clube dos Anjos Caídos: Heróis e Vilões (2022)	dub=18:960646,20:155825,22:208902,22:208899,26:208902,26:208899,32:44155,32:67770,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782578.mp4	leg=32:67770,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788099.mp4
 Clube dos Cafajestes (1978)	dub=18:8469,20:285248,22:309709,26:309709,32:13942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775239.mp4
-Clube dos Cinco	dub=22:44235,26:44235,32:13947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775268.mp4
-Clube dos Cinco (1985)	dub=20:285247
+Clube dos Cinco (1985)	dub=20:285247,22:44235,26:44235,32:13947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775268.mp4
 Clube dos Divorciados (2020)	dub=18:665488,20:278828,20:278846,22:353658,22:353657,26:353658,26:353657,32:13952,32:67780,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775299.mp4	leg=32:67780,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787727.mp4
-Clube dos Infieis Honestos	dub=22:22007,26:22007,32:13969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775408.mp4
-Clube dos Infiéis Honestos (2018)	dub=20:285357
+Clube dos Infiéis Honestos (2018)	dub=20:285357,22:22007,26:22007,32:13969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775408.mp4
 Clube dos Pervertidos (2004)	dub=18:13702,20:285347,22:134068,26:134068,32:13960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775364.mp4
 Clube dos Pilantras	dub=18:11977
 Clube dos Pilantras 2	dub=18:18509
@@ -1199,8 +1110,7 @@ Clube dos Vândalos 4K	dub=22:280609,26:280609,32:55227
 Clube Paraíso	dub=18:26555
 Clube Zero (2023)	dub=18:938250,20:239906,22:266015,22:266014,26:266015,26:266014,32:44160,32:67799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782603.mp4	leg=32:67799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787848.mp4
 Clutch Time	dub=22:194185,26:194185
-Coach Carter Treino para a Vida	dub=22:340135,22:340134,26:340135,26:340134,32:24715,32:67790,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777864.mp4	leg=32:67790,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787785.mp4
-Coach Carter: Treino para a Vida (2005)	dub=20:305706
+Coach Carter: Treino para a Vida (2005)	dub=20:305706,22:340135,22:340134,26:340135,26:340134,32:24715,32:67790,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777864.mp4	leg=32:67790,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787785.mp4
 Coast Guard Malaysia: Ops Helang	dub=22:194171,26:194171
 Cobaia Lauana Prado Part Maiara e Maraisa	dub=20:102084
 Cobweb	dub=22:225677,22:225672,26:225677,26:225672,32:24710,32:67794,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777820.mp4	leg=32:67794,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787811.mp4
@@ -1215,8 +1125,7 @@ Code 8: Renegados - Parte 2 (2024)	dub=18:932420,20:222652,22:250656,22:250655,2
 Code 8 Renegados - Parte II	dub=32:55232,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785156.mp4
 Code 8 Renegados - Parte II 4K	dub=22:253593,26:253593,32:55232
 Code Name Banshee	dub=22:192108,22:192090,26:192108,26:192090,32:2829,32:67846,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803431.mp4	leg=32:67846,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788161.mp4
-Código 3	dub=18:1161617,22:404162,22:404160,26:404162,26:404160,32:99249,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806410.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806459.mp4	leg=18:1161617.mp4?lang=leg,32:99249,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794801.mp4
-Código 3 (2025)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806279.mp4
+Código 3 (2025)	dub=18:1161617,22:404162,22:404160,26:404162,26:404160,32:99249,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806279.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806410.mp4	leg=18:1161617.mp4?lang=leg,32:99249,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794801.mp4
 Código 46	dub=18:2577,22:338617,22:338616,26:338617,26:338616,32:25087,32:68967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778095.mp4	leg=32:68967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788285.mp4
 Código 60	dub=18:139488
 Código Alarum (2025)	dub=18:1249289,20:261183,22:322735,22:322734,26:322735,26:322734,32:55394,32:3065,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784992.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803404.mp4	leg=20:261287,32:68972,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787894.mp4
@@ -1245,8 +1154,7 @@ Código: Vingança 4K	dub=22:400482,22:400470,26:400482,26:400470
 Códigos de Defesa	dub=18:77234,22:144075,26:144075,32:3105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803109.mp4
 Codigos De Guerra (2002)	dub=18:12100,20:696,22:199880,26:199880,32:36908,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781158.mp4
 Códigos Ocultos (2019)	dub=18:551499,22:142060,22:142055,26:142060,26:142055,32:3101,32:69017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803078.mp4	leg=20:154743,32:69017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788159.mp4
-Codinome Banderas	dub=22:264336,22:264335,26:264336,26:264335,32:36883,32:67820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780979.mp4	leg=32:67820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787950.mp4
-Codinome: Banderas (2018)	dub=20:238688
+Codinome: Banderas (2018)	dub=20:238688,22:264336,22:264335,26:264336,26:264335,32:36883,32:67820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780979.mp4	leg=32:67820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787950.mp4
 Codinome Banshee (2022)	dub=18:916719
 Codinome Cassius 7	dub=18:73499,22:120660,26:120660,32:2833,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803433.mp4
 CODINOME CEIFADOR	dub=32:301862	leg=32:301862,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797680.mp4
@@ -1259,8 +1167,7 @@ Coffee & Kareem (2020)	dub=18:615177,20:41768,20:42054	leg=20:154604
 Cohen vs. Rosi (1998)	dub=18:127289,20:285361,22:329604,22:329603,26:329604,26:329603,32:13976,32:67825,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775448.mp4	leg=32:67825,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788037.mp4
 Coherence (2013)	dub=18:220289,22:235636,26:235636,32:67841	leg=20:154607,20:154602,32:67841,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788135.mp4
 Coincidências da Vida e Grandes Amores (2022)	dub=18:716814,20:166193,22:225681,22:225669,26:225681,26:225669,32:41717,32:67857,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782254.mp4	leg=32:67857,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787729.mp4
-Coincidências do Amor	dub=22:403790,22:403789,26:403790,26:403789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805968.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805905.mp4
-Coincidências do Amor (2010)	dub=20:2550
+Coincidências do Amor (2010)	dub=20:2550,22:403790,22:403789,26:403790,26:403789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805968.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805905.mp4
 Coisa de Novela	dub=18:1400767,22:407416,26:407416
 Coisa Pública	dub=18:1005021
 Coisas de Pássaros	dub=18:13930,22:333263,26:333263,32:9149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774173.mp4
@@ -1271,8 +1178,7 @@ Coisas Que Fazemos Por Dinheiro (2019)	dub=18:678416,20:239291
 Coka Chicas	dub=22:380982,26:380982,32:301061	leg=32:301061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796812.mp4
 Colarinho Branco 2 (2025)	dub=18:1227128,20:266600,20:265546,22:329888,22:329887,26:329888,26:329887,32:55249,32:21259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785251.mp4	leg=32:67862,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787759.mp4
 Colarinho Branco 2 4K	dub=22:329994,26:329994,32:55249
-Colateral	dub=22:259331,22:259330,26:259331,26:259330,32:2845,32:67872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803504.mp4	leg=32:67872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787815.mp4
-Colateral (2004)	dub=20:2271.mkv
+Colateral (2004)	dub=20:2271.mkv,22:259331,22:259330,26:259331,26:259330,32:2845,32:67872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803504.mp4	leg=32:67872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787815.mp4
 Colateral (2024)	dub=18:1049574,20:239680,20:237589
 Colcha de Retalhos	dub=18:11861,22:341052,22:341051,26:341052,26:341051,32:24725,32:67877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777924.mp4	leg=32:67877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787837.mp4
 Colchão D'Água	dub=18:1182113,22:339761,26:339761,32:38004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781216.mp4
@@ -1280,40 +1186,32 @@ Cold Brook: De Volta Para Casa (2019)	dub=18:640435,22:193066,22:193065,26:19306
 Cold Copy (2024)	dub=22:251166,26:251166,32:67887	leg=18:1029654.mp4?lang=leg,32:67887,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787883.mp4
 Cold Souls	dub=22:358095,26:358095,32:13974,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775423.mp4
 Coldplay: Ghost Stories (2014)	dub=20:64797
-Colega de Quarto	dub=22:128593,26:128593,32:48228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783614.mp4
-Colega de Quarto (2011)	dub=20:152851
+Colega de Quarto (2011)	dub=20:152851,22:128593,26:128593,32:48228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783614.mp4
 Colegas	dub=18:167983
 Colégio Girassol (2024)	dub=18:1434126,20:255348,22:311094,26:311094,32:38014,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781263.mp4
-Colette	dub=18:454652,32:24729,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777949.mp4
-Colette [256120]	dub=18:256120,22:22008,26:22008,32:24729
+Colette	dub=18:454652,22:22008,26:22008,32:24729,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777949.mp4
 Colheita Amarga	leg=18:403390.mp4?lang=leg
 Colheita Maldita (1984)	dub=18:10823,20:152852
-Colheita Maldita 2: O Sacrifício Final	dub=18:25748
-Colheita Maldita 2: O Sacrifício Final (1992)	dub=20:152853
+Colheita Maldita 2: O Sacrifício Final (1992)	dub=20:152853,18:25748
 Colheita Maldita 3: A Colheita Urbana (1995)	dub=18:25749,20:152854
 Colheita Maldita 4: O Encontro (1996)	dub=18:25750
-Colheita Maldita 5: Campos do Terror	dub=18:25751
-Colheita Maldita 5: Campos do Terror (1998)	dub=20:152856
+Colheita Maldita 5: Campos do Terror (1998)	dub=20:152856,18:25751
 Colheita Maldita 666 (1999)	dub=18:25752
 Colheita Maldita 666: Isaac Está de Volta (1999)	dub=20:152857
 Colheita Maldita Genesis (2011)	dub=18:70575
 Colheita Sombria (2023)	dub=18:675531,20:159745,22:219924,22:219923,26:219924,26:219923,32:55259,32:48234,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784868.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783247.mp4	leg=32:67892,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787905.mp4
 Colheita Sombria 4K	dub=22:265889,26:265889,32:55259
 Colinas de Sangue (2009)	dub=18:24001,20:152859,22:318525,22:318524,26:318525,26:318524,32:48239,32:67897,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783276.mp4	leg=32:67897,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787927.mp4
-Colisão	dub=22:162321,22:162320,26:162321,26:162320,32:44164,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782630.mp4
-Colisão (2022)	dub=18:1662317,20:126345	leg=20:154606
-Colisão Acidente ou Homicídio	dub=22:378247,22:378246,26:378247,26:378246,32:311323,32:255488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800584.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796463.mp4	leg=32:255447,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796474.mp4
-Colisão: Acidente ou Homicídio (2026)	dub=20:297319
+Colisão (2022)	dub=18:1662317,20:126345,22:162321,22:162320,26:162321,26:162320,32:44164,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782630.mp4	leg=20:154606
+Colisão: Acidente ou Homicídio (2026)	dub=20:297319,22:378247,22:378246,26:378247,26:378246,32:311323,32:255488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800584.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796463.mp4	leg=32:255447,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796474.mp4
 Colisão Acidente ou Homicídio 4K	dub=22:391567,26:391567,32:311323
 Colisão Implacável (2026)	dub=18:1571955,20:308758,22:401894,22:401893,26:401894,26:401893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805585.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802440.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802605.mp4
 Colisão Implacável 4K	dub=22:402094,26:402094
 Colisão Mortal	dub=18:397278
-Collide	dub=22:189336,22:189329,26:189336,26:189329,32:44169,32:67902,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782658.mp4	leg=32:67902,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787952.mp4
-Collide (2022)	dub=18:195590,20:151283	leg=20:154608
+Collide (2022)	dub=18:195590,20:151283,22:189336,22:189329,26:189336,26:189329,32:44169,32:67902,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782658.mp4	leg=20:154608,32:67902,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787952.mp4
 Collide: Segredos e Mentiras (2022)	dub=18:1001925
 Colombiana: Em Busca de Vingança (2011)	dub=18:62835,20:253226,22:21607,26:21607,32:44173,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782686.mp4
-Colonização Espacial A Última Esperança	dub=22:164218,22:164211,26:164218,26:164211,32:67913	leg=32:67913,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788016.mp4
-Colonização Espacial: A Última Esperança (2022)	dub=20:126415	leg=20:154609
+Colonização Espacial: A Última Esperança (2022)	dub=20:126415,22:164218,22:164211,26:164218,26:164211,32:67913	leg=20:154609,32:67913,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788016.mp4
 Colonizadores (2021)	leg=18:791568.mp4?lang=leg,20:154610
 Colorful Stage! O Filme Uma Miku Que Não Sabe Cantar	dub=22:365778,26:365778,32:96929	leg=18:1322752.mp4?lang=leg,32:96929,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794119.mp4
 Colossal (2017)	dub=18:339967
@@ -1336,14 +1234,11 @@ Com Amor, Marilyn (2013)	dub=18:121831,22:347281,22:347280,26:347281,26:347280
 Com Amor, Scott	dub=18:513358,22:223085,22:223084,26:223085,26:223084
 Com Amor, Simon (2018)	dub=18:449176,20:41769,20:2272,22:103989,26:103989,32:55254,32:13988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785282.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775170.mp4
 Com Amor Simon 4K	dub=22:103990,26:103990,32:55254
-Com Amor, Ted Bundy	dub=18:1630801,22:405377,22:405376,26:405377,26:405376
-Com Amor, Ted Bundy (2026)	dub=20:310004
+Com Amor, Ted Bundy (2026)	dub=20:310004,18:1630801,22:405377,22:405376,26:405377,26:405376
 Com Amor, Van Gogh	dub=18:339877,22:369390,26:369390
 Com as Calças na Mão	dub=22:379098,26:379098,32:256230,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796682.mp4
-Com as Proprias Maos	dub=32:24739,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778156.mp4	leg=32:290758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796560.mp4
-Com as Próprias Mãos [549845]	dub=18:549845,22:380517,22:380516,26:380517,26:380516,32:24739,32:290758
 Com as Proprias Maos 2: O Troco (2007)	dub=22:382648,22:382647,26:382648,26:382647,32:306329,32:301064,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799500.mp4	leg=32:301064,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796876.mp4
-Com as Próprias Mãos (2004)	dub=18:11358,20:250688
+Com as Próprias Mãos (2004)	dub=18:11358,20:250688,22:380517,22:380516,26:380517,26:380516,32:24739,32:290758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778156.mp4	leg=32:290758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796560.mp4
 Com Carinho	dub=32:24733,32:67923,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777979.mp4	leg=32:67923,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788078.mp4
 Com Deus no Caminho (2018)	dub=18:434767,22:25475,26:25475,32:24750,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778231.mp4
 Com Licença, Eu Vou à Luta	dub=18:306971,22:404773,26:404773
@@ -1351,8 +1246,7 @@ Com Mérito (1994)	dub=18:16297,20:285343,22:120672,22:110809,26:120672,26:11080
 Com Minha Viúva,Não!	dub=18:1281693,22:404774,26:404774
 Com Ou Sem Mim Gustavo Mioto	dub=20:102085
 Com Quem Sera	dub=18:489929,22:345490,22:345489,26:345490,26:345489,32:13997,32:67918,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775236.mp4	leg=32:67918,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788045.mp4
-Com Sartana Cada Bala é Uma Cruz	dub=18:83140
-Com Sartana Cada Bala é Uma Cruz (1970)	dub=20:153373
+Com Sartana Cada Bala é Uma Cruz (1970)	dub=20:153373,18:83140
 COM UM SISTEMA DE EMOCOES LEVEI A FALSA HERDEIRA A LOUCURA	dub=32:301628,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797608.mp4
 Com Unhas e Dentes (2025)	dub=18:1429744,20:266668,32:311983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800892.mp4
 Com Unhas e Dentes 4K	dub=22:392551,26:392551,32:311983
@@ -1378,8 +1272,7 @@ Combate Final	dub=18:34585
 Combatentes da Liberdade Ray	dub=18:539626,22:22541,26:22541,32:9148,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774139.mp4
 Combinação do Azevinho (2022)	dub=18:1003469,20:285336
 COMBINACAO FADADA COM MEU MEIO IRMAO INIMIGO	dub=32:303000	leg=32:303000,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798901.mp4
-Combinação Perfeita	dub=22:160438,22:160409,26:160438,26:160409,32:55264,32:13992,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784895.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775201.mp4	leg=32:67953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787851.mp4
-Combinação Perfeita (2022)	dub=20:125307	leg=20:154611
+Combinação Perfeita (2022)	dub=20:125307,22:160438,22:160409,26:160438,26:160409,32:55264,32:13992,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784895.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775201.mp4	leg=20:154611,32:67953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787851.mp4
 Combinação Perfeita 4K	dub=22:186753,26:186753,32:55264
 Comboio	dub=18:9584
 Comboio 48: A Última Resistência (2022)	dub=18:575333,20:125346,22:160610,22:160600,26:160610,26:160600,32:36887,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781008.mp4
@@ -1404,21 +1297,18 @@ Comer, Rezar, Ladrar 4K	dub=22:373338,22:373337,26:373338,26:373337
 Comfort Farms (2020)	dub=22:90730,26:90730,32:67974	leg=18:778881.mp4?lang=leg,20:154617,32:67974,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787945.mp4
 Comida Amor E Robos	dub=32:301434	leg=32:301434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797693.mp4
 Coming Home in the Dark (2021)	leg=20:74150
-Como Agarrar Meu Ex-Namorado	dub=22:361817,22:361816,26:361817,26:361816,32:52973,32:67984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784441.mp4	leg=32:67984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788004.mp4
-Como Agarrar Meu Ex-Namorado (2012)	dub=20:282643,32:251409,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804787.mp4
+Como Agarrar Meu Ex-Namorado (2012)	dub=20:282643,22:361817,22:361816,26:361817,26:361816,32:251409,32:52973,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804787.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784441.mp4	leg=32:67984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788004.mp4
 Como Agarrar um Marido (1992)	dub=18:10407,20:285356,22:322001,26:322001,32:14001,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775270.mp4
 Como Agarrar um Milionário	dub=18:10297
 Como Agradar Uma Mulher (2022)	dub=18:894686,20:151039,22:187859,22:187858,26:187859,26:187858,32:14005,32:67979,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775305.mp4	leg=20:154614,32:67979,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787973.mp4
 Como Água para Chocolate	dub=22:329685,26:329685,32:68148	leg=18:18183.mp4?lang=leg,32:68148,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788043.mp4
 Como Arruinar o Natal	dub=18:1191560,22:356850,22:356849,26:356850,26:356849,32:388,32:67989,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796029.mp4	leg=32:67989,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788035.mp4
-Como Assaltar Um Banco	dub=22:183745,22:183739,26:183745,26:183739,32:14017,32:67994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775444.mp4	leg=32:67994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788068.mp4
-Como Assaltar Um Banco (2018)	leg=20:154616
+Como Assaltar Um Banco (2018)	dub=22:183745,22:183739,26:183745,26:183739,32:14017,32:67994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775444.mp4	leg=20:154616,32:67994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788068.mp4
 Como Assassinar seu Marido	dub=22:263144,22:263143,26:263144,26:263143,32:24757,32:67999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778277.mp4	leg=32:67999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788103.mp4
 Como Cães de Guerra (2018)	dub=18:499151,22:266668,26:266668,32:24755,32:68025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778252.mp4	leg=32:68025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787829.mp4
 Como Cães e Gatos 2: A Vingança de Kitty Galore (2010)	dub=18:39691,20:285332,22:330396,22:330395,26:330396,26:330395,32:14021,32:68009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775506.mp4	leg=32:68009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787741.mp4
 Como Cães e Gatos (2001)	dub=18:10992,20:285364,22:330394,22:330393,26:330394,26:330393,32:14026,32:68014,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775530.mp4	leg=32:68014,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787772.mp4
-Como Cães e Gatos 3 Peludos Unidos!	dub=22:75039,26:75039,32:14025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775523.mp4
-Como Cães e Gatos 3: Peludos Unidos! (2020)	dub=20:41966
+Como Cães e Gatos 3: Peludos Unidos! (2020)	dub=20:41966,22:75039,26:75039,32:14025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775523.mp4
 Como Casar com um Milionário (2019)	dub=18:641997,20:42270,22:403807,22:403806,26:403807,26:403806,32:14015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775428.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805914.mp4
 Como Chutar um Craque da Bola	dub=20:306801
 Como Conquistar o Billy Walsh (2024)	dub=18:1017633,22:256002,22:256001,26:256002,26:256001,32:55269,32:41727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784924.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782309.mp4	leg=32:68004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787711.mp4
@@ -1436,8 +1326,7 @@ COMO DOMAR UM CEO MANDAO	dub=32:302677	leg=32:302677,http://encontreaquix.org:80
 COMO DOMAR UM COROA	dub=32:302436	leg=32:302436,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798361.mp4
 Como Domar uma Raposa Prateada How to a Silver Fox	dub=32:303221	leg=32:303221,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799334.mp4
 Como é Boa Nossa Empregada	dub=18:376888
-Como é Bom se Divertir	dub=22:33367,26:33367,32:37338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780988.mp4
-Como é Bom se Divertir (1947)	dub=20:21045
+Como é Bom se Divertir (1947)	dub=20:21045,22:33367,26:33367,32:37338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780988.mp4
 Como é Cruel Viver Assim	dub=22:33521,26:33521,32:14082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775464.mp4
 Como Enlouquecer seu Chefe (1999)	dub=18:1542,22:106997,26:106997,32:14031,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775549.mp4
 Como Entrei para a Faculdade	dub=18:27307
@@ -1456,29 +1345,25 @@ Como Impedir um Casamento (2021)	dub=18:879330,20:226951,22:254076,22:254074,26:
 COMO LARGAR UM ASTRO DO HÓQUEI	dub=32:302927,32:302986,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798921.mp4	leg=32:302986,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798924.mp4
 Como Magica (2026)	dub=18:1007757,20:296274,22:376612,22:376611,26:376612,26:376611,32:253712,32:254726,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796067.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804739.mp4	leg=32:253716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795410.mp4
 Como Matar seu Marido (2023)	dub=18:1064390,20:238483
-Como Me Apaixonei por um Gângster	dub=22:146807,22:146801,26:146807,26:146801,32:24770,32:68056,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778357.mp4	leg=32:68056,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787989.mp4
-Como Me Apaixonei por um Gângster (2022)	dub=20:91110	leg=20:154620
+Como Me Apaixonei por um Gângster (2022)	dub=20:91110,22:146807,22:146801,26:146807,26:146801,32:24770,32:68056,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778357.mp4	leg=20:154620,32:68056,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787989.mp4
 COMO ME TORNEI UMA HERDEIRA BILIONARIA	dub=32:301851,32:303191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797760.mp4	leg=32:303191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798877.mp4
 Como Mudar o Mundo	dub=18:319073
 Como Não Esquecer Essa Garota (2013)	dub=18:188538,20:71576,22:31445,26:31445,32:41722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782280.mp4
 Como Não Perder Essa Mulher (2013)	dub=18:138697,20:71577,22:355714,22:355713,26:355714,26:355713,32:41741,32:68071,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781829.mp4	leg=32:68071,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788085.mp4
 Como Nasce um Assassino	dub=22:405139,26:405139	leg=18:1084409.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807011.mp4
-Como Nossos Pais	dub=22:24933,26:24933,32:38009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781239.mp4
-Como Nossos Pais (2017)	dub=20:283629
+Como Nossos Pais (2017)	dub=20:283629,22:24933,26:24933,32:38009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781239.mp4
 Como o Grinch Roubou o Natal	dub=18:13377
 Como o Gringo Roubou o Natal (2023)	dub=18:1201640,20:279240,22:353773,22:353772,26:353773,26:353772,32:400,32:68061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796051.mp4	leg=32:68061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788022.mp4
 Como Os Anos Me Deixaram (2022)	dub=18:1038130,20:151856,22:193271,26:193271,32:24771,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777840.mp4
 Como Perder Sua Popularidade (2026)	dub=18:1480025,20:306931,22:398820,22:398819,26:398820,26:398819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801702.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801835.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801967.mp4
 Como Perder um Homem em 10 Dias (2003)	dub=18:9919,20:2552,22:400848,22:400847,26:400848,26:400847,32:14040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775175.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802731.mp4
 Como Pétalas que Caem (2022)	dub=18:890322,22:155724,22:155720,26:155724,26:155720,32:41736,32:68066,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781800.mp4	leg=20:154618,32:68066,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788053.mp4
-Como Roubar um Banco	dub=22:264338,22:264337,26:264338,26:264337,32:55283,32:68077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785015.mp4	leg=32:68077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788117.mp4
-Como Roubar um Banco (2024)	dub=18:1291143,20:238695
-Como Roubar um Banco (2026)	dub=18:1437511	leg=18:1437511.mp4?lang=leg
+Como Roubar um Banco (2024)	dub=18:1291143,20:238695,22:264338,22:264337,26:264338,26:264337,32:68077
+Como Roubar um Banco (2026)	dub=18:1437511,32:55283,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785015.mp4	leg=18:1437511.mp4?lang=leg,32:68077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788117.mp4
 Como Roubar um Banco 4K	dub=22:284543,22:265549,26:284543,26:265549,32:55283
 Como Sair de Buffalo (2020)	dub=18:547012,22:349040,22:349039,26:349040,26:349039,32:14050,32:68082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775238.mp4	leg=20:154619,32:68082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787699.mp4
 Como Salvar o Papai Noel	dub=18:238302,22:141551,26:141551,32:9153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774206.mp4
-Como Se Fosse a Primeira Vez	dub=22:24303,26:24303,32:14045,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775204.mp4
-Como Se Fosse a Primeira Vez (2004)	dub=18:1824,20:239546
+Como Se Fosse a Primeira Vez (2004)	dub=18:1824,20:239546,22:24303,26:24303,32:14045,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775204.mp4
 Como Se Fosse a Primeira Vez (2019)	dub=18:555790
 Como Se Livrar de uma Madrasta (2024)	dub=18:1120383,20:282316,22:361809,22:361808,26:361809,26:361808,32:52867,32:68087,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784429.mp4	leg=32:68087,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787730.mp4
 Como Se Tornar Influente (2020)	dub=20:285348
@@ -1488,15 +1373,13 @@ Como Se Tornar um Homem Moderno (2023)	dub=18:1064103,20:262560,22:325016,22:325
 COMO SE TORNAR UMA ESTRELA DE CINEMA	dub=32:302432	leg=32:302432,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798222.mp4
 Como Ser Solteira (2016)	dub=18:259694,20:2553,22:382399,22:382398,26:382399,26:382398,32:14059,32:301065,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775332.mp4	leg=32:301065,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796900.mp4
 Como ser Warren Buffett	dub=18:438137,22:200860,22:200859,26:200860,26:200859,32:68102	leg=32:68102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787816.mp4
-Como Seria se	dub=22:169663,22:169638,26:169663,26:169638,32:41747,32:289508,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781886.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796619.mp4	leg=32:68097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787789.mp4
-Como Seria se... (2022)	dub=20:128839
+Como Seria se... (2022)	dub=20:128839,22:169663,22:169638,26:169663,26:169638,32:41747,32:289508,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781886.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796619.mp4	leg=32:68097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787789.mp4
 Como Sobreviver a um Ataque Zumbi (2015)	dub=18:273477,20:285358,22:183747,26:183747,32:14068,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775382.mp4
 Como Superar um Coração em Pedaços (2023)	dub=18:1124624,20:159453,22:215891,22:215890,26:215891,26:215890,32:14064,32:68107,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775359.mp4	leg=32:68107,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787840.mp4
 Como Treinar o seu CEO Bonzinho	dub=32:302913	leg=32:302913,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799111.mp4
-Como Treinar o Seu Dragão	dub=22:335380,22:335379,26:335380,26:335379,32:55288,32:2869,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785046.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803097.mp4	leg=32:68112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787860.mp4
 Como Treinar o seu Dragão 2 (2014)	dub=18:82702,20:73040,22:109079,26:109079,32:9157,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774240.mp4
-Como Treinar o Seu Dragão (2010)	dub=18:1087192,20:73039
-Como Treinar o Seu Dragão (2025)	dub=20:266991,https://passing-melinda-onomed1-d0cbec40.koyeb.app/stream/553?hash=2153d768e6ab8ff4ab2e1f74
+Como Treinar o Seu Dragão (2010)	dub=18:1087192,20:73039,22:335380,22:335379,26:335380,26:335379,32:55288,32:2869,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785046.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803097.mp4	leg=32:68112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787860.mp4
+Como Treinar o Seu Dragão (2025)	dub=20:266991
 Como Treinar o Seu Dragão 3 (2019)	dub=18:166428,20:3154,20:21043,22:109080,26:109080,32:55278,32:9167,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784980.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774342.mp4
 Como Treinar o Seu Dragão 3 4K	dub=22:22501,26:22501,32:55278
 Como Treinar o Seu Dragão 4K	dub=22:335543,26:335543,32:55288
@@ -1509,42 +1392,36 @@ Como Vender a Lua 4K	dub=22:280611,26:280611,32:55293
 Como Viajar Com o 'Mala' do Seu Pai (2008)	dub=18:13493,20:2554
 Como Virei Gângster (2019)	dub=18:660033,22:184036,22:184020,26:184036,26:184020,32:21246,32:68128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777342.mp4	leg=20:154626,32:68128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787925.mp4
 Como Virei Super-Herói (2020)	dub=18:641501,20:28002.mkv,22:112470,26:112470,32:35632,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780746.mp4	leg=20:154621
-Como Vivem os Bravos	dub=22:262345,26:262345,32:38023,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781315.mp4
-Como Vivem os Bravos (2020)	dub=20:239719,20:238373
+Como Vivem os Bravos (2020)	dub=20:239719,20:238373,22:262345,26:262345,32:38023,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781315.mp4
 como você é babaca!	dub=32:41756,32:68138,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781937.mp4	leg=32:68138,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787979.mp4
 Como Você Me Vê?	dub=18:489273,22:75040,26:75040
 Como Você Quiser (2006)	dub=18:19103,20:285350,22:144068,26:144068,32:14077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775449.mp4
 Companhia Assassina	dub=18:1285247,22:379428,22:379427,26:379428,26:379427,32:256467,32:256516,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796466.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796706.mp4	leg=32:256475,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796722.mp4
 Companhia das Focas (2021)	dub=18:823610,20:91111,22:403792,22:403791,26:403792,26:403791,32:9162,32:68143,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774309.mp4	leg=20:154622,32:68143,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788013.mp4
 Companhia de Heróis (2013)	dub=20:1913
-Compartilhar	dub=22:160621,22:160595,26:160621,26:160595,32:24779,32:68159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777901.mp4	leg=32:68159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787708.mp4
-Compartilhar (2019)	dub=20:2275.mkv	leg=20:154624
+Compartilhar (2019)	dub=20:2275.mkv,22:160621,22:160595,26:160621,26:160595,32:24779,32:68159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777901.mp4	leg=20:154624,32:68159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787708.mp4
 Complexo de Deus: Os Bebês do Dr. Quincy Fortier	dub=18:682588,22:200868,26:200868
 Complicacoes do Amor (2014)	dub=18:242090
 Comportamento Suspeito	dub=18:9424
 Compramos um Zoológico (2011)	dub=18:74465,20:285355,22:34761,26:34761,32:14086,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775599.mp4
-Compre! A Conspiração Consumista	dub=22:295696,22:295695,26:295696,26:295695,32:68153	leg=32:68153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788075.mp4
-Compre! A Conspiração Consumista (2024)	dub=20:250225
+Compre! A Conspiração Consumista (2024)	dub=20:250225,22:295696,22:295695,26:295696,26:295695,32:68153	leg=32:68153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788075.mp4
 Compre Um Homem	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085606.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802788.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802721.mp4
 Comprometido com a Morte (2023)	dub=18:1068625,20:232894,22:255986,26:255986,32:44183,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782320.mp4
 Compromisso Precioso	dub=18:275859,22:340136,26:340136,32:24784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777930.mp4
 Compulsão Assassina	dub=18:201847,22:134075,26:134075,32:44178,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782715.mp4
 Con Air,A Rota da Fuga (1997)	dub=18:1701,22:19975,26:19975,32:2873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803127.mp4
-Conan	dub=22:19977,26:19977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806538.mp4
-Conan (1997)	dub=18:9387,20:2945,20:91337,32:2877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803158.mp4
+Conan (1997)	dub=18:9387,20:2945,20:91337,22:19977,26:19977,32:2877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803158.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806538.mp4
 Conan, o Bárbaro (1982)	dub=20:267937,22:184560,26:184560
 Conan, o Bárbaro (2011)	dub=20:2946
 Conan, O Destruidor (1984)	dub=18:9610,20:2947,22:19976,26:19976
 Concebido em Mentira	dub=18:1268784
 Conclave (2024)	dub=18:974576,20:257739,20:256871,22:314455,22:314453,26:314455,26:314453,32:40581,32:24793,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777982.mp4	leg=20:257709,20:261338,32:40586
 Conclave 4K	dub=22:314454,22:313351,26:314454,26:313351,32:40581
-Concorrência Oficial	dub=22:167205,22:167204,26:167205,26:167204,32:14100,32:68164,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775661.mp4	leg=32:68164,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787739.mp4
-Concorrência Oficial (2021)	dub=18:668640	leg=20:154627
-Concorrência Oficial (2022)	dub=20:127123
+Concorrência Oficial (2021)	dub=18:668640,22:167205,22:167204,26:167205,26:167204,32:14100,32:68164	leg=20:154627
+Concorrência Oficial (2022)	dub=20:127123,32:14100,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775661.mp4	leg=32:68164,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787739.mp4
 Concrete Plans	dub=18:716675	leg=18:716675.mp4?lang=leg
 Condado Macabro	dub=22:328228,22:30658,26:328228,26:30658,32:38028,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781423.mp4
-Condenação Brutal	dub=22:19978,26:19978,32:2885,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803223.mp4
-Condenação Brutal (1989)	dub=20:274737
+Condenação Brutal (1989)	dub=20:274737,22:19978,26:19978,32:2885,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803223.mp4
 Condenados a Viver	dub=18:29496,22:404775,26:404775,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806821.mp4
 Condessa Drácula	leg=18:39043.mp4?lang=leg
 Condorito: O Filme	dub=18:450314
@@ -1557,17 +1434,15 @@ Conduzindo Madeleine (2022)	dub=18:893372,20:239761,22:265891,22:265890,26:26589
 Conduzindo Miss Daisy	dub=18:403,22:180653,26:180653,32:24789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777956.mp4
 Conectado	dub=18:19611
 Conectados Pelo Amor (2021)	dub=18:788932,20:166194,22:225688,22:225687,26:225688,26:225687,32:24798,32:68179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778007.mp4	leg=32:68179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787826.mp4
-Conexão	dub=32:44188,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782475.mp4	leg=32:68189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787881.mp4
 Conexão [568964]	dub=18:568964,22:347110,22:347109,26:347110,26:347109,32:44188,32:68189
-Conexão (2019)	dub=20:159115
+Conexão (2019)	dub=20:159115,32:44188,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782475.mp4	leg=32:68189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787881.mp4
 Conexão Ásia	dub=18:397003
 Conexão de Elite (2016)	dub=18:362478,22:103985,26:103985,32:24808,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778058.mp4
 Conexao Escobar (2016)	dub=18:325789,22:30614,26:30614,32:24803,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778034.mp4
 Conexão Jamaica (2002)	dub=18:13830,20:282291,22:19979,26:19979,32:2881,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803191.mp4
 Conexão Macabra (2024)	dub=18:1208704,20:290800,22:370001,22:370000,26:370001,26:370000,32:99915,32:99893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794721.mp4	leg=32:99893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794601.mp4
 Conexão Mortal	dub=22:112477,26:112477,32:48253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783351.mp4
-Conexão Perigosa	dub=22:405817,22:405816,26:405817,26:405816,32:24817,32:97984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778111.mp4	leg=32:97984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794620.mp4
-Conexão Perigosa (2013)	dub=18:115348,20:152861
+Conexão Perigosa (2013)	dub=18:115348,20:152861,22:405817,22:405816,26:405817,26:405816,32:24817,32:97984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778111.mp4	leg=32:97984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794620.mp4
 Conexão Perigosa (2026)	dub=18:938150,20:306933
 Conexões (2014)	dub=20:6049
 Conexões Perdidas (2023)	leg=18:1123342.mp4?lang=leg,20:154628
@@ -1586,8 +1461,7 @@ Confidências à Meia-Noite (1959)	dub=18:4952,20:71578,22:95908,26:95908,32:417
 Confidential Informant	dub=22:246177,26:246177,32:68205	leg=32:68205,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787997.mp4
 Confinado (2025)	dub=18:1083968,20:265547,22:329890,22:329889,26:329890,26:329889,32:55303,32:48263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785140.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783405.mp4	leg=20:259144,32:68215,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788056.mp4
 Confinado 4K	dub=22:329995,26:329995,32:55303
-Confinamento	dub=22:110810,26:110810,32:14109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775218.mp4
-Confinamento (2021)	dub=18:741228,20:42272,20:73798	leg=20:155977
+Confinamento (2021)	dub=18:741228,20:42272,20:73798,22:110810,26:110810,32:14109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775218.mp4	leg=20:155977
 Confisco (2022)	dub=18:896008,20:125359,22:329192,26:329192
 Confissão	dub=18:1604915,22:322721,22:322720,26:322721,26:322720,32:44193,32:68227,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782506.mp4	leg=32:68227,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787702.mp4
 Confissao (1946)	dub=32:303212	leg=32:303212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799015.mp4
@@ -1613,12 +1487,10 @@ Confrontando o Passado	dub=18:974498,22:376718,22:376717,26:376718,26:376717,32:
 Confronto com Desafios	dub=18:343249,22:399638,26:399638	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802110.mp4
 Confronto de Guerreiros	dub=18:14808
 Confronto no Deserto (2019)	dub=18:620632,20:113141,22:151993,22:151970,26:151993,26:151970,32:2897,32:68221,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803320.mp4	leg=20:154625,32:68221,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788119.mp4
-Confronto no Pavilhão 99	dub=22:233811,26:233811,32:2889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803254.mp4
-Confronto no Pavilhão 99 (2017)	dub=20:1914
+Confronto no Pavilhão 99 (2017)	dub=20:1914,22:233811,26:233811,32:2889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803254.mp4
 Confusão de Elite	dub=18:429977
 Confusão Pra Cachorro	dub=18:74723
-Confusão Temporal do Bob Esponja e do Patrick	dub=18:1589799,22:403314,22:403313,26:403314,26:403313,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805935.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805965.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805924.mp4
-Confusão Temporal do Bob Esponja e do Patrick (2025)	dub=20:309045
+Confusão Temporal do Bob Esponja e do Patrick (2025)	dub=20:309045,18:1589799,22:403314,22:403313,26:403314,26:403313,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805935.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805965.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805924.mp4
 Confusões Amorosas	dub=18:24621
 Congelado	dub=18:243531
 Congo (1995)	dub=18:10329,22:115503,26:115503,32:2893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803287.mp4
@@ -1630,8 +1502,7 @@ Conjuring the Cult (2024)	dub=18:1359977
 Conni e o Gato (2020)	dub=18:710212,22:403989,22:403988,26:403989,26:403988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806425.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806458.mp4
 Connie e Carla: As Rainhas da Noite	dub=18:15673
 Conor McGregor: Tudo Pelo Título	dub=18:466485
-Conquista	dub=22:390262,22:390261,26:390262,26:390261,32:311003,32:310668,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805190.mp4	leg=32:310668,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800636.mp4
-Conquista (2021)	dub=20:21467.mkv
+Conquista (2021)	dub=20:21467.mkv,22:390262,22:390261,26:390262,26:390261,32:311003,32:310668,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805190.mp4	leg=32:310668,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800636.mp4
 Conquista Sangrenta	dub=18:12775
 CONQUISTANDO A MUSA FRIA	dub=32:302545	leg=32:302545,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798277.mp4
 Conquistando Londres	dub=18:36269
@@ -1642,33 +1513,27 @@ Conselheira do Amor (2022)	dub=18:1054513,20:146791,32:55308,http://encontreaqui
 Conselheira do Amor 4K	dub=22:192529,26:192529,32:55308
 Conselhos De Um Serial Killer Aposentado (2025)	dub=18:681434,20:289662,22:388041,22:388040,26:388041,26:388040,32:309513,32:309524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800025.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800366.mp4	leg=32:97727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794585.mp4
 Consentimento (2022)	dub=18:978008,20:254729,22:309602,22:309601,26:309602,26:309601,32:24825,32:68243,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778152.mp4	leg=32:68243,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787817.mp4
-Consequência	dub=22:373388,22:373387,26:373388,26:373387,32:253561,32:253562,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795044.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795460.mp4	leg=32:251690,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795114.mp4
-Consequência (2026)	dub=18:1049471,20:293835
+Consequência (2026)	dub=18:1049471,20:293835,22:373388,22:373387,26:373388,26:373387,32:253561,32:253562,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795044.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795460.mp4	leg=32:251690,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795114.mp4
 Consequência 4K	dub=22:373793,22:373792,26:373793,26:373792,32:253561,32:253562
-Consequências	dub=32:55310,32:24830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785201.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778174.mp4	leg=32:68233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787763.mp4
 Consequências [539504]	dub=18:539504
 Consequências [833043]	dub=18:833043,22:349042,22:349041,26:349042,26:349041,32:24830,32:68233
-Consequencias (2019)	dub=18:433502
+Consequencias (2019)	dub=18:433502,32:55310,32:24830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785201.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778174.mp4	leg=32:68233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787763.mp4
 Consequências (2021)	dub=18:865400,20:227954,32:301066	leg=32:301066,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796925.mp4
 Consequencias 4K	dub=32:55310
-Consequências Irreversíveis	dub=22:246821,22:246820,26:246821,26:246820,32:24834,32:68244,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777834.mp4	leg=32:68244,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787843.mp4
-Consequências Irreversíveis (2022)	dub=20:220079
-Consequências Paralelas	dub=18:1312325,22:407362,26:407362
-Consequências Paralelas (2026)	dub=20:310360
+Consequências Irreversíveis (2022)	dub=20:220079,22:246821,22:246820,26:246821,26:246820,32:24834,32:68244,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777834.mp4	leg=32:68244,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787843.mp4
+Consequências Paralelas (2026)	dub=20:310360,18:1312325,22:407362,26:407362
 CONSERTAR VOCE	dub=32:301875	leg=32:301875,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797634.mp4
 Conspiração Americana	dub=22:382818,22:382817,26:382818,26:382817,32:306330,32:301067,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799530.mp4	leg=32:301067,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796950.mp4
 Conspiração Diabólica (2020)	dub=18:711715,20:152862
 Conspiração e Poder	dub=22:375039,22:375038,26:375039,26:375038,32:253625,32:253633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795453.mp4	leg=32:253633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795439.mp4
 Conspiração Explosiva (2022)	dub=18:916821,20:143435,22:175624,22:175620,26:175624,26:175620,32:2909,32:68262,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802938.mp4	leg=20:154623,20:155060,32:68262,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787912.mp4
-Conspiração Fatal	dub=22:180340,26:180340,32:48273,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783464.mp4
-Conspiração Fatal (2022)	dub=20:145768,20:152863
+Conspiração Fatal (2022)	dub=20:145768,20:152863,22:180340,26:180340,32:48273,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783464.mp4
 Conspiração Implacável (2021)	dub=18:809314,22:137590,22:137589,26:137590,26:137589,32:2919,32:68257,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803002.mp4	leg=20:154631,32:68257,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787888.mp4
 Conspiracao Internacional	dub=22:100427,26:100427,32:2901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803355.mp4
 Conspiração Nazi	dub=22:326985,26:326985
 Conspiração Oficial A Morte do Brigadeiro J	dub=18:1773587,22:398584,26:398584	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801771.mp4
 Conspiracao Tequila	dub=22:100431,26:100431,32:44198,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782532.mp4
-Conspiração Terrorista	dub=22:394496,26:394496,32:313902,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805193.mp4
-Conspiração Terrorista (2017)	dub=20:266635
+Conspiração Terrorista (2017)	dub=20:266635,22:394496,26:394496,32:313902,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805193.mp4
 Conspiração Wander	dub=18:646593,22:124516,22:124498,26:124516,26:124498,32:2915,32:68252,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802970.mp4	leg=32:68252,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787864.mp4
 Conspiradores (2026)	dub=18:1659155,20:303824,22:388476,22:388475,26:388476,26:388475,32:309853,32:309846,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800356.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800161.mp4	leg=32:309843,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800510.mp4
 Conspiradores 4K	dub=22:388534,26:388534,32:309853
@@ -1683,13 +1548,10 @@ Construindo uma Carreira	dub=18:16270,22:112006,26:112006,32:24858,http://encont
 Consumed	dub=22:282075,26:282075,32:68275	leg=32:68275,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787994.mp4
 Conta Comigo (1986)	dub=18:235,20:2276,22:44556,26:44556,32:24844,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777902.mp4
 Contagem	dub=22:395678,26:395678,32:314611,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801615.mp4
-Contagem Regressiva [388862]	dub=18:388862
 Contagem Regressiva (2013)	dub=18:172803
 Contagem Regressiva (2016)	dub=18:472760,20:2277
 Contagem regressiva Katie Taylor vs. Amanda Serrano	dub=18:1507699,22:333238,22:333237,26:333238,26:333237,32:68286	leg=32:68286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788097.mp4
-Contágio	dub=32:24862,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778009.mp4
-Contágio [1103590]	dub=18:1103590,22:34231,26:34231,32:24862
-Contagio (2009)	dub=18:39538,20:261629
+Contagio (2009)	dub=18:39538,20:261629,22:34231,26:34231,32:24862,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778009.mp4
 Contágio (2011)	dub=20:261630
 Contágio Em Alto Mar (2020)	dub=18:507441,20:42663,22:117393,22:117061,26:117393,26:117061,32:35637,32:68381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780800.mp4	leg=20:154635,32:68381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787849.mp4
 Contágio - Epidemia Mortal	dub=18:207644,22:41854,26:41854,32:24886,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778133.mp4
@@ -1697,14 +1559,12 @@ Contaminação	dub=22:106820,26:106820,32:48282,http://encontreaquix.org:80/movi
 Contaminação: A Verdade Sobre o que Comemos (2023)	dub=18:1115191,20:154678
 Contaminados Pelo Medo (2024)	dub=18:1223272,20:247461,22:285079,22:285078,26:285079,26:285078,32:35642,32:68281,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780830.mp4	leg=32:68281,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788063.mp4
 Contatinho Leo Santana Part Anitta	dub=20:102087
-Contato	dub=22:76918,26:76918,32:24853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777959.mp4
-Contato (1997)	dub=18:686,20:307164
+Contato (1997)	dub=18:686,20:307164,22:76918,26:76918,32:24853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777959.mp4
 Contato de Risco (2003)	dub=18:8046
 Contato Visceral (2019)	dub=18:505423,20:152866,22:30379,26:30379,32:48292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783580.mp4
 Contatos Alienígenas (2017)	dub=18:354039
 Contatos de 4º Grau	dub=18:22824,22:227422,26:227422,32:35634,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780774.mp4
-Contatos Imediatos do Terceiro Grau	dub=22:98815,26:98815,32:33719,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780221.mp4
-Contatos Imediatos do Terceiro Grau (1977)	dub=20:260000
+Contatos Imediatos do Terceiro Grau (1977)	dub=20:260000,22:98815,26:98815,32:33719,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780221.mp4
 Conte Sua História ou Entregue Sua Alma (2019)	dub=18:823047,20:287497,22:322002,26:322002,32:44203,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782559.mp4
 Contention	dub=18:1511081
 Continência ao Amor (2022)	dub=18:762975,20:127963,22:168547,22:168504,26:168547,26:168504,32:41771,32:68291,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782050.mp4	leg=20:154629,32:68291,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787707.mp4
@@ -1745,18 +1605,15 @@ Contra o Gelo (2022)	dub=18:836009,20:113099,22:150709,22:150708,26:150709,26:15
 Contra o Mundo (2024)	dub=18:882059,20:239736,20:238630,22:263704,22:263702,26:263704,26:263702,32:55332,32:2923,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784890.mp4	leg=32:68325,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787949.mp4
 Contra o Mundo 4K	dub=22:263703,26:263703,32:55332
 CONTRA O PRINCIPE SOMBRIO	dub=32:301691,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797585.mp4
-Contra o Relógio	dub=22:90731,26:90731,32:2927,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803064.mp4
 Contra o Relógio (2019)	dub=18:336007
-Contra o Relogio (2020)	dub=18:715239
-Contra o Tempo	dub=22:350901,22:341054,26:350901,26:341054,32:2931,32:68346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803094.mp4	leg=32:68346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788120.mp4
-Contra o Tempo (2003)	dub=18:1386315,20:253046
+Contra o Relogio (2020)	dub=18:715239,22:90731,26:90731,32:2927,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803064.mp4
+Contra o Tempo (2003)	dub=18:1386315,20:253046,22:350901,22:341054,26:350901,26:341054,32:2931,32:68346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803094.mp4	leg=32:68346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788120.mp4
 Contra o Tempo (2011)	dub=20:267109
 Contra o Tempo (2012)	dub=18:10623
 Contra Todas as Bandeiras	dub=18:44631
 Contra Tudo e Contra Todos	dub=22:378040,22:378039,26:378040,26:378039,32:255406,32:255383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796509.mp4	leg=32:255383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796462.mp4
 Contra Um Marido Influenciavel	dub=22:389523,26:389523
-Contrabando	dub=22:384685,22:384684,26:384685,26:384684,32:307425,32:307395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799682.mp4	leg=32:307395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799702.mp4
-Contrabando (2012)	dub=20:307396
+Contrabando (2012)	dub=20:307396,22:384685,22:384684,26:384685,26:384684,32:307425,32:307395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799682.mp4	leg=32:307395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799702.mp4
 Contrabando Brilhante (2019)	dub=18:638990,22:128516,22:128502,26:128516,26:128502,32:2935,32:68334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803124.mp4	leg=20:154636,32:68334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788023.mp4
 Contragolpe	dub=32:2943,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803189.mp4	leg=32:68341,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788086.mp4
 Contragolpe [462104]	dub=18:462104,22:336659,22:336658,26:336659,26:336658,32:2943,32:68341
@@ -1776,21 +1633,17 @@ Contrato Obsessivo (2020)	dub=20:73655
 Contrato Perigoso (2022)	dub=18:628900,20:239474,20:125187,22:159833,22:159824,26:159833,26:159824,32:2939,32:68351,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803155.mp4	leg=20:154634,32:68351,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787706.mp4
 CONTRATUALMENTE SUA	dub=32:302082	leg=32:302082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798113.mp4
 Contravenção	dub=18:1178544,22:218268,26:218268,32:38042,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781511.mp4
-Control	dub=22:275496,26:275496,32:68356	leg=32:68356,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787738.mp4
-Control (2024)	dub=18:1286663,20:249059
+Control (2024)	dub=18:1286663,20:249059,22:275496,26:275496,32:68356	leg=32:68356,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787738.mp4
 Control Freak	dub=22:315291,26:315291,32:68361	leg=32:68361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787768.mp4
-Control O Poder da Mente	dub=22:264340,22:264339,26:264340,26:264339,32:35647,32:68366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780855.mp4	leg=32:68366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787797.mp4
-Control: O Poder da Mente (2022)	dub=20:238684	leg=20:154637
+Control: O Poder da Mente (2022)	dub=20:238684,22:264340,22:264339,26:264340,26:264339,32:35647,32:68366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780855.mp4	leg=20:154637,32:68366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787797.mp4
 Control Zeta	dub=22:394941,26:394941,32:314494	leg=32:314494,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801692.mp4
-Controle	dub=22:354114,22:354113,26:354114,26:354113,32:403,32:251712,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795313.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796280.mp4	leg=32:68371,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787822.mp4
-Controle (2023)	dub=18:1145490,20:279234
+Controle (2023)	dub=18:1145490,20:279234,22:354114,22:354113,26:354114,26:354113,32:403,32:251712,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795313.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796280.mp4	leg=32:68371,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787822.mp4
 controle (2026)	dub=18:1369243
 Controle A História de Ian Curtis	dub=18:5708,22:310594,26:310594,32:24872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778066.mp4
 Controle Absoluto (2008)	dub=18:13027,20:270099,22:21609,26:21609,32:44216,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782662.mp4
 Controle de Transito (2017)	dub=18:491206,22:404015,22:404014,26:404015,26:404014	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806286.mp4
-Convencao das Bruxas	dub=22:92017,22:21225,26:92017,26:21225,32:2947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803221.mp4
-Convenção das Bruxas (1990)	dub=18:10166,20:2555
-Convenção das Bruxas (2020)	dub=18:531219,20:42275	leg=20:28947
+Convenção das Bruxas (1990)	dub=18:10166,20:2555,22:92017,22:21225,26:92017,26:21225,32:2947
+Convenção das Bruxas (2020)	dub=18:531219,20:42275,32:2947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803221.mp4	leg=20:28947
 Convergência Coragem em Tempos de Crise	dub=18:872537,22:133045,22:133037,26:133045,26:133037,32:68386	leg=32:68386,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787893.mp4
 Conversando com Deus (2006)	dub=18:24590,20:282839,22:110811,26:110811,32:40743,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805395.mp4
 Conversando com os Mortos	dub=18:14660
@@ -1804,8 +1657,7 @@ Convite Perigoso (2024)	dub=18:1247353,20:279554,22:354144,22:354143,26:354144,2
 Cooties: A Epidemia (2014)	dub=18:241843
 Cop Land	dub=22:106821,26:106821,32:2951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803253.mp4
 Cop Land Zona Exclusiva	dub=22:323691,22:323690,26:323691,26:323690,32:21255,32:68397,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777392.mp4	leg=32:68397,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787966.mp4
-Copa de Elite	dub=22:43804,26:43804,32:38047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781535.mp4
-Copa de Elite (2014)	dub=20:283632
+Copa de Elite (2014)	dub=20:283632,22:43804,26:43804,32:38047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781535.mp4
 Copa do Mundo FIFA México (1970)	dub=20:62573
 Copa do Mundo FIFA Qatar - Cerimonia de Abertura	dub=22:180308,26:180308,32:44210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782609.mp4
 Copa União	dub=22:388679,26:388679,32:310045,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800545.mp4
@@ -1816,15 +1668,13 @@ Copenhagen Cowboy Confissões de Nicolas Winding Refn	dub=22:246178,26:246178,32
 Cópia de Segurança (2023)	dub=18:1071815,20:267265,22:335679,22:335678,26:335679,26:335678,32:35699,32:69027,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780824.mp4	leg=32:69027,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788206.mp4
 Cópias: De Volta à Vida (2018)	dub=18:300681,20:2954,22:376772,22:24389,26:376772,26:24389,32:33737,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780342.mp4
 Copperman	dub=22:47412,26:47412,32:68407	leg=32:68407,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788029.mp4
-Copperman - Um Herói Especial	dub=22:189539,22:189538,26:189539,26:189538,32:24881,32:68413,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778112.mp4	leg=32:68413,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788059.mp4
-Copperman - Um Herói Especial (2019)	leg=20:154643
+Copperman - Um Herói Especial (2019)	dub=22:189539,22:189538,26:189539,26:189538,32:24881,32:68413,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778112.mp4	leg=20:154643,32:68413,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788059.mp4
 Copycat - A Vida Imita a Morte	dub=18:1710,22:330398,22:330397,26:330398,26:330397,32:21263,32:68415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777096.mp4	leg=32:68415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788092.mp4
 Coquetel Explosivo (2021)	dub=18:574060,20:74105,22:384197,22:384196,26:384197,26:384196,32:2959,32:68424,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803319.mp4	leg=20:154640,32:68424,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787742.mp4
 Cora	dub=18:1257934
 Cora Bora (2024)	dub=18:976226,20:284254,22:364806,22:364805,26:364806,26:364805,32:96645,32:68419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794002.mp4	leg=32:68419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787709.mp4
-Cora O Último Suspiro	dub=22:264724,22:264723,26:264724,26:264723,32:35651,32:68426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780885.mp4	leg=32:68426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787774.mp4
-Cora: O Último Suspiro (2023)	dub=20:238857
-Cora: O Ultimo Suspiro (2024)	dub=18:1086867
+Cora: O Último Suspiro (2023)	dub=20:238857,32:35651,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780885.mp4	leg=32:68426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787774.mp4
+Cora: O Ultimo Suspiro (2024)	dub=18:1086867,22:264724,22:264723,26:264724,26:264723,32:35651,32:68426
 Coração	dub=32:308404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799972.mp4
 Coracao Bandido Marilia MendoncaMaiara e Maraisa	dub=20:102089
 Coração de Caçador (2022)	dub=18:1047065,20:246361,22:281308,22:281307,26:281308,26:281307,32:251411,32:24907,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804847.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777980.mp4	leg=32:68450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787897.mp4
@@ -1836,9 +1686,8 @@ Coração de Dragão (1996)	dub=18:8840,20:73042,22:399149,22:399148,26:399149,2
 Coração de Dragão 2: Um Novo Começo (2000)	dub=20:73043
 Coração de Dragão 3: A Maldição do Feiticeiro (2015)	dub=18:300803,20:73044
 Coração de Dragão 4: A Batalha pelo Coração de Fogo (2017)	dub=20:73045
-Coração de Dragão Vingança	dub=22:48174,26:48174,32:33733,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780313.mp4
-Coração de Dragão: Vingança (2020)	dub=20:42055
-Coracao de Dragao: Vinganca (2021)	dub=18:666750
+Coração de Dragão: Vingança (2020)	dub=20:42055,32:33733,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780313.mp4
+Coracao de Dragao: Vinganca (2021)	dub=18:666750,22:48174,26:48174,32:33733
 Coração de Fogo (2022)	dub=18:778810,20:125360,22:160620,22:160594,26:160620,26:160594,32:9180,32:68455,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774434.mp4	leg=20:154642,32:68455,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787922.mp4
 Coração de Leão: O Amor Não Tem Tamanho	dub=18:222772
 Coração de Lutador: The Smashing Machine (2025)	dub=18:760329,20:278816,22:353500,22:353499,26:353500,26:353499,32:412,32:68459,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795835.mp4	leg=32:68459,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787948.mp4
@@ -1852,8 +1701,7 @@ Coração de Trovão	dub=22:92013,26:92013,32:2955,http://encontreaquix.org:80/m
 Coração Delator (2025)	dub=18:1327766,20:262083,22:324453,22:324452,26:324453,26:324452,32:311820,32:41780,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800533.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782101.mp4	leg=32:68467,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788040.mp4
 Coração Delator 4K	dub=22:392212,26:392212,32:311820
 CORACAO EM ALTA VELOCIDADE	dub=32:301491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797618.mp4
-Coração Errante	dub=22:133033,22:133031,26:133033,26:133031,32:24914,32:68468,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778063.mp4	leg=32:68468,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788074.mp4
-Coração Errante (2021)	dub=20:74149	leg=20:154641
+Coração Errante (2021)	dub=20:74149,22:133033,22:133031,26:133033,26:133031,32:24914,32:68468,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778063.mp4	leg=20:154641,32:68468,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788074.mp4
 CORACAO FORA DE CONTROLE	dub=32:302433	leg=32:302433,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798255.mp4
 Coracao Grato Amor Eterno	dub=32:303134	leg=32:303134,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798928.mp4
 Coração Guerreiro	dub=18:315955
@@ -1864,15 +1712,13 @@ Coração Selvagem (2026)	dub=18:1263337,20:308938,22:402995,22:402994,26:402995
 Coração Selvagem 4K	dub=22:403972,22:403968,26:403972,26:403968
 Coracao Traido	dub=22:389524,26:389524,32:302906,32:303070,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798873.mp4	leg=32:303070,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799255.mp4
 Coração Valente (1995)	dub=18:197,20:91339,20:697,22:323974,22:323973,26:323974,26:323973,32:2963,32:68473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803352.mp4	leg=32:68473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788108.mp4
-Coração Violento	dub=22:140712,22:140703,26:140712,26:140703,32:24921,32:68479,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778129.mp4	leg=32:68479,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787735.mp4
-Coração Violento (2020)	leg=20:154645
+Coração Violento (2020)	dub=22:140712,22:140703,26:140712,26:140703,32:24921,32:68479,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778129.mp4	leg=20:154645,32:68479,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787735.mp4
 Corações Apaixonados	dub=18:825,22:392599,22:392598,26:392599,26:392598,32:311997,32:312018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800697.mp4	leg=32:312018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800875.mp4
 Corações Batendo Alto (2018)	dub=18:470333,20:64857,22:31919,26:31919,32:24925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778149.mp4
 CORACOES CONGELADOS E AMOR ARDENTES	dub=32:301938	leg=32:301938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797843.mp4
 CORACOES CRUZADOS - DEPOIS DE TRAVAR O CORACAO - BELEZA E VINGANCA A HERDEIRA INESPERADA	dub=32:302087	leg=32:302087,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797793.mp4
 Corações de Ferro (2014)	dub=18:228150,20:698,22:19981,26:19981,32:2967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803385.mp4
-Corações Degringolados	dub=22:168549,22:168548,26:168549,26:168548,32:48341,32:68484,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783472.mp4	leg=32:68484,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787766.mp4
-Corações Degringolados (2022)	dub=20:128348,20:152872	leg=20:154646
+Corações Degringolados (2022)	dub=20:128348,20:152872,22:168549,22:168548,26:168549,26:168548,32:48341,32:68484,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783472.mp4	leg=20:154646,32:68484,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787766.mp4
 CORACOES EM CHAMAS (2013)	dub=32:302546	leg=32:302546,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798305.mp4
 Corações em Chamas (2025)	dub=20:299832
 Corações em Conflito	dub=22:399642,22:399641,26:399642,26:399641,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802044.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802169.mp4
@@ -1880,15 +1726,13 @@ CORACOES EM MOVIMENTO	dub=32:303004	leg=32:303004,http://encontreaquix.org:80/mo
 Corações em Mudança	dub=18:333493,22:367036,26:367036,32:97874,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794309.mp4
 Corações Jovens (2024)	dub=18:1232449	leg=20:281101
 Corações Prometidos (2025)	dub=18:1261555,20:258412,22:317089,22:317088,26:317089,26:317088,32:24926,32:68488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778171.mp4	leg=20:261390,32:68488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787795.mp4
-Corações Roubados	dub=22:339406,22:339405,26:339406,26:339405,32:21268,32:68491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777114.mp4	leg=32:68491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787820.mp4
-Corações Roubados (2024)	dub=20:263107
+Corações Roubados (2024)	dub=20:263107,22:339406,22:339405,26:339406,26:339405,32:21268,32:68491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777114.mp4	leg=32:68491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787820.mp4
 Corações Tóxicos	dub=18:726888,22:403803,22:403802,26:403803,26:403802,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805955.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805932.mp4
 CORAGEM DE RENASCER	dub=32:301952	leg=32:301952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797816.mp4
 Coragem em Campo	dub=18:334531
 Coragem para Amar (2017)	dub=18:461958,22:30380,26:30380,32:24890,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778154.mp4
 Coragem para Mudar	dub=22:399643,26:399643,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802191.mp4
-Coragem Para Vencer	dub=18:500244,22:336838,22:336837,26:336838,26:336837,32:24899,32:68430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778107.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778193.mp4	leg=32:68430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787801.mp4
-Coragem para Vencer (2016)	dub=18:410259,20:2278
+Coragem para Vencer (2016)	dub=18:410259,20:2278,22:336838,22:336837,26:336838,26:336837,32:24899,32:68430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778107.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778193.mp4	leg=32:68430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787801.mp4
 Coragem Sem Limites (2019)	dub=18:731618,20:238355,22:261335,22:261334,26:261335,26:261334,32:36903,32:68440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781112.mp4	leg=32:68440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787852.mp4
 Coragem Sob Fogo	dub=18:10684,22:134060,26:134060,32:24895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778175.mp4
 Corajosa 3 (2026)	dub=18:1339876,20:292833,22:371673,22:371672,26:371673,26:371672,32:314374,32:250518,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801362.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796341.mp4	leg=32:250462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795108.mp4
@@ -1900,8 +1744,7 @@ Cordel do Amor Sem Fim	dub=18:1297121,22:345052,26:345052,32:38053,http://encont
 Cordialmente Teus (2022)	dub=18:1016341,20:148933
 Coreia do Norte: Segredos Obscuros	dub=18:533194,20:42741,22:48257,26:48257
 Cores	dub=22:375925,26:375925,32:253690,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795631.mp4
-Cores da Justiça	dub=22:352907,22:352906,26:352907,26:352906,32:2971,32:68496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802925.mp4	leg=32:68496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787846.mp4
-Cores da Justiça (2019)	dub=20:1915	leg=20:154466
+Cores da Justiça (2019)	dub=20:1915,22:352907,22:352906,26:352907,26:352906,32:2971,32:68496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802925.mp4	leg=20:154466,32:68496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787846.mp4
 Corgi: Top Dog (2019)	dub=18:509730,20:2775,22:31753,26:31753,32:9188,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774017.mp4
 Corina	dub=22:320250,26:320250,32:68500	leg=18:1280684.mp4?lang=leg,32:68500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787872.mp4
 Corina, Uma Babá Perfeita (1994)	dub=18:10464
@@ -1934,12 +1777,11 @@ Corra 4K	dub=32:55337
 Corra, Baby, Corra (2024)	dub=18:1319280,20:288727,22:367568,22:367567,26:367568,26:367567
 Corra, Menino, Corra	dub=18:239103,22:341055,26:341055
 Corra ou Morra	dub=22:394498,22:394497,26:394498,26:394497,32:313980,32:313931,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801240.mp4	leg=32:313931,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801066.mp4
-Corra Que a Polícia Vem Aí!	dub=22:343125,22:343124,26:343125,26:343124,32:2975,32:68532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802958.mp4	leg=32:68532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788101.mp4
 Corra que a Policia Vem Ai 1	dub=22:20563,26:20563,32:14126,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775337.mp4
 Corra que a Polícia Vem Aí! (1988)	dub=18:37136
 Corra que a Policia Vem Ai 2	dub=22:20564,26:20564,32:14131,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775379.mp4
 Corra que a Polícia Vem Aí! 2½ (1991)	dub=18:37137
-Corra Que a Polícia Vem Aí! (2025)	dub=18:1035259,20:271106
+Corra Que a Polícia Vem Aí! (2025)	dub=18:1035259,20:271106,22:343125,22:343124,26:343125,26:343124,32:2975,32:68532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802958.mp4	leg=32:68532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788101.mp4
 Corra que a Policia Vem Ai 3	dub=22:20565,26:20565,32:14136,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775403.mp4
 Corra que a Polícia Vem Aí! 33⅓: O Insulto Final (1994)	dub=18:36593
 Corra que os Tomates Assassinos Vem Aí	dub=18:36779
@@ -1954,18 +1796,15 @@ Corrective Measures – Fuga da Prisão (2022)	dub=18:872177,20:145658,22:179746
 Corrective Measures – Fuga da Prisão LEG (2022)	leg=20:145942
 Corredeira da Morte	dub=18:110570
 Corredor Assombrado	dub=22:22011,26:22011,32:48346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783502.mp4
-Corredora: A Rena que Mudou o Natal	dub=18:1817736
-Corredora: A Rena que Mudou o Natal (2026)	dub=20:310508
+Corredora: A Rena que Mudou o Natal (2026)	dub=20:310508,18:1817736
 Correndo Atrás	dub=18:499230,22:134039,26:134039,32:14153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775469.mp4
 Correndo Atrás de um Pai (2017)	dub=18:354861,20:2556,22:20566,26:20566,32:14149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775457.mp4
 Correndo Contra o Tempo (2019)	dub=18:539651,20:40647
 Correndo Contra o Vento (2023)	dub=18:631831,22:134084,22:134059,26:134084,26:134059,32:24949,32:68537,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778280.mp4	leg=20:154647,32:68537,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788129.mp4
 CORRENDO PARA O MEU CORACAO	dub=32:301940	leg=32:301940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797910.mp4
-Correndo para o Natal	dub=18:1611767,22:405588,22:405587,26:405588,26:405587,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085592.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084681.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084674.mp4
-Correndo para o Natal (2026)	dub=20:310002
+Correndo para o Natal (2026)	dub=20:310002,18:1611767,22:405588,22:405587,26:405588,26:405587,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085592.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084681.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084674.mp4
 Correndo para o Natal 4K	dub=22:405860,26:405860
-Correndo Por Um Sonho	dub=22:368207,22:368206,26:368207,26:368206,32:24954,32:98982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777927.mp4	leg=32:98982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794569.mp4
-Correndo Por Um Sonho (2019)	dub=18:507990
+Correndo Por Um Sonho (2019)	dub=18:507990,22:368207,22:368206,26:368207,26:368206,32:24954,32:98982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777927.mp4	leg=32:98982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794569.mp4
 Corrente da Morte	dub=18:524008
 Corrente do Mal (2014)	dub=20:152874,22:127467,26:127467,32:249265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794863.mp4
 Correntes	dub=22:286950,26:286950
@@ -1973,22 +1812,19 @@ CORRENTES EM NOME DO AMOR	dub=32:302838	leg=32:302838,http://encontreaquix.org:8
 Correr Atirando (2022)	dub=18:910596,20:121116,22:157973,22:157972,26:157973,26:157972,32:2983,32:68551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803022.mp4	leg=20:154648,32:68551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787818.mp4
 Correspondentes Especiais	dub=22:368209,22:368208,26:368209,26:368208,32:98858,32:98976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794296.mp4	leg=18:355008.mp4?lang=leg,32:98976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794537.mp4
 Corrida Contra o Destino	dub=18:11951
-Corrida Contra o Tempo	dub=22:394949,22:394948,26:394949,26:394948,32:314375,32:314376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801390.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801418.mp4	leg=32:314495,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801155.mp4
-Corrida Contra o Tempo (2026)	dub=20:305858
+Corrida Contra o Tempo (2026)	dub=20:305858,22:394949,22:394948,26:394949,26:394948,32:314375,32:314376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801390.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801418.mp4	leg=32:314495,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801155.mp4
 Corrida Contra o Tempo 4K	dub=22:395032,22:394988,26:395032,26:394988,32:314375,32:314376
 Corrida dos Bichos (2026)	dub=18:1263532,20:304417,22:391603,22:391601,26:391603,26:391601,32:311919,32:311920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800775.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800806.mp4	leg=32:311338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800560.mp4
 Corrida dos Bichos 4K	dub=22:392325,22:392318,26:392325,26:392318,32:311919,32:311920
 Corrida Maluca (2023)	dub=18:1008102,20:249445,22:292112,22:292111,26:292112,26:292111,32:9196,32:68546,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774085.mp4	leg=32:68546,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787788.mp4
-Corrida Mortal	dub=22:387044,22:387043,26:387044,26:387043,32:2987,32:308822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803052.mp4	leg=32:308822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800340.mp4
 Corrida Mortal 2 (2010)	dub=18:51620,20:296795,22:19983,26:19983,32:2990,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803083.mp4
-Corrida Mortal (2008)	dub=20:296794
+Corrida Mortal (2008)	dub=20:296794,22:387044,22:387043,26:387044,26:387043,32:2987,32:308822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803052.mp4	leg=32:308822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800340.mp4
 Corrida Mortal 3: Inferno (2013)	dub=18:156717,20:296796,22:19984,26:19984,32:2994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803112.mp4
 Corrida Mortal 4 - Além da Anarquia (2018)	dub=18:401478,20:1916,22:19985,26:19985,32:3006,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803212.mp4
 Corrida na Correnteza	dub=18:28692
 Corrida para o meu Coracao	dub=20:283439,32:303207	leg=32:303207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799379.mp4
 Corrida Para o Topo	dub=22:219161,22:219160,26:219161,26:219160,32:68541	leg=32:68541,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788155.mp4
-Corrida Selvagem	dub=22:20963,26:20963,32:24958,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777953.mp4
-Corrida Selvagem (2006)	dub=18:32160
+Corrida Selvagem (2006)	dub=18:32160,22:20963,26:20963,32:24958,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777953.mp4
 Corrida Selvagem (2017)	dub=18:430406
 Corridas Clandestinas	dub=18:12253,22:19986,26:19986,32:2998,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803143.mp4
 Corrosão (2023)	dub=18:1110586,20:287481,22:192113,22:192100,26:192113,26:192100,32:44230,32:68556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782747.mp4	leg=32:68556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787845.mp4
@@ -2000,9 +1836,7 @@ Corte no Tempo (2024)	dub=18:827931,20:249543,22:292292,22:292291,26:292292,26:2
 Corte no Tempo 4K	dub=22:295385,26:295385,32:55341
 Cortina de Fogo (1991)	dub=18:2924,20:278847,22:353659,26:353659,32:3002,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803179.mp4
 Cortina de Fogo 2	dub=22:26385,26:26385,32:3010,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803242.mp4
-Cortina de Fumaça	dub=18:10149
-Cortina de Fumaça [840652]	dub=18:840652
-Cortina de Fumaça (2021)	dub=20:145403
+Cortina de Fumaça (2021)	dub=20:145403,18:10149,18:840652
 Corvo Branco (2022)	dub=18:966220,20:239691,20:239987,22:208330,22:208327,26:208330,26:208327,32:36905,32:68576,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781134.mp4	leg=32:68576,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787941.mp4
 CORVOS	dub=18:1685076
 Cory Carson e o Natal	dub=18:766534
@@ -2015,8 +1849,7 @@ Cosmoball: Os Guardiões do Universo (2020)	dub=18:517096,20:42699,22:113034,26:
 Cosmópolis	dub=18:49014,22:103968,26:103968,32:24968,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778005.mp4
 Costa Partida	dub=18:254559,22:404812,22:404811,26:404812,26:404811,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806819.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806801.mp4
 Costura Rasgada	dub=22:371679,26:371679,32:250463	leg=32:250463,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795133.mp4
-Countdown	dub=22:33980,26:33980,32:68581	leg=32:68581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787969.mp4
-Countdown (1996)	leg=20:154649
+Countdown (1996)	dub=22:33980,26:33980,32:68581	leg=20:154649,32:68581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787969.mp4
 Countdown to Death: Pablo Escobar	dub=18:500552
 Counterintelligence	dub=18:750809	leg=18:750809.mp4?lang=leg
 County Line: No Fear (2022)	dub=18:1072197,20:304610,22:392601,22:392600,26:392601,26:392600,32:312005,32:312019,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800928.mp4	leg=32:312019,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800905.mp4
@@ -2027,12 +1860,10 @@ Covil 4K	dub=22:378886,26:378886,32:256145
 Covil de Ladrões 2 (2025)	dub=18:604685,20:257521,22:313997,22:313996,26:313997,26:313996,32:55347,32:3013,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785044.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803275.mp4	leg=20:255346,32:68592,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788001.mp4
 Covil de Ladrões 2 4K	dub=22:314019,26:314019,32:55347
 Covil de Ladrões (2018)	dub=18:449443,20:257753,20:244996,22:19987,26:19987,32:3017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803307.mp4
-Covil de Lutadores	dub=22:158972,22:158969,26:158972,26:158969,32:3025,32:68587,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803373.mp4	leg=32:68587,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788033.mp4
-Covil de Lutadores (2020)	leg=20:154654
+Covil de Lutadores (2020)	dub=22:158972,22:158969,26:158972,26:158969,32:3025,32:68587,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803373.mp4	leg=20:154654,32:68587,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788033.mp4
 Cow (2022)	dub=18:661348	leg=18:661348.mp4?lang=leg,20:154655
 Cowboy Bebop - O Filme (2001)	dub=18:11299
-Cowboys	dub=22:142047,22:142045,26:142047,26:142045,32:24978,32:68607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778114.mp4	leg=32:68607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788125.mp4
-Cowboys (2020)	leg=20:154653
+Cowboys (2020)	dub=22:142047,22:142045,26:142047,26:142045,32:24978,32:68607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778114.mp4	leg=20:154653,32:68607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788125.mp4
 Cowboys & Aliens (2011)	dub=18:49849,20:2950,20:63947,22:214179,26:214179,32:35665,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780542.mp4
 Cowboys do Espaço	dub=18:5551
 Coyote	dub=18:843094
@@ -2088,8 +1919,7 @@ Crianças da Noite	dub=22:379100,22:379099,26:379100,26:379099,32:256193,32:2562
 Crianças de Valor	dub=18:85327,22:348148,22:348147,26:348148,26:348147,32:24992,32:68660,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778201.mp4	leg=32:68660,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788044.mp4
 Crianças do Sol (2021)	leg=18:670343.mp4?lang=leg,20:154661
 Crianças Lobo	dub=18:110420
-Criancas Malignas	dub=18:504255,22:76688,22:21726,26:76688,26:21726,32:48350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783532.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783591.mp4
-Crianças Malignas (2018)	dub=20:152875
+Crianças Malignas (2018)	dub=20:152875,18:504255,22:76688,22:21726,26:76688,26:21726,32:48350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783532.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783591.mp4
 Criando o Filho Bastardo do Meu Marido	dub=20:295230
 Criando o Natal	dub=18:1129782,22:406947,22:406946,26:406947,26:406946
 Criando Verdades (2023)	dub=18:839564,20:278848,22:353480,22:353479,26:353480,26:353479,32:408,32:68662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795846.mp4	leg=32:68662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788077.mp4
@@ -2097,13 +1927,11 @@ Criatura Maligna	dub=18:741592,22:250606,22:250605,26:250606,26:250605,32:48360,
 Criatura Misteriosa (2020)	dub=18:695452,20:263716
 Criatura Voraz (2025)	dub=18:1145221,20:266601,20:265875,22:329997,22:329996,26:329997,26:329996,32:55358,32:48365,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785134.mp4	leg=32:68678,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788192.mp4
 Criatura Voraz 4K	dub=22:330412,26:330412,32:55358
-Criaturas	dub=22:237988,22:237987,26:237988,26:237987,32:48370,32:68676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783277.mp4	leg=32:68676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788170.mp4
 Criaturas 2	dub=18:10127
-Criaturas (2021)	dub=20:217522
+Criaturas (2021)	dub=20:217522,22:237988,22:237987,26:237988,26:237987,32:48370,32:68676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783277.mp4	leg=32:68676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788170.mp4
 Criaturas 3	leg=18:12702.mp4?lang=leg
 Criaturas 4	dub=18:12525
-Criaturas ao Ataque	dub=22:320579,22:320578,26:320579,26:320578,32:55369,32:48375,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785253.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783304.mp4	leg=32:68683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788216.mp4
-Criaturas ao Ataque (2019)	dub=20:40637
+Criaturas ao Ataque (2019)	dub=20:40637,22:320579,22:320578,26:320579,26:320578,32:55369,32:48375,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785253.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783304.mp4	leg=32:68683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788216.mp4
 Criaturas ao Ataque 4K	dub=22:320560,26:320560,32:55369
 Criaturas das Profundezas	dub=18:22559
 Criaturas Divinas	dub=18:220850
@@ -2118,9 +1946,8 @@ Crime e Sentença (2022)	dub=18:933943,20:265874,22:329999,22:329998,26:329999,2
 Crime em Cena (2026)	dub=18:1630420,20:309069,22:402807,22:402806,26:402807,26:402806,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805272.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085576.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802772.mp4
 Crime em Cena 4K	dub=22:403956,26:403956
 Crime Imperfeito (2022)	dub=18:917300,20:151922,22:192075,22:192073,26:192075,26:192073,32:44244,32:68705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782839.mp4	leg=32:68705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787960.mp4
-Crime na Rodovia Paraíso	dub=22:186804,22:186802,26:186804,26:186802,32:25002,32:68707,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778273.mp4	leg=32:68707,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787991.mp4
-Crime na Rodovia Paraíso (2022)	dub=18:939979	leg=20:154664
-Crime na Rodovia Paraíso (2023)	dub=20:148825
+Crime na Rodovia Paraíso (2022)	dub=18:939979,22:186804,22:186802,26:186804,26:186802,32:25002,32:68707	leg=20:154664
+Crime na Rodovia Paraíso (2023)	dub=20:148825,32:25002,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778273.mp4	leg=32:68707,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787991.mp4
 Crime Sem Saída (2019)	dub=18:535292,20:2281,20:65069,22:41563,26:41563,32:3049,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803245.mp4
 Crime Sem Volta	dub=18:637743
 Crime Sobre Rodas (2024)	dub=18:1080658,20:288318,22:367460,22:367459,26:367460,26:367459,32:251412,32:98604,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804874.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794251.mp4	leg=32:98641,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794463.mp4
@@ -2143,9 +1970,8 @@ Crimes na Tempestade (2017)	dub=18:488059,22:169643,22:169630,26:169643,26:16963
 Crimes no Paraíso 2	dub=22:370329,22:370328,26:370329,26:370328,32:249184,32:249213,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794695.mp4	leg=18:30347.mp4?lang=leg,32:249213,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794693.mp4
 Crimes no Paraíso (2005)	dub=18:31046
 Crimes no Paraíso Travessia Noturna	dub=18:31047,22:370331,22:370330,26:370331,26:370330,32:249187,32:249214,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794786.mp4	leg=32:249214,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794725.mp4
-Crimes Obscuros	dub=22:28872,26:28872,32:3041,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803182.mp4
-Crimes Obscuros (2016)	dub=18:340674
-Crimes Obscuros (2018)	dub=20:2282
+Crimes Obscuros (2016)	dub=18:340674,22:28872,26:28872,32:3041
+Crimes Obscuros (2018)	dub=20:2282,32:3041,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803182.mp4
 Crimes Ocultos	dub=22:41994,26:41994,32:44263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782408.mp4
 Crimes Temporais (2007)	dub=20:298711
 Criminal	dub=22:352270,26:352270,32:68726	leg=32:68726,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788121.mp4
@@ -2157,8 +1983,7 @@ Crimson Point	dub=18:1016431
 Crip Camp: Revolução pela Inclusão (2020)	dub=18:653725,20:42057,22:41986,26:41986
 Criptofraude (2024)	dub=18:1213997,20:217514,22:237195,22:237180,26:237195,26:237180,32:68736	leg=32:68736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788172.mp4
 Crisálida - O Filme	dub=22:380518,26:380518,32:290801,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797043.mp4
-Crise	dub=22:129533,22:129523,26:129533,26:129523,32:3053,32:68741,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803278.mp4	leg=32:68741,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788195.mp4
-Crise (2021)	dub=20:73659	leg=20:154728
+Crise (2021)	dub=20:73659,22:129533,22:129523,26:129533,26:129523,32:3053,32:68741,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803278.mp4	leg=20:154728,32:68741,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788195.mp4
 Crise da Meia Idade	dub=18:413471,22:396201,22:396200,26:396201,26:396200,32:315666,32:315682,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801442.mp4	leg=32:315682,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801466.mp4
 Crise de Identidade (2023)	dub=20:262547
 Crise na Síria	dub=18:433051
@@ -2176,8 +2001,7 @@ Crocodilo	dub=32:14176,32:68762,http://encontreaquix.org:80/movie/3llohwk4g9/kwf
 Crocodilo Dundee (1986)	dub=18:9671,20:285254,22:273053,26:273053,32:14181,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775258.mp4
 Crocodilo Dundee em Hollywood (2001)	dub=18:9290,20:285366,22:370333,22:370332,26:370333,26:370332,32:14199,32:249215,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775377.mp4	leg=32:249215,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794754.mp4
 Crocodilo Dundee II (1988)	dub=18:9396,20:285264,22:273054,26:273054,32:14171,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775190.mp4
-Crocodilo Jurássico	dub=22:402759,26:402759,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802886.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805249.mp4
-Crocodilo Jurássico (2023)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805275.mp4
+Crocodilo Jurássico (2023)	dub=22:402759,26:402759,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805275.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802886.mp4
 Crocodilo LEG (2022)	leg=20:145981
 Crocodilos: A Morte Te Espera (2020)	dub=18:522444,22:169719,22:169666,26:169719,26:169666,32:48384,32:68772,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783353.mp4	leg=20:154730,32:68772,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787964.mp4
 Crônica de uma Cidade Partida	dub=18:1116404,22:375090,26:375090,32:253653,32:254727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796095.mp4
@@ -2196,9 +2020,8 @@ Cruella 4K	dub=22:108627,26:108627,32:55363
 Cruise: Destino em Colisão (2018)	dub=18:365240,20:71580,22:35260,26:35260,32:41787,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782152.mp4
 Crush	dub=32:48389,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783380.mp4
 Crush [670466]	dub=18:670466,22:36057,26:36057,32:48389
-Crush à Altura	dub=22:29643,26:29643,32:14203,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775400.mp4
 Crush à Altura 2 (2022)	dub=18:772272,20:100780,22:149571,22:149557,26:149571,26:149557,32:14190,32:68792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775328.mp4	leg=32:68792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788057.mp4
-Crush à Altura (2019)	dub=20:285368
+Crush à Altura (2019)	dub=20:285368,22:29643,26:29643,32:14203,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775400.mp4
 Crush: Amor Colorido (2022)	dub=18:860159,20:125192,22:159301,22:159299,26:159301,26:159299,32:14194,32:68782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775356.mp4	leg=32:68782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788027.mp4
 Cruzada (2005)	dub=18:1495,20:240097,22:393913,22:393912,26:393913,26:393912,32:25022,32:313343,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778071.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801284.mp4	leg=32:313361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800848.mp4
 Cruzada: Uma Jornada Através dos Tempos (2006)	dub=20:306223
@@ -2219,14 +2042,12 @@ Cu Li Nunca Chora	dub=22:394586,26:394586,32:313932	leg=32:313932,http://encontr
 Cuatro Lunas	dub=22:110716,26:110716,32:68836	leg=32:68836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787891.mp4
 Cubo (1997)	dub=18:431,22:133791,22:45085,26:133791,26:45085,32:35666,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780573.mp4	leg=20:154721
 Cubo 2 Hipercubo	dub=22:133800,22:45086,26:133800,26:45086,32:35671,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780600.mp4
-Cubo 2: Hypercubo	dub=18:437
-Cubo 2: Hypercubo (2002)	dub=20:282334,20:287480
+Cubo 2: Hypercubo (2002)	dub=20:282334,20:287480,18:437
 Cubo A Caixa do Medo	dub=22:186463,22:186462,26:186463,26:186462,32:44283,32:68847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782554.mp4	leg=32:68847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787938.mp4
 Cubo Zero (2004)	dub=18:438,20:282347,22:379455,22:133780,26:379455,26:133780,32:35685,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780713.mp4
 Cuckoo [681280]	dub=22:286600,26:286600,32:68842	leg=18:681280.mp4?lang=leg
 Cuckoo (2024)	dub=18:869291	leg=32:68842,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787913.mp4
-Cuckoo O Medo Chama	dub=22:294981,22:294980,26:294981,26:294980,32:55374,32:48392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785286.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783411.mp4	leg=32:68852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787978.mp4
-Cuckoo: O Medo Chama (2024)	dub=20:250160
+Cuckoo: O Medo Chama (2024)	dub=20:250160,22:294981,22:294980,26:294981,26:294980,32:55374,32:48392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785286.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783411.mp4	leg=32:68852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787978.mp4
 Cuckoo O Medo Chama 4K	dub=22:295386,26:295386,32:55374
 Cucuy: O Bicho-Papão (2018)	dub=18:552938,20:270693,20:287493,22:26079,26:26079,32:44278,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782525.mp4
 Cuida Bem Dela Henrique e Juliano	dub=20:102090
@@ -2253,8 +2074,7 @@ Cunhado Serial Killer (2023)	dub=18:1066205,20:232893,22:255987,26:255987,32:442
 Cúpula do Caos (2024)	dub=18:1187417,20:257258,22:313595,22:313594,26:313595,26:313594,32:48411,32:69053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783595.mp4	leg=20:257713,20:261339,32:69053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787935.mp4
 Cura Fatal (2020)	dub=18:715658,20:41969,20:152882,22:75627,26:75627,32:48394,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783441.mp4
 CURANDEIRO DIVINO DA ALDEIA	dub=32:301909	leg=32:301909,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797852.mp4
-Curiosa	dub=18:487616,32:25041,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778178.mp4	leg=32:68873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788113.mp4
-Curiosa [962178]	dub=22:41849,22:41196,26:41849,26:41196,32:25041,32:68873	leg=18:962178.mp4?lang=leg
+Curiosa	dub=18:487616,22:41849,22:41196,26:41849,26:41196,32:25041,32:68873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778178.mp4	leg=32:68873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788113.mp4
 Currais	dub=18:575584,22:205200,26:205200
 Curral (2021)	dub=18:80785,22:160623,26:160623,32:25046,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778199.mp4
 Current Sea	dub=18:713429	leg=18:713429.mp4?lang=leg
@@ -2265,8 +2085,7 @@ Curse of the Shark	dub=22:392409,26:392409,32:311940	leg=32:311940,http://encont
 Curtas dos Minions 1 (2022)	leg=20:154725
 Curtas dos Minions 2 (2022)	dub=18:1045644,20:145659,22:179816,22:179740,26:179816,26:179740,32:14216,32:68877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775451.mp4	leg=20:154724,32:68877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788140.mp4
 Curtas dos Minions Volume 1 (2022)	dub=18:1029119,20:141558,22:175612,22:175605,26:175612,26:175605,32:9201,32:68889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774152.mp4	leg=32:68889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788211.mp4
-Curtindo a Vida Adoidado	dub=22:363872,22:363871,26:363872,26:363871,32:14223,32:68898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775480.mp4	leg=32:68898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788271.mp4
-Curtindo a Vida Adoidado (1986)	dub=20:91341,32:300911,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796681.mp4
+Curtindo a Vida Adoidado (1986)	dub=20:91341,22:363872,22:363871,26:363872,26:363871,32:300911,32:14223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796681.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775480.mp4	leg=32:68898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788271.mp4
 Curupira - O Demonio da Floresta (2021)	dub=18:886511,22:156687,26:156687,32:48401,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783500.mp4
 Curvas da Vida (2012)	dub=18:87825,20:239606,22:336967,22:336966,26:336967,26:336966,32:25055,32:68894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778257.mp4	leg=32:68894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788241.mp4
 Curvas Perigosas	dub=22:363874,22:363873,26:363874,26:363873,32:53679,32:68901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784983.mp4	leg=18:6020.mp4?lang=leg,32:68901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787875.mp4
@@ -2286,9 +2105,8 @@ Cyborg X	dub=18:397873
 Cyclone	dub=18:1490581,22:382809,26:382809,32:301302,32:301373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797065.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797378.mp4
 Cymbeline	dub=18:240745
 Cypher	dub=18:10133
-Cyrano	dub=22:157984,22:157983,26:157984,26:157983,32:25060,32:68917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778285.mp4	leg=32:68917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787946.mp4
-Cyrano (1990)	dub=18:730047,20:289672.mkv
-Cyrano (2021)	dub=20:121113	leg=20:154738
+Cyrano (1990)	dub=18:730047,20:289672.mkv,22:157984,22:157983,26:157984,26:157983,32:25060,32:68917
+Cyrano (2021)	dub=20:121113,32:25060,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778285.mp4	leg=20:154738,32:68917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787946.mp4
 O Cachorro é Seu, Charlie Brown	dub=22:323990,22:323989,26:323990,26:323989
 O Canto do Cisne 4K	dub=22:147467,26:147467,32:57336
 O Cara da Piscina 4K	dub=22:285162,26:285162,32:57340
