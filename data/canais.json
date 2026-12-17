@@ -135,7 +135,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/63ce3c60dc0e54ffecb5544d9c81dc5c/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/f35d210456a18a485f73205535519a27/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -386,7 +386,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/06c65277a9f543fca9503a7eee6e6200/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/02783b1402a00374160195e8811c900b/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -447,7 +447,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/8139b1b085c1156249787078631a441e/error.txt",
+        "url": "https://live.lixe.net/hls/g3/TV%20Verdes%20Mares%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 165.1,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/b0af4f3ccb01ee2f0001c7f158afda03/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -473,7 +482,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/18bcb364fe0ab1d045cf517a9cec8b7a/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/720382a6239306e886df85f504abaaec/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -585,7 +594,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/688b797c674c88cd0320f8028fd8172d/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/cf6c369162a8a86275be01c6ef9ba27d/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -611,7 +620,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/a74605f085dbe61b614eac0b81daccb6/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/6ac00e979bbf1a35476609fed1eb5eb0/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -732,7 +741,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/1141dff847a305ebbb9669b6bbb7277c/error.txt",
+        "url": "https://live.lixe.net/hls/g3/GLOBO%20MINAS%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 157.4,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/4b06df3a473861fa2940abd514c78ef8/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -836,7 +854,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/dcb35539bcc2784d24e58139671c64f6/error.txt",
+        "url": "https://live.lixe.net/hls/g3/GLOBO%20RECIFE%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 158.1,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/ad7e55ab7890b2847f53e1e1e5598dce/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -940,8 +967,8 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/150b6ee63f8fb208532c19181bdda8c7/error.txt",
-        "nome": "HD · 1280x720",
+        "url": "https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -1080,7 +1107,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/7ae0d80269366b9706847124afa1244f/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/a41d2646ca34afb5480733e78c858f78/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -1115,7 +1142,7 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%2B%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/GLOBO%20SP%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
@@ -1124,7 +1151,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/9e9e8c1875ec41c612c7f4c2ddc2effd/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/9438cfa96622c434e20b5c166b8a12e0/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -1440,7 +1467,7 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/f50b909758fac43a3acff83588891555/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/bdb922d9d1857043286fd4b776061ad5/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -1604,7 +1631,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/9205688787e4669c9003a1c64c1ec0d2/error.txt",
+        "url": "https://live.lixe.net/hls/g3/TV%20Record%20Minas%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 175.6,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/d475447cb54ac4ad49f009df1b2a9239/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -1656,7 +1692,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/d4db4b4764195804bac5f37d83f44932/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/a07a218aab4b296db4bf2d2ac0efdd57/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -1926,7 +1962,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/1e20e747df1fc4d011e8ca339c00cc9e/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/2797ae180d06e20134c4189bd8b764f9/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -2063,7 +2099,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/16e99a1414621ffdaf4783e8f85f0b4e/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/9479d4a0dbc93d595e9ff95e5a879371/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -2158,7 +2194,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c45e191aa74f592a03d4076635331976/error.txt",
+        "url": "https://live.lixe.net/hls/g3/SBT%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 167.4,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/bf2df788d3d2fba511dacb376c6bc0d5/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -2667,7 +2712,7 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/2cf5efc4575f26e720c67228eb09c2a2/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/d689bb24499d96e7d044e02873b45dd3/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -2684,7 +2729,7 @@
     "categoria": "TV Aberta",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/5ec3f594f62e8bbf0fa32b31e62c8d8a/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/6d1d150d659e0265ede4a0ee3263a401/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -2736,7 +2781,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c24d10afb0c6af076da03ca9181754cb/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/68e99ecea38d0dcff51686d47133fa45/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -2859,7 +2904,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/63061fb21eb60aa4c261e4f2e4d38ba1/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/75cc5cf0e6e7114a4ccdee96ab82a392/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -2938,7 +2983,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/7e9188612baf81579c00a6bf2edb9b66/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/4765c760c4b12bab7bfc89cf1b8c01ab/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -2982,7 +3027,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/76904c9ca63652748514e3aa4035e944/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/29978540eddd2248dd67f548d6b265fa/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3088,7 +3133,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/749bd19a297ee079540cac70703fb620/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/41c5d0fa0754300f2866029b1ca9a9df/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3141,7 +3186,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/4427bb012c8c76be6576e338bbe2ccb9/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/5cd51ed1383d5f1edd09fd123f4a75db/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3185,7 +3230,7 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/HBO%20POP%20HD%2B%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/HBO%20POP%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
@@ -3194,7 +3239,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c657f75a324c208ef0536b31c82ddc86/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/4bb1a43658f6e7202c5fa9f4cba6bb7c/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3362,7 +3407,25 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/4b093e988e091cafcec4b62c95ba915a/error.txt",
+        "url": "https://live.lixe.net/hls/g3/HBO%202%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 145.8,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/HBO%202%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 148.6,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/b851825e80804c3e80eb55b8c8350918/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3440,7 +3503,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/82417f1b43c224a4a7e958312b6cdd4f/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/40f26984d839e4c12e240de764b556e7/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3466,7 +3529,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c2749c4ccf981d1109bc4f64a91f1c5d/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/9786ed289561b50a648c757f50634c75/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3482,6 +3545,15 @@
     "logo": "https://img.faz-o-eli.online/megapix.png",
     "categoria": "Filmes e Séries",
     "fontes": [
+      {
+        "url": "https://live.lixe.net/hls/g3/MEGAPIX%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 127.1,
+        "ativo": true
+      },
       {
         "url": "https://live.lixe.net/hls/g5/MEGAPIX%20UHD%20TV/index.m3u8",
         "nome": "HD",
@@ -3623,7 +3695,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/b6e9d0aff4e0d67fea3f30f589209998/error.txt",
+        "url": "https://live.lixe.net/hls/g3/SONY%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 155.5,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/e05fdbdd9bda4816b6ba0ce5a1906c1b/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3675,8 +3756,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/SPACE%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://live.lixe.net/hls/g3/SPACE%20HD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -3684,7 +3765,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/2fe60f1bdf6bf33c17fbaa8fee5b471b/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/2c36e6f77b37761f27122287a0f7bcbe/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3745,7 +3826,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/656bf36f67805fecb6024afce343501a/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/8362c776e57a3a23d76ccc2394acec05/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3798,7 +3879,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/2b9aa36986b3d4c4b70570d5a9737078/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/31a90f37c803831a4d360728e7e0d671/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3851,7 +3932,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c14839cd4d80e0bbc3437df972c90bb6/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/6b7883181790ad0a57f64548dc56f7e0/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3895,7 +3976,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/29c6c36258f99fdcb0d975f38dca461b/error.txt",
+        "url": "https://live.lixe.net/hls/g3/Telecine%20FUN%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 168.4,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/2041d0a8ec92b9ba934d03ab4a40345f/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -3930,7 +4020,16 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20UHD%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 149.8,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Pipoca%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
@@ -3948,7 +4047,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/8a94a997f04d9b188e9e1486b8190015/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/331b21cd4636210b2a41e20c99456642/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4001,7 +4100,25 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/83daca5c3cc57925f827c61e838ba704/error.txt",
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 153.9,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 167.0,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/58f48d249e461597c365d3a68b2b1a5e/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4045,7 +4162,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/43c4e4685819fab08f1533545f5e67d6/error.txt",
+        "url": "https://live.lixe.net/hls/g3/Telecine%20Touch%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 162.4,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/5e044347f9f78b85f96460d84b2e403c/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4071,8 +4197,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/TNT%20HD%20TV/index.m3u8",
-        "nome": "HD",
+        "url": "https://live.lixe.net/hls/g3/TNT%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -4089,7 +4215,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/3e8362a8e9edb33898e26058cb7f9224/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/a699be84e3ec1b65318271611062c32e/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4142,7 +4268,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/0d1d60591409f8a289044bac2b3d9003/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/156a24e247c02622fb0047b18d082c64/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4195,7 +4321,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c3dd5367bc85c310690ac9e1cbb8787e/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/b15e4399e93aedde938a1f5c274a6f52/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4307,7 +4433,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/85c66793a023a2351bd296626f7fe2cd/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/d362e5bff8f5cac28733b9d208cc1857/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4368,7 +4494,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/088196d9b6641fcfb0fd3c8291f40dde/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/12eef36296e2defd9682e1e35fd1ae7a/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4385,7 +4511,7 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/7fbda119dfb07a1791a36fb2761fc83d/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/312a2cf84e8dc560784bbeda0f7092e1/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4437,7 +4563,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/224f066f63f47c0ba78786b59a2e80ef/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/60e844754b117ae27fd4b9835a8d9189/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4602,7 +4728,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/924e47b059b78cd70d57c08bcc49dbaa/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/7517968269ebf01f059fc1105d4b29cd/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4628,7 +4754,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/13a50fcb8bfc2cf5af5fb07ef51f1089/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/4d64b50087152091d286a6b1cea4dc4a/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4654,7 +4780,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c8da66873f1f128bc53dab221c567dee/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/cfbe0877ba48b155e56dd55b554bd972/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4705,7 +4831,7 @@
     "categoria": "Esportes",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/183b0135c0d1841660d5d4161111c0f6/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/acad6b12854a03082c4689d3399794bc/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -4792,7 +4918,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c64677d157c58cfa1f78a7dab4de2552/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/e10908adfd7f56c356ccea6f71910e41/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5048,7 +5174,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c5672833c14e77a6ff1b177ccc4e01db/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/81a64ec8129c2e35494ae0679b6a349f/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5126,7 +5252,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/be1bdc84552531be884493ac95030767/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/3cd869f8412909ead71e3e67a3dfae48/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5285,7 +5411,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c5eac15a417ea329adc495feb4d07697/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/da37f1782206e9f11c97a836e4839ff9/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5434,7 +5560,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/7d5b12d9eaac81ab6453991ef21bb48a/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/361272bd40a57b288e1f77d558367a43/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5606,7 +5732,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/4a90e0b29eceb78f54e9d22088807dd5/error.txt",
+        "url": "https://live.lixe.net/hls/g3/SporTV%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 198.0,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/f71bfaaae9db0b623771f74ccf5ee448/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5659,7 +5794,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/d4e576c06fc0dd198f7dd294633003fd/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/6f290f4290fd5a53ff9fccd9e0927141/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5712,7 +5847,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/443e3c83190537974a96dc58148c00f6/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/c8e4a261e8542878d3a916b89996837f/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5756,7 +5891,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/bbdd95b5a4a3a971208dbf46b0f57f83/error.txt",
+        "url": "https://live.lixe.net/hls/g3/Sportynet%2B%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 157.6,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/57f22eb826aac5e8717d957b970cf05e/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5859,7 +6003,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/3de1e16fc78169666544fc1e42af0676/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/e3321cf14d392a92b529e117110fb417/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5876,7 +6020,7 @@
     "categoria": "Esportes",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/2a029f48db063be852afd4908cd319d8/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/ad3fe765266b7567e0bb759d611abaa5/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5893,7 +6037,7 @@
     "categoria": "Esportes",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/097bc565e67cd6a0e3a64a8a528ec89f/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/01e7956ae170bec22e185ada8f30e2bc/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5910,7 +6054,7 @@
     "categoria": "Esportes",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/67ee66fbfebf5077435444dfca4a6c6a/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/b390dd21b48545207c3bfc6097fe68b9/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5927,7 +6071,7 @@
     "categoria": "Esportes",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/479dc614518cf28a3d8cf1af871322b9/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/40bb310eaea6ed6be565a20bf2587589/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -5944,7 +6088,7 @@
     "categoria": "Esportes",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/4ca5acdabd27bde9f2104d23bb4f4833/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/9d505e46c7f581d7ea08009018e089c1/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6107,7 +6251,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/143e442326c8edbff1e08874a1ed4377/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/6ae57d7688cd7ba295e7274f33bbd65b/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6158,7 +6302,7 @@
     "categoria": "PPV",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/838a324f6e5bda3e6b9089f1db2b16a9/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/b2e937824eaf064aff2ca642f963bd19/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6175,7 +6319,7 @@
     "categoria": "PPV",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/d9609b1fb271e4032d0dbb184e286b29/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/edd2ff35579ac327c2ab83ddc72d2029/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6192,7 +6336,7 @@
     "categoria": "PPV",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/64eb7143a81e17d4771041f22defb641/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/2d737eaf4c196dca011b8bdb175bed2a/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6209,7 +6353,7 @@
     "categoria": "PPV",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/73d6b36523048a72b5fe627f84cd0da2/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/3edb868c5acc2494c1ccb93ce6a9b650/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6226,7 +6370,7 @@
     "categoria": "PPV",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/9a6001942d469ebade6caf6a8704b40c/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/3da2d1ee7a126dfa8b96f688a94e4db0/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6303,7 +6447,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c87eca2d3d17038f4ed1ede6f21c1dc5/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/fb7327f49b9e2e16d8376f601d908a36/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6320,7 +6464,7 @@
     "categoria": "24 Horas",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/fd17813ff5b568aa9ab7a0c4198989d4/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/b839a5222d4cde8e1f4d60586af42ee3/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6337,7 +6481,7 @@
     "categoria": "24 Horas",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/e1cb95d61ab8a73c419f1fe0ea076cb4/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/c659ae6004bf2d65e158248ff61309d4/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6354,7 +6498,7 @@
     "categoria": "24 Horas",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/58e6902fc2bd35e453bb342c0ccf87c9/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/34dad88ee13c5a7fa1dd461e224baad5/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6398,7 +6542,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/d40d15cec40b0f44461b8e55ce67cd20/error.txt",
+        "url": "https://live.lixe.net/hls/g3/CN%20Cartoon%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 152.9,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/97bd72c08354019ef94a2540f1819f2b/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6424,7 +6577,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/7ed22a69d6a657807f5823131b9f1b0f/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/a1ac0c3ece695ef2cb8930824b333998/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6581,7 +6734,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c0774c2bd5cd7d4dea9f6fa0cc8e1f07/error.txt",
+        "url": "https://live.lixe.net/hls/g3/GLOOB%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 136.5,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/d1690adb1caa1aa14baede5e4b08c632/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6736,7 +6898,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/fb670daca15ed52514a04369984c7c5f/error.txt",
+        "url": "https://live.lixe.net/hls/g3/A%26E%2B%20TV/index.m3u8",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 151.4,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/585eacdab6a8d6537641266ece363e1c/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6762,7 +6933,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/b5ad922a815371ede89d400a4e8bfd33/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/07877855d6f2d78f55d45a6470f065cc/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6788,7 +6959,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/2a825954c22d1785d273f442b4f516b4/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/2677455f4eb9b46053a6c74f3b01ee9e/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6814,7 +6985,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/2624abceafd159cf5c97bc6f9a56a6f4/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/ac5f31d3496b5f0e06fcbffcc48ddaa5/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6840,7 +7011,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/2899bdba7c7ee1c3ad0cab434c17f678/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/d0e10697de14a5a4afa6b24a6d8c8fc4/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6875,7 +7046,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/91de836eef877989a77e23bd06896ee4/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/621e857b51ad4e57b6b4b423da0354cb/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6901,7 +7072,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/6286e33ccdf4b40875f82f52e0ef62bc/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/7885b39f7754a6a3efaa158b64163a8c/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -6963,7 +7134,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/f843774a27bdb1cad5006bc97e8f28e4/error.txt",
+        "url": "https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 147.5,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/ef842723abebe62fff38a38643ec4bd5/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -7139,7 +7319,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/3334e5c881ac5936456bf90f329bcf6e/error.txt",
+        "url": "https://live.lixe.net/hls/g3/H2%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 173.6,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/55ea2c42a6db44c49140c0ad5f75aaf8/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -7296,7 +7485,16 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/e5f9a3d300f1939a4ebe0b8839f9a738/error.txt",
+        "url": "https://live.lixe.net/hls/g3/CNN%20BRASIL%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 183.9,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/741c49542cf6125e0a16514035051b81/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -7383,7 +7581,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/d9d7657dbbd565b2a40d850b5d61193f/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/8b1f4e0a042d2257e27aff2e5ec90427/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -7497,7 +7695,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/7a8299854127cf4d76c0c4bb3f1fef97/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/7a396274a77b20feec5b9f2d3e729603/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -7513,6 +7711,15 @@
     "logo": "https://mondrian.claro.com.br/channels/inverse/sbt-news.png",
     "categoria": "Notícias",
     "fontes": [
+      {
+        "url": "https://live.lixe.net/hls/g3/SBT%20NEWS%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 144.4,
+        "ativo": true
+      },
       {
         "url": "https://live.lixe.net/hls/g3/SBT%20NEWS%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
@@ -7689,7 +7896,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/6340bf18b7140d9d62ce43d6ef54cbee/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/df4fbf97db1bfa54080fb0b839a3fe96/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -7759,7 +7966,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/34f1526c3bba01903c5f89284ea2be45/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/ec073c2c55982435ec6f15cb14cbca81/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -7890,7 +8097,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/ed89a894f58718c6620d9be1c32d1a06/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/63d8ab8f5c8b62fb6e9f471f6a4b3600/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -7943,7 +8150,25 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/3a99ec41b83350d43eae7165fbfd34c2/error.txt",
+        "url": "https://live.lixe.net/hls/g3/MULTISHOW%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 142.2,
+        "ativo": true
+      },
+      {
+        "url": "https://live.lixe.net/hls/g3/MULTISHOW%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 176.4,
+        "ativo": true
+      },
+      {
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/ee1724c6bdbba09426b0f5295aa250e9/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -7977,7 +8202,7 @@
     "categoria": "Músicas",
     "fontes": [
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/dff0c1f6fb8ae1eb21665e0e279dc3ee/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/0d1d1c29510a5afdfba9f5b9fbdb79fe/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -8012,7 +8237,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/6ffd12d472d5978041ca0d5e18e6a3bc/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/4904eb026bc6b181a8d3aeb6c65a2fb7/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -8073,7 +8298,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/28a951130edc682db986fbcd9adbfb68/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/a0ad6444b9fd1a8206aa3ef9139d20c9/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -8343,7 +8568,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/58bd75560f8a0183123c68180ac08b04/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/7af43326f5d160fc2777ccd7bdf4ca5d/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
@@ -8517,7 +8742,7 @@
         "ativo": true
       },
       {
-        "url": "https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/55e0010e92ac600bbf24351a918a982d/error.txt",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/cdc6bd94ec5094cf5161fa2bbddf95a0/error.txt",
         "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
