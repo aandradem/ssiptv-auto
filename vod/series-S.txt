@@ -13,7 +13,7 @@ S.W.A.T. Exiles		0	10
 S.W.A.T.: Força de Intervenção	2017	0	163
 S&X		0	7
 Sabadou com Virginia		0	28
-Sabadou com Virginia	2024	0	26
+Sabadou com Virginia	2024	0	10
 Saber Marionette J		0	25
 Sabiiro no Armor Reimei		0	12
 Sabikui Bisco		0	12
@@ -36,6 +36,7 @@ Safir		0	89
 Safira - Safir		0	26
 Saga of Tanya the Evil	2017	0	25
 Sagrada Família		0	16
+Sagrada Reset		0	24
 Sai (2025)		0	6
 Sai de Baixo		0	245
 Sai de Baixo	1996	0	246
@@ -51,11 +52,13 @@ Sailor Moon		0	200
 Sailor Moon Crystal		0	32
 Saindo do Armário com Colton Underwood		0	6
 Saint Love Survivors	2026	0	12
+Saint☆Oniisan		0	2
 Saint Pierre		0	20
 Saint X		0	8
 Saint X	2023	0	8
 Saints & Strangers		0	2
 Saiunkoku Monogatari		0	78
+Saiyuki		0	12
 SAKAMOTO DAYS	2025	0	22
 Sakho Mangane		0	8
 Sakli		0	10
@@ -95,20 +98,20 @@ Samantha		0	126
 Sammy's Children's Day		0	9
 Sammys Childrens Day	2026	0	9
 Sampa		0	4
-Samurai 7		0	26
-Samurai Champloo	2004	0	26
-Samurai de Olhos Azuis	2023	0	8
+Samurai 7		1	26
+Samurai Champloo	2004	1	26
+Samurai de Olhos Azuis	2023	1	8
 Samurai Girls		1	12
 Samurai Jack		1	62
 Samurai Warriors		1	36
 Samurai Warriors	1988	1	39
-Samurai X	1996	1	95
+Samurai X	1996	1	161
 Sanctuary A Witchs Tale		1	13
 SAND LAND A SERIE		1	13
 SANDA		1	12
 SANDA	2025	1	12
 Sanditon	2019	1	20
-Sandman	2022	1	22
+Sandman	2022	1	10
 Sandman / The Sandman		1	22
 Sandokan	2025	1	8
 Sandokan - O Tigre da Malasia		1	8
@@ -128,6 +131,7 @@ Sanrio Boys		1	12
 Sansão e Dalila		1	18
 Sansão e Dalila	2011	1	18
 Santa Cecilia e Padre Lawrence		1	12
+Santa Cecilia & Padre Lawrence		1	12
 Santa Clarita Diet		1	39
 Santa Evita		1	7
 Santa Evita	2022	1	7
@@ -147,7 +151,7 @@ Saramandaia		1	56
 Saramandaia	2013	1	56
 Sarazanmai		1	10
 SAS Rogue Heroes		1	12
-Sasaki and Miyano		1	12
+Sasaki and Miyano		1	13
 Sasaki and Peeps	2024	1	17
 Sasameki Koto		1	13
 Sasayaku You ni Koi wo Utau		1	12
@@ -191,13 +195,13 @@ Scream	2015	1	29
 Scream Queens		1	23
 Scripting Your Destiny		1	10
 Scripting Your Destiny	2021	1	10
-Scrubs		1	29
+Scrubs		1	24
 Scrubs [4556]		1	30
 Scum of the Brave		1	24
-SD Gundam World: Sangoku Souketsuden		1	7
-Se a Vida Te Der Tangerinas...		1	16
-Se a Vida Te Der Tangerinas...	2025	1	16
-Se as Flores Falassem		1	6
+SD Gundam World: Sangoku Souketsuden		2	7
+Se a Vida Te Der Tangerinas...		2	16
+Se a Vida Te Der Tangerinas...	2025	2	16
+Se as Flores Falassem		2	6
 Se as Flores Falassem	2025	2	6
 Se Avexe Nao		2	10
 Se Der um Biscoito a um Rato	2015	2	32
@@ -294,10 +298,10 @@ Seikon no Qwaser		2	24
 Seinfeld		2	177
 Seirei Gensouki Spirit Chronicles		2	23
 Seiren		2	12
-Seis irmaos Esquizofrenicos		2	4
-Seis Manos		2	8
-Seis Nações: Acesso Total		2	8
-Seis Não É Demais		2	8
+Seis irmaos Esquizofrenicos		3	4
+Seis Manos		3	8
+Seis Nações: Acesso Total		3	8
+Seis Não É Demais		3	8
 Seis Não É Demais	2024	3	4
 Seis Punhos		3	8
 Seis Zeros	2023	3	8
@@ -360,14 +364,14 @@ Semideuses e Semidemonios		3	50
 Sempre Bruxa		3	18
 Sempre Fui Eu		3	18
 Sempre Rir A Historia do Palhaco Mais Famoso do Mundo		3	2
-Sempre Rir: A História do Palhaço Mais Famoso do Mundo	2025	3	2
+Sempre Rir: A História do Palhaço Mais Famoso do Mundo	2025	3	1
 Senden Daha Guzel	2022	3	6
 Sengoku Basara		3	12
 Sengoku Night Blood		3	7
 Sengoku Otome: Momoiro Paradox		3	13
 Sengoku Youko		3	51
 Senhor Aguia da Neve		3	40
-Senhor Dos Céus		3	857
+Senhor Dos Céus		3	856
 Senhora Camponesa - Hanım Köylü		3	13
 Senhora do Destino		3	316
 Senhora Secretária		3	120
@@ -394,10 +398,10 @@ Senzo- Murder of a Soccer Star		3	5
 Senzo: O Assassinato de um Craque		3	5
 Separacao		3	24
 Sequestro		3	15
-Sequestro no Ar		3	15
-Sequestro no Ar	2023	3	15
-Será Isso Amor		3	161
-Será Isso Amor?	2020	3	139
+Sequestro no Ar		4	15
+Sequestro no Ar	2023	4	15
+Será Isso Amor		4	161
+Será Isso Amor?	2020	4	139
 Será Isso Amor (versão internacional novo)		4	161
 Será que é Amor? (2021)		4	6
 Sera Que Era o Amor		4	10
@@ -494,10 +498,10 @@ Shikkakumon no Saikyou Kenja		4	12
 SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist		4	11
 SHIMONETA A Boring World Where the Concept of Dirty Jokes Doesnt Exist		4	12
 Shin Ikki Tousen		4	3
-Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita		4	25
-Shin Sakura Taisen the Animation		4	11
-Shine	2025	4	8
-Shine or Go Crazy		4	24
+Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita		5	25
+Shin Sakura Taisen the Animation		5	11
+Shine	2025	5	8
+Shine or Go Crazy		5	24
 Shine Post		5	12
 Shining Tears X Wind		5	13
 Shining Vale		5	8
@@ -593,11 +597,11 @@ Six		5	18
 Siyah Beyaz Aşk	2017	5	32
 SK8 the Infinity		5	13
 Skate Leading Stars		5	12
-Skeleton Knight in Another World		5	12
-Sket Dance		5	77
-Skins - Juventude à flor da pele		5	61
-Skip and Loafer		5	12
-Skip Beat		5	25
+Skeleton Knight in Another World		5	20
+Sket Dance		6	77
+Skins - Juventude à flor da pele		6	61
+Skip and Loafer		6	12
+Skip Beat		6	25
 Skull-face Bookseller Honda-san		6	7
 Sky in Your Heart		6	8
 Sky Rojo	2021	6	24
@@ -694,10 +698,10 @@ Socorro		6	8
 Socorro Imediato		6	15
 Sócrates Brasileiro		6	5
 Softenni		6	11
-Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.		6	12
-Sol da Minha Vida		6	117
-Sol de Inverno		6	17
-Sol de Verao		6	8
+Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.		7	12
+Sol da Minha Vida		7	117
+Sol de Inverno		7	17
+Sol de Verao		7	8
 Sol do Mestre		7	17
 Sol Nascente	2016	7	175
 Sol Yanım - Meu Lado Esquerdo		7	40
@@ -775,7 +779,7 @@ SOS Restaurante	2011	7	123
 Sou Corinthians		7	4
 Sou de Virgem		7	7
 Sou Luna		7	220
-Sou Luna	2016	7	80
+Sou Luna	2016	7	20
 Sou Luna: De Volta à Pista		7	12
 Sou Luna: De Volta à Pista	2026	7	12
 Sou Seu Fa. A Festa Continua		7	8
@@ -794,10 +798,10 @@ South Side		7	28
 Southland: Cidade do Crime		7	43
 Southland: Cidade do Crime	2009	7	43
 Sovrevivendo Em Grande Estilo		7	8
-Soy Georgina		7	18
-Sozinhos: Habilidades de Sobrevivência		7	12
-Sozinhos: Habilidades de Sobrevivência	2022	7	12
-Space Brothers		7	19
+Soy Georgina		8	18
+Sozinhos: Habilidades de Sobrevivência		8	12
+Sozinhos: Habilidades de Sobrevivência	2022	8	12
+Space Brothers		8	19
 Space Dandy		8	13
 Space Force		8	17
 Space Ghost	1966	8	59
@@ -842,7 +846,7 @@ Spooksville		8	22
 SPRIGGAN		8	6
 SPRIGGAN	2022	8	6
 SPRINT		8	6
-SPRINT	2024	8	6
+SPRINT	2024	8	3
 Spy City		8	6
 SPY×FAMILY		8	37
 Spy in the Wild		8	4
@@ -894,10 +898,10 @@ Star Wars: Aventuras dos Jovens Jedi	2023	8	43
 Star Wars: Droids		8	13
 Star Wars: Ewoks	1985	8	26
 Star Wars: Histórias do Império		8	6
-Star Wars: Histórias do Submundo	2025	8	6
-Star Wars: Histórias dos Jedi		8	6
-Star Wars: Histórias dos Jedi	2022	8	6
-Star Wars: Lendas do Império	2024	8	6
+Star Wars: Histórias do Submundo	2025	9	6
+Star Wars: Histórias dos Jedi		9	6
+Star Wars: Histórias dos Jedi	2022	9	6
+Star Wars: Lendas do Império	2024	9	6
 Star Wars: Maul - Lorde das Sombras	2026	9	10
 Star Wars: Rebels	2014	9	73
 Star Wars: Skeleton Crew	2024	9	8
@@ -916,7 +920,7 @@ Stars and Vows: Anele & Buzza	2026	9	4
 Starstruck		9	18
 StartUp		9	30
 State of Siege: 26/11	2020	9	8
-Station 19		9	82
+Station 19		9	43
 Stay With Me		9	24
 Steel Angel Kurumi	1999	9	36
 STEEL BALL RUN JoJos Bizarre Adventure		9	1
@@ -994,10 +998,10 @@ Suite Magnolia		9	8
 Suits		9	134
 Suits LA		9	13
 Sule Sua Historia - Sule Senin Hikayen		9	10
-Sullivans Crossing Um Lugar para Recomecar		9	30
-Sultão do meu Coração - Kalbimin Sultanı		9	11
-Summer Guys		9	10
-Summer Job (2022)		9	8
+Sullivans Crossing Um Lugar para Recomecar		10	30
+Sultão do meu Coração - Kalbimin Sultanı		10	11
+Summer Guys		10	10
+Summer Job (2022)		10	8
 Summer Memories		10	40
 Summer Pockets		10	26
 Summertime	2026	10	10
@@ -1008,6 +1012,7 @@ Sunny entre Estrelas		10	47
 Sunset in Winter	2026	10	12
 Sunset - Milha de Ouro		10	90
 Sunset - Milha de Ouro	2019	10	89
+Sunshine Girls		10	10
 Supa Strikas	2009	10	12
 Supa Strikas Rookie Season		10	12
 Supacell	2024	10	6
@@ -1085,7 +1090,7 @@ Surviving the Jehovahs Witnesses (2026)		10	3
 Survivor's Remorse		10	36
 Survivor's Remorse	2014	10	36
 Suspicion		10	8
-Suspicion	2022	10	8
+Suspicion	2022	10	7
 Sustalı Ceylan		10	6
 Sutura	2024	10	8
 Sutura A Vida por um Fio		10	8
@@ -1093,11 +1098,11 @@ Suzhal: Vórtice		10	8
 Suzuka		10	24
 Suzumiya Haruhi-chan no Yuuutsu		10	15
 Swagger	2021	10	18
-Swat Kats: O Esquadrão Radical	1993	10	26
-Sweet Home	2020	10	26
-Sweet Tooth	2021	10	24
-Sweetpea		10	6
-Sweetpea	2024	10	6
+Swat Kats: O Esquadrão Radical	1993	11	26
+Sweet Home	2020	11	26
+Sweet Tooth	2021	11	24
+Sweetpea		11	6
+Sweetpea	2024	11	6
 Swimming with Sharks		11	6
 Sword Art Online	2012	11	96
 Sword of the Demon Hunter Kijin Gentosho		11	24

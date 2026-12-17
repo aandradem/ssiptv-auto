@@ -140,7 +140,7 @@ Terapia de Casal		1	10
 Terça do Terror		1	8
 Terça do Terror	2024	1	8
 Terceira Metade		1	11
-Terceira Metade	2025	1	11
+Terceira Metade	2025	1	10
 Teresa		1	152
 Teresa	2010	1	152
 Terra à Venda		1	8
@@ -161,7 +161,7 @@ Terra do Ouro		1	10
 Terra do Ouro	2026	1	10
 Terra dos Meninos Pelados		1	4
 Terra e Paixão		1	221
-Terra e Paixão	2023	1	219
+Terra e Paixão	2023	1	172
 Terra Incógnita	2022	1	16
 Terra Indomável	2025	1	6
 Terra Nostra		1	150
@@ -196,7 +196,7 @@ Thank You, Goodnight: A História de Bon Jovi	2024	1	4
 TharnType The Series		1	13
 That 90s Show		1	26
 That Damn Michael Che		1	6
-That Time I Got Reincarnated as a Slime	2018	1	101
+That Time I Got Reincarnated as a Slime	2018	1	100
 The 4400		1	43
 The 8 Show		2	8
 The 90s The Pagode Explosion		2	3
@@ -226,7 +226,7 @@ The Beatles: Get Back		2	3
 The Beauty: Lindos de Morrer	2026	2	11
 The Beginning After the End	2025	2	24
 The Best Thing		2	28
-The Best Thing	2025	2	28
+The Best Thing	2025	2	3
 The Betrayal Knows My Name (Uragiri wa Boku no Namae wo Shitteiru)		2	24
 The Big Cigar: a Fuga		2	6
 The Big Cigar: a Fuga	2024	2	6
@@ -301,6 +301,7 @@ The Disappearance		2	7
 The Do-Over Damsel Conquers the Dragon Emperor		3	12
 The Double Game		3	20
 The Double Game	2026	3	19
+The Dragon Dentist		3	2
 The Dreamer Memorias de Uma Escritora		3	6
 The Drop: Uma Saga Snowfall		3	8
 The Drop: Uma Saga Snowfall	2026	3	8
@@ -311,7 +312,7 @@ The Duke's Son Claims He Won't Love Me, But Showers Me with Adoration		3	12
 The Early Spring		3	24
 The Eddy		3	8
 The Edge of Horizon	2026	3	3
-The Elusive Samurai		3	12
+The Elusive Samurai		3	19
 The Eminence in Shadow	2022	3	32
 The End		3	10
 The End of an Era		3	6
@@ -356,9 +357,11 @@ The Flowers of Evil	2026	3	11
 The Following		3	45
 The Food Diary of Miss Maid		3	12
 The Foolish Angel Dances with the Devil		3	12
+The Forsaken Saintess and Her Foodie Road Trip in Another World		3	8
 The Fox's Summer		3	44
 The Fragrant Flower Blooms With Dignity	2025	3	13
 The Friday the 13th Murders	2025	3	1
+The Frontier Lord Begins with Zero Subjects		3	12
 The Fruit of Evolution: Before I Knew It, My Life Had It Made		3	11
 The Fruit of Evolution: Before I Knew It, My Life Had It Made	2021	3	12
 The Game		3	20
@@ -395,9 +398,9 @@ The Gorilla God's Go-To Girl	2025	3	8
 The Gorilla Gods Go To Girl		3	12
 The Grand ioso Tour		3	3
 The Grand-ioso Tour	2026	3	3
-The Grand Tour		3	46
-The Great	2020	3	30
-The Great Grape Ape Show		3	16
+The Grand Tour		4	46
+The Great	2020	4	30
+The Great Grape Ape Show		4	16
 The Great North		4	97
 The Great North	2021	4	93
 The Great Pottery Throw Down		4	10
@@ -414,7 +417,7 @@ The High School Heroes	2021	4	8
 The Holy Grail of Eris		4	12
 The Home Edit: A Arte de Organizar		4	17
 The Hot Zone		4	12
-The Hot Zone	2019	4	12
+The Hot Zone	2019	4	6
 The Hour		4	12
 The House		4	1
 The Human Crazy University		4	12
@@ -427,7 +430,7 @@ The Idol		4	5
 THE iDOLM@STER SHINY COLORS		4	12
 The InBESTigators		4	20
 The Inner Eye		4	12
-The Insipid Prince's Furtive Grab for the Throne	2026	4	1
+The Insipid Prince's Furtive Grab for the Throne	2026	4	8
 The Irregular at Magic High School		4	52
 The Jellies		4	20
 The Kardashians	2022	4	81
@@ -445,7 +448,7 @@ The L Word		4	70
 The L Word- Generation Q		4	18
 The L Word: Geração Q		4	8
 The Lady and the Dale		4	4
-The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life		4	10
+The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life		4	11
 The Land Of Warriors		4	38
 The Last Kingdom	2015	4	46
 The Last Oath	2026	4	24
@@ -495,11 +498,12 @@ The Most Heretical Last Boss Queen: From Villainess to Savior		4	11
 The Nanny		4	146
 The Nevers		4	6
 The New Employee		4	7
-THE NEW GATE		4	12
-The New Look		4	10
-The New Look	2024	4	3
+THE NEW GATE		5	12
+The New Look		5	10
+The New Look	2024	5	3
 The Newsreader		5	18
 The Newsroom	2012	5	25
+The Night Beyond the Tricornered Window		5	12
 The Night I Got Pregnant by the CEO		5	8
 The Night I Got Pregnant by the CEO	2026	5	9
 The Night Of		5	8
@@ -539,9 +543,7 @@ The Premise	2021	5	5
 The Prince (Prens)		5	23
 The Producers		5	10
 The Promised Neverland		5	23
-The Prosecutor's Proposal	2026	5	1
 The Pushover		5	6
-The Queen Who Crowns Before Sunrise		5	2
 The Queens Classroom		5	16
 The Quintessential Quintuplets		5	18
 The Rain		5	20
@@ -573,6 +575,7 @@ The Romeo Section		5	10
 The Rookie		5	144
 The Rookie- Feds		5	22
 The Royals		5	40
+The Ryuo’s Work is Never Done!		5	12
 The Sacred Blacksmith		5	12
 The Saint's Magic Power is Omnipotent		5	24
 The Sandman		5	23
@@ -595,9 +598,9 @@ The Society	2019	5	10
 The Son		5	19
 The Spanish Princess		5	16
 The Stand	2020	5	9
-The Strain	2014	5	46
-The Stranger		5	5
-The Strongest Job is Apparently Not a Hero or a Sage but an Appraiser		5	5
+The Strain	2014	6	46
+The Stranger		6	5
+The Strongest Job is Apparently Not a Hero or a Sage but an Appraiser		6	5
 The Strongest Magician in the Demon Lord's Army Was a Human		6	12
 The Strongest Sage With the Weakest Crest		6	12
 The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party-		6	12
@@ -637,7 +640,7 @@ The Villainess Is Adored by the Prince of the Neighbor Kingdom		6	6
 The Vince Staples Show		6	5
 The Vince Staples Show	2024	6	5
 The Vineyard Man		6	16
-The Voice		6	29
+The Voice		6	19
 The Voice Brasil		6	108
 The Voice Kids		6	73
 The Vow		6	15
@@ -653,7 +656,6 @@ The Warrior Princess and the Barbaric King		6	12
 The Watch		6	8
 The Water Magician		6	12
 The Way Back to You		6	6
-The Way Back to You	2026	6	6
 The Weakest Tamer Began a Journey to Pick Up Trash		6	12
 The White Lotus	2021	6	21
 The White Princess		6	8
@@ -667,7 +669,9 @@ The Witcher: A Origem		6	4
 The Witcher: A Origem	2022	6	4
 The World&#039;s Finest Assassin Gets Reincarnated in Another World as an Aristocrat		6	4
 The World Ends With You The Animation		6	12
+The World Is Dancing		6	13
 The World of GOLDEN EGGS		6	11
+The World’s Strongest Rearguard		6	12
 The World's Strongest Witch	2026	6	10
 The Wrong Way to Use Healing Magic		6	13
 The Wrong Way to Use Healing Magic	2024	6	8
@@ -694,11 +698,11 @@ Three Pines	2022	6	8
 Through the Darkness		6	12
 Thumping Spike		6	40
 Thundarr, O bárbaro		6	13
-Thundarr, O bárbaro	1980	6	13
-Thunder 3	2026	6	12
-ThunderCats		6	130
-ThunderCats	1985	6	130
-ThunderCats	2011	7	124
+Thundarr, O bárbaro	1980	7	13
+Thunder 3	2026	7	12
+ThunderCats		7	130
+ThunderCats	1985	7	130
+ThunderCats	2011	7	59
 ThunderCats Roar		7	52
 Ti Ti Ti		7	209
 Tico e Teco: Defensores da Lei	1989	7	65
@@ -713,7 +717,7 @@ Timberlake		7	2
 Time		7	8
 Time Between Dog and Wolf		7	16
 Time Patrol Bon		7	24
-Time Rescue		7	18
+Time Rescue		7	3
 Time Rescue	2026	7	18
 Time The Series		7	2
 Time Travel Girl		7	10
@@ -737,7 +741,7 @@ Titãs	2018	7	48
 Titio Avô	2013	7	119
 TO BE HERO X		7	24
 Tô de Graça		7	225
-Tô de Graça	2017	7	203
+Tô de Graça	2017	7	135
 To Lose - Ayrilik da Sevdaya Dahil		7	8
 To Love & Cherish	2026	7	4
 To My Beloved Thief		7	16
@@ -790,14 +794,14 @@ Tokyo Revengers	2021	7	93
 Tokyo Salad Bowl	2025	7	9
 Tokyo Underground		7	26
 Tokyo Vice		7	18
-Tokyo Vice	2022	7	15
+Tokyo Vice	2022	7	11
 Tom e Jerry em Nova Iorque		7	13
 Tom Jones		7	4
 Tom Swift		7	10
-Tom Swift	2022	7	10
-Tom Tem Dez Anos		7	20
-Toma Lá, Dá Cá		7	91
-Tomb Raider: A Lenda de Lara Croft		7	16
+Tom Swift	2022	8	10
+Tom Tem Dez Anos		8	20
+Toma Lá, Dá Cá		8	91
+Tomb Raider: A Lenda de Lara Croft		8	16
 Tomb Raider: A Lenda de Lara Croft	2024	8	16
 Tomb Raider King	2026	8	12
 Tomo-chan Is a Girl!		8	13
@@ -894,10 +898,10 @@ Transformers: War for Cybertron: O Nascer da Terra		8	6
 Transformers: War for Cybertron: O Reino		8	6
 Transit		8	15
 Transparent		8	40
-Transplant: Uma Nova Vida		8	39
-Trapaceiros - Fraudadores - Sahtekarlar		8	22
-Trapped		8	20
-Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs	2022	8	24
+Transplant: Uma Nova Vida		9	39
+Trapaceiros - Fraudadores - Sahtekarlar		9	22
+Trapped		9	20
+Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs	2022	9	24
 Tratamento de Choque		9	168
 Tratamento de Choque	2012	9	100
 Trato Feito	2009	9	20
@@ -930,6 +934,7 @@ Três Vidas	2023	9	8
 Trese		9	6
 Treta		9	18
 Treta	2023	9	18
+Treze Dias Longe do Sol		9	1
 Treze Dias Longe do Sol	2017	9	10
 Trial By Media		9	6
 Tribe Nine		9	12
@@ -944,6 +949,7 @@ Trigun	1998	9	26
 TRIGUN STAMPEDE	2023	9	24
 Trillion Game		9	26
 Trinity		9	7
+Trinity	2026	9	7
 Trinity Blood		9	22
 Trinity Seven		9	12
 Trinta e Nove		9	12
@@ -992,12 +998,12 @@ Tsuredure Children		9	12
 Tsurune		9	27
 Tubacão		9	20
 Tubacão	2021	9	20
-Tuca & Bertie		9	30
-Tuca, o Mestre Cuca	2019	9	26
-Tucci na Itália		9	9
-Tucci na Itália	2025	9	5
-Tudo Aquilo Que Nunca Foi Dito		9	9
-Tudo Aquilo Que Nunca Foi Dito	2022	9	8
+Tuca & Bertie		10	30
+Tuca, o Mestre Cuca	2019	10	26
+Tucci na Itália		10	9
+Tucci na Itália	2025	10	5
+Tudo Aquilo Que Nunca Foi Dito		10	9
+Tudo Aquilo Que Nunca Foi Dito	2022	10	8
 Tudo Bem, Isso é Amor		10	16
 Tudo Bem Nao Ser Normal		10	16
 Tudo Culpa Dela		10	8
@@ -1049,7 +1055,7 @@ Twilight Out of Focus		10	12
 Twin Peaks	1990	10	48
 Twin Star Exorcists		10	50
 Twisted Metal		10	22
-Twisted Metal	2023	10	22
+Twisted Metal	2023	10	5
 Twisted Tie (2026)		10	5
 Two Weeks to Live		10	6
 Twogether		10	8

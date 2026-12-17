@@ -1141,12 +1141,12 @@
 1	2	leg	19:317555/1/2.mp4?lang=leg
 1	3	dub	33:308019,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3033333.mp4
 1	3	leg	19:317555/1/3.mp4?lang=leg
-1	4	dub	33:308020,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3033334.mp4
+1	4	dub	33:308020
 @Michael Jackson: A História	2026
 1	1	dub	21:302107,23:385516,27:385516
 1	2	dub	21:302108,23:385521,27:385521
 1	3	dub	21:302109,23:385522,27:385522
-1	4	dub	21:302110,23:385523,27:385523
+1	4	dub	23:385523,27:385523
 @Michael Jackson: An American Tragedy
 1	1	dub	23:380961,27:380961
 1	1	leg	21:298590
@@ -1421,7 +1421,7 @@
 6	7	dub	19:82357/6/7,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2982191.mp4
 6	8	dub	19:82357/6/8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2982192.mp4
 @Midnight Family
-1	1	dub	23:287856,27:287856,33:31141,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2918101.mp4,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
+1	1	dub	23:287856,27:287856,33:31141,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2918101.mp4
 1	2	dub	23:287857,27:287857,33:31143,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2918102.mp4
 1	3	dub	23:288777,27:288777,33:31144,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2918103.mp4
 1	4	dub	23:289778,27:289778,33:31145,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2918104.mp4
@@ -2783,7 +2783,7 @@
 1	10	dub	23:282937,27:282937,33:85372
 1	10	leg	33:85372
 @Minha Crush Esqueceu os Óculos
-1	1	dub	23:208295,27:208295,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
+1	1	dub	23:208295,27:208295
 1	1	leg	19:218263/1/1.mp4?lang=leg,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3011786.mp4
 1	2	dub	23:208296,27:208296
 1	2	leg	19:218263/1/2.mp4?lang=leg,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3011787.mp4
@@ -2866,7 +2866,7 @@
 1	28	dub	33:272036
 1	28	leg	33:272036
 @Minha Estranha Obsessão
-1	1	dub	23:208501,27:208501,33:124348,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2965481.mp4,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
+1	1	dub	23:208501,27:208501,33:124348,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2965481.mp4
 1	2	dub	23:208502,27:208502,33:124349,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2965482.mp4
 1	3	dub	23:208503,27:208503,33:124350,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2965483.mp4
 1	4	dub	23:208504,27:208504,33:124351,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2965484.mp4
@@ -2883,7 +2883,7 @@
 2	7	dub	23:208515,27:208515,33:124362,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2965495.mp4
 2	8	dub	23:208516,27:208516,33:124363,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2965496.mp4
 @Minha Estranha Obsessão: Como Eles Estão Agora?
-1	1	dub	23:284077,27:284077,33:52816,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2835355.mp4,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
+1	1	dub	23:284077,27:284077,33:52816,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2835355.mp4
 1	2	dub	23:284950,27:284950,33:52817,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2835356.mp4
 1	3	dub	23:286416,27:286416,33:52818,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2835357.mp4
 1	4	dub	23:286565,27:286565,33:52819,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2835358.mp4
@@ -3012,7 +3012,7 @@
 1	13	dub	23:387925,23:383291,27:387925,27:383291,33:306848,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3032804.mp4
 1	13	leg	19:208067/1/13.mp4?lang=leg
 @Minha Juventude
-1	1	dub	23:346011,27:346011,33:85389,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
+1	1	dub	23:346011,27:346011,33:85389
 1	1	leg	33:85389
 1	2	dub	23:346012,27:346012,33:85390
 1	2	leg	33:85390
@@ -3072,7 +3072,7 @@
 1	17	dub	33:272053
 1	17	leg	33:272053
 @Minha Lady Jane	2024
-1	1	dub	19:203413/1/1,21:240027,23:266807,27:266807,33:13464,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2874522.mp4,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
+1	1	dub	19:203413/1/1,21:240027,23:266807,27:266807,33:13464,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2874522.mp4
 1	2	dub	19:203413/1/2,21:240028,23:266808,27:266808,33:13466,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2874523.mp4
 1	3	dub	19:203413/1/3,21:240023,23:266809,27:266809,33:13467,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2874524.mp4
 1	4	dub	19:203413/1/4,21:240026,23:266810,27:266810,33:13468,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2874525.mp4
@@ -3112,7 +3112,7 @@
 1	15	dub	33:272068
 1	15	leg	33:272068
 @Minha Mãe com seu Pai
-1	1	dub	23:320283,27:320283,33:105801,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822061.mp4,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
+1	1	dub	23:320283,27:320283,33:105801,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822061.mp4
 1	2	dub	23:320284,27:320284,33:105802,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822062.mp4
 1	3	dub	23:320285,27:320285,33:105803,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822063.mp4
 1	4	dub	23:320286,27:320286,33:105804,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822064.mp4
@@ -3154,7 +3154,7 @@
 2	9	dub	21:297372
 2	10	dub	21:297373
 @Minha Mãe Cozinha Melhor Que a Sua
-1	1	dub	19:213313/1/1,23:186571,27:186571,33:105811,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822051.mp4,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
+1	1	dub	19:213313/1/1,23:186571,27:186571,33:105811,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822051.mp4
 1	2	dub	19:213313/1/2,23:188516,27:188516,33:105812,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822052.mp4
 1	3	dub	19:213313/1/3,23:188517,27:188517,33:105813,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822053.mp4
 1	4	dub	19:213313/1/4,23:188518,27:188518,33:105814,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822054.mp4
@@ -3165,7 +3165,7 @@
 1	9	dub	19:213313/1/9,23:191042,27:191042,33:105819,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822059.mp4
 1	10	dub	19:213313/1/10,23:192337,27:192337,33:105820,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2822060.mp4
 @Minha Mana Apelona
-1	1	dub	23:193760,27:193760,33:39035,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2885873.mp4,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
+1	1	dub	23:193760,27:193760,33:39035,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2885873.mp4
 1	2	dub	23:194996,27:194996,33:39036,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2885874.mp4
 1	3	dub	23:194997,27:194997,33:39037,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2885875.mp4
 1	4	dub	23:196146,27:196146,33:39039,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2885876.mp4

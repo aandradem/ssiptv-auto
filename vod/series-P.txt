@@ -4,6 +4,7 @@ A Playthrough of a Certain Dudes VRMMO Life		0	12
 A Promotora (2026)		0	3
 As Primas	2025	0	9
 O Pacto da Eternidade (2026)		0	20
+O Preco do Silencio		0	1
 P.O.L.I.C.I.A		0	52
 P Valley		0	18
 Pablo e Luisao		0	16
@@ -93,11 +94,11 @@ Paradise PD		0	30
 Paradise Police	2018	0	40
 Paradox Live THE ANIMATION		0	12
 Paraíso		0	181
-Paraíso	2009	0	246
+Paraíso	2009	0	173
 Paraíso Tropical		0	179
 Paraíso Tropical	2007	0	179
 Parallel Me		0	8
-Parallel Me	2025	0	8
+Parallel Me	2025	1	8
 Parallel World Pharmacy		1	12
 Paranoid	2016	1	8
 Paranormal	2005	1	6
@@ -197,7 +198,7 @@ Pela Metade	2026	1	6
 Pelados e Apaixonados		1	12
 Pelados e Condenados		1	20
 Pelados e Condenados	2023	1	20
-Pelados e Solitários		1	8
+Pelados e Solitários		2	8
 Pelo Amor a Justiça - Kurşun		2	7
 Pelo Prisma do Amor	2026	2	20
 PEN15		2	24
@@ -257,7 +258,7 @@ Perfume		2	32
 Pergunte aos StoryBots		2	22
 Pergunte às Estrelas	2025	2	16
 Perícia Lab		2	19
-Perícia Lab	2022	2	24
+Perícia Lab	2022	2	6
 Periféricos		2	8
 Perigosas Peruas	1992	2	170
 Pernille		2	30
@@ -268,7 +269,7 @@ Pérola Negra	1998	2	120
 Perola Negra - Siyah Inc		2	20
 Perola Vermelha		2	102
 Perry Mason		2	16
-Perry Mason	2020	2	16
+Perry Mason	2020	2	8
 Perseguição com John Walsh		2	42
 Perseguições em Alta Velocidade		2	14
 Perseguindo as Chuvas		2	4
@@ -297,7 +298,7 @@ Pesca Mortal - Inferno no Mar		2	8
 Pesca Mortal: O Retorno do Viking		2	11
 Pesca Mortal: O Retorno do Viking	2022	2	10
 Pessoa de Interesse		2	103
-Pestinha e Feroz		2	13
+Pestinha e Feroz		3	13
 Pet Channel		3	52
 Pet Stars		3	5
 Petals of Reincarnation		3	13
@@ -397,7 +398,7 @@ Plein		3	6
 Pluft, o Fantasminha		3	3
 Plumas e Paetes		3	185
 Plumas & Paetês		3	184
-Plunderer		3	10
+Plunderer		4	10
 Pluribus	2025	4	9
 Plus Sized Elf		4	14
 Plus sized Misadventures in Love		4	12
@@ -410,7 +411,7 @@ Pocoyo & Halloween		4	3
 Poder de Princesa	2023	4	45
 Poder Feminino	2017	4	52
 PoderM		4	4
-Poderosas do Cerrado		4	11
+Poderosas do Cerrado		4	10
 Poderosas do Cerrado	2025	4	3
 Poderosas Magiespadas		4	29
 Poderosos Chefões: As Cinco Famílias da Máfia		4	3
@@ -497,7 +498,7 @@ Possessions		4	6
 Possibly the Greatest Alchemist of All Time		4	12
 Possibly the Greatest Alchemist of All Time	2025	4	2
 Posso Ajudar?		4	16
-Posso Ajudar?	2022	4	16
+Posso Ajudar?	2022	5	16
 Posso Explicar		5	12
 Posso te Contar um Segredo	2024	5	2
 Post Mortem		5	6
@@ -597,7 +598,7 @@ Private Practice	2007	5	111
 Private Tutor to the Duke's Daughter		5	12
 Private Tutor to the Dukes Daughter		5	13
 Privilegios		5	6
-Privilégios	2026	5	6
+Privilégios	2026	6	6
 Pro Bono		6	12
 Pro Bono	2025	6	12
 Problem Children are Coming from Another World,aren't they?		6	10
@@ -686,3 +687,4 @@ The Pendragon Cycle Rise of the Merlin		6	7
 The Pirate Bay (2024)		6	6
 The Prank Panel		6	9
 The Prince of Tennis II	2012	6	29
+The Prosecutor's Proposal (2026)		6	1

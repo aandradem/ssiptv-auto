@@ -36,6 +36,7 @@ Dance 100		0	6
 Dance Brothers		0	10
 Dance Dance Danseur		0	11
 Dance with Devils		0	12
+Dances with the Dragons		0	12
 Danchigai		0	12
 Dancin' Days	1978	0	174
 Dandivine (2026)		0	9
@@ -56,7 +57,7 @@ Dario Gomez El rey del despecho		0	45
 Dark	2017	0	26
 Dark Gathering		0	25
 Dark Hole		0	12
-DARK MACHINE THE ANIMATION		0	8
+DARK MACHINE THE ANIMATION		0	9
 Dark Matter		0	39
 Dark Moon The Blood Altar		0	12
 DARK MOON: THE BLOOD ALTAR	2026	0	12
@@ -97,7 +98,7 @@ De Casa Nova		0	75
 De Casa Nova	2016	0	75
 De Casa Nova: Cidade Renovada		0	6
 De Casa Nova: Oficina do Ben		0	9
-De Criança Para Criança		0	34
+De Criança Para Criança		1	34
 De Férias com o Ex: A Ressaca	2023	1	5
 De Férias com o Ex: América Latina		1	58
 De Férias com o Ex: América Latina	2021	1	61
@@ -197,7 +198,7 @@ Deixe a vida seguir seu curso - Gelsin Hayat		1	33
 Deixe-me Apresentá-la		1	40
 Dekin no Mogura The Earthbound Mole		1	12
 Dele & Dela	2026	1	6
-Dele e Dela		1	6
+Dele e Dela		2	6
 Delegacia de Mulheres		2	17
 Delegado		2	5
 Delegado	2026	2	6
@@ -218,7 +219,6 @@ DEMON LORD	2099	2	12
 Demon Lord, Retry!		2	24
 Demon Slayer: Kimetsu no Yaiba	2019	2	63
 Denki Gai no Honya san		2	12
-Dennis, o Pimentinha		2	11
 Dennis, o Pimentinha [3518]		2	76
 Dente-de-Leão	2026	2	7
 Dentro do Círculo		2	8
@@ -416,7 +416,7 @@ Diários de Quarto: Lentes Que Revelam		4	6
 Diários de Quarto: Lentes Que Revelam	2022	4	6
 Diários de um Robô-Assassino	2025	4	10
 Diários de um Vampiro	2009	4	173
-Diários de uma Apotecária	2023	4	70
+Diários de uma Apotecária	2023	4	62
 Diarra de Detroit		4	16
 Diarra de Detroit	2024	4	16
 Dias de Golfe		4	16
@@ -428,7 +428,7 @@ Dick Vigarista e Muttley		4	32
 Dickinson		4	30
 Dicky e Dawn		4	82
 Die Hart		4	10
-Dies Irae		4	17
+Dies Irae		4	16
 Difamação	2024	4	4
 Digimon		4	253
 Digimon Adventure		4	67
@@ -447,13 +447,13 @@ Digimon Zero Two		4	50
 Digman!		4	8
 Dignidade		4	8
 Dilema		4	10
-Dilema	2019	4	20
+Dilema	2019	4	19
 Dimension W		4	9
 Dinamite, o Bionicão		4	16
 Dinastia		4	108
 Dinastia: A Família Murdoch		4	4
 Dinastia: A Família Murdoch	2026	4	4
-Dinastia de Jade	2022	4	27
+Dinastia de Jade	2022	4	26
 Dinastias	2018	4	5
 Dinheiro à Mesa		4	6
 Dinheiro Fácil: A Série		4	12
@@ -541,7 +541,7 @@ Doce Engano		5	16
 Doce Engano	2023	5	16
 Doce Mistério		5	8
 Doce Reencarnação		5	12
-Doce Veneno	2022	5	81
+Doce Veneno	2022	5	26
 Doce Veneno - Genecin Ucunda		5	82
 Doce Veneno - No Fim da Noite - Gecenin Ucunda - Poison Ivy		5	26
 Doce Vingança		5	30
@@ -706,7 +706,7 @@ Dragon Ball Super	2015	7	131
 Dragon Ball Super: Beerus	2026	7	9
 Dragon Ball Super Beerus Legendado		7	1
 Dragon Ball Z	1989	7	405
-Dragon Ball Z Kai	2009	7	246
+Dragon Ball Z Kai	2009	7	243
 Dragon Drive		7	38
 Dragon Girl		7	10
 Dragon Quest: A Aventura de Dai		7	55
@@ -755,7 +755,7 @@ Dublin Murders	2019	7	8
 Duck Dodgers	2003	7	55
 DuckTales: Os Caçadores de Aventuras		7	72
 DuckTales: Os Caçadores de Aventuras [720]		7	120
-DuckTales: Os Caçadores de Aventuras	1987	7	120
+DuckTales: Os Caçadores de Aventuras	1987	7	7
 DuckTales: Os Caçadores de Aventuras	2017	7	75
 Dude, o Cãopanheiro		7	8
 Duelo com Bobby Flay		7	91
