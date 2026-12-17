@@ -1,8 +1,8 @@
 {
-  "data": "2026-12-17T02:20:00.627137+00:00",
+  "data": "2026-12-17T11:59:50.534776+00:00",
   "links_testados": 1423,
-  "links_ativos": 699,
-  "links_caidos": 724,
+  "links_ativos": 677,
+  "links_caidos": 746,
   "canais_removidos": 222,
   "canais_24h_filtrados": 11,
   "removidos_amostra": [
