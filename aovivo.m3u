@@ -96,15 +96,15 @@ https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/6ac0
 #EXTINF:-1 tvg-chno="27" tvg-name="Globo Inter TV Alto Litoral" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo Inter TV Alto Litoral
 https://live.lixe.net/hls/g3/Inter%20TV%20Alto%20Litoral%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="28" tvg-name="Globo Inter TV Cabugi Natal" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo Inter TV Cabugi Natal (Opção 1)
-https://live.lixe.net/hls/g3/InterTV%20Cabugi%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="28" tvg-name="Globo Inter TV Cabugi Natal" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo Inter TV Cabugi Natal (Opção 2)
 https://live.lixe.net/hls/g3/GLOBO%20NATAL%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="28" tvg-name="Globo Inter TV Cabugi Natal" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo Inter TV Cabugi Natal (Opção 2)
+https://live.lixe.net/hls/g3/InterTV%20Cabugi%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="29" tvg-name="Globo Inter TV Costa Branca RN" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/GEj9jk/logo.png" group-title="TV Aberta",Globo Inter TV Costa Branca RN
 https://live.lixe.net/hls/g3/INTERTV%20COSTA%20BRANCA%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="30" tvg-name="Globo Inter TV Serra Mar" tvg-type="live" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta",Globo Inter TV Serra Mar
 https://live.lixe.net/hls/g3/InterTV%20Serra%20Mar%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="31" tvg-name="Globo MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo MG (Opção 1)
-https://live.lixe.net/hls/g3/GLOBO%20MINAS%20UHD%20TV/index.m3u8
+https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="31" tvg-name="Globo MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo MG (Opção 2)
 https://live.lixe.net/hls/g3/GLOBO%20MINAS%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="31" tvg-name="Globo MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta",Globo MG (Opção 3)
@@ -134,13 +134,13 @@ https://live.lixe.net/hls/g3/REDE%20AMAZONICA%20RIO%20BRANCO%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="38" tvg-name="Globo Rede Amazônica Rondônia" tvg-type="live" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta",Globo Rede Amazônica Rondônia
 https://live.lixe.net/hls/g3/Rede%20Amaz%C3%B4nica%20Porto%20Velho%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 1)
-https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%2B%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 2)
-https://live.lixe.net/hls/g5/GLOBO%20RJ%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 3)
-https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 4)
 https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 2)
+https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 3)
+https://live.lixe.net/hls/g5/GLOBO%20RJ%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 4)
+https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 5)
 https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/7e841c7fcaf0114a23644803c1ccf5fc/error.txt
 #EXTINF:-1 tvg-chno="39" tvg-name="Globo RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta",Globo RJ (Opção 6)
@@ -180,17 +180,17 @@ https://live.lixe.net/hls/g3/TV%20ANHANGUERA%20PALMAS%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="46" tvg-name="Globo TV Cabo Branco" tvg-type="live" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta",Globo TV Cabo Branco
 https://live.lixe.net/hls/g3/TV%20Cabo%20Branco%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="47" tvg-name="Globo TV Centro América Cuiabá" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo TV Centro América Cuiabá (Opção 1)
-https://live.lixe.net/hls/g3/TV%20CENTRO%20AMERICA%20CUIABA%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="47" tvg-name="Globo TV Centro América Cuiabá" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo TV Centro América Cuiabá (Opção 2)
 https://live.lixe.net/hls/g3/TV%20Centro%20Am%C3%A9rica%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="47" tvg-name="Globo TV Centro América Cuiabá" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo TV Centro América Cuiabá (Opção 2)
+https://live.lixe.net/hls/g3/TV%20CENTRO%20AMERICA%20CUIABA%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="48" tvg-name="Globo TV Gazeta Alagoas" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo TV Gazeta Alagoas
 https://live.lixe.net/hls/g3/TV%20Asa%20Branca%20de%20Alagoas%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="49" tvg-name="Globo TV Liberal Belém" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo TV Liberal Belém
 https://live.lixe.net/hls/g3/TV%20Liberal%20Belem%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="50" tvg-name="Globo TV Morena MS" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo TV Morena MS (Opção 1)
-https://live.lixe.net/hls/g3/TV%20MORENA%20CAMPO%20GRANDE%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="50" tvg-name="Globo TV Morena MS" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo TV Morena MS (Opção 2)
 https://live.lixe.net/hls/g3/TV%20Morena%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="50" tvg-name="Globo TV Morena MS" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo TV Morena MS (Opção 2)
+https://live.lixe.net/hls/g3/TV%20MORENA%20CAMPO%20GRANDE%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="51" tvg-name="Globo TV Oeste Barreiras BA" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/ZMkQ6e/logo.png" group-title="TV Aberta",Globo TV Oeste Barreiras BA
 https://live.lixe.net/hls/g3/Globo%20TV%20Oeste%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="52" tvg-name="Globo TV Sergipe Aracaju" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta",Globo TV Sergipe Aracaju
@@ -214,19 +214,19 @@ https://live.lixe.net/hls/g3/Rai%20italia%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="60" tvg-name="RBI TV" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/saJVKE/logo.png" group-title="TV Aberta",RBI TV
 https://live.lixe.net/hls/g3/RBI%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="61" tvg-name="Record" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/record-tv.png" group-title="TV Aberta",Record (Opção 1)
-https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/f50b909758fac43a3acff83588891555/error.txt
+https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/6b4da7a645ef36fd9bc66bd3bc24bd79/error.txt
 #EXTINF:-1 tvg-chno="61" tvg-name="Record" tvg-type="live" tvg-logo="https://mondrian.claro.com.br/channels/inverse/record-tv.png" group-title="TV Aberta",Record (Opção 2)
 https://eitvplay.appmembers.com.br/event96/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-chno="62" tvg-name="Record BA Itapoan" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record BA Itapoan (Opção 1)
-https://live.lixe.net/hls/g3/Record%20TV%20ITAPOAN%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="62" tvg-name="Record BA Itapoan" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record BA Itapoan (Opção 2)
 https://live.lixe.net/hls/g3/RECORD%20BAHIA%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="62" tvg-name="Record BA Itapoan" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record BA Itapoan (Opção 2)
+https://live.lixe.net/hls/g3/Record%20TV%20ITAPOAN%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="63" tvg-name="Record Campinas" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Campinas
 https://live.lixe.net/hls/g3/Record%20Campinas%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="64" tvg-name="Record Curitiba" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Curitiba (Opção 1)
-https://live.lixe.net/hls/g3/RECORD%20TV%20RIC%20UHD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="64" tvg-name="Record Curitiba" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Curitiba (Opção 2)
 https://live.lixe.net/hls/g3/RECORD%20TV%20RIC%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="64" tvg-name="Record Curitiba" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Curitiba (Opção 2)
+https://live.lixe.net/hls/g3/RECORD%20TV%20RIC%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="65" tvg-name="Record DF" tvg-type="live" tvg-logo="https://1.embedcanaisdetv.com/images/record.png" group-title="TV Aberta",Record DF
 https://net11.sattvgo.com.br/RECORD_DF/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="66" tvg-name="Record Litoral Vale do Parnaíba" tvg-type="live" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta",Record Litoral Vale do Parnaíba
@@ -238,7 +238,7 @@ https://live.lixe.net/hls/g3/TV%20Record%20Minas%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="68" tvg-name="Record MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record MG (Opção 2)
 https://live.lixe.net/hls/g3/RECORD%20BH%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="68" tvg-name="Record MG" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record MG (Opção 3)
-https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/9205688787e4669c9003a1c64c1ec0d2/error.txt
+https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/1fe251991d8c8e37d2b14f9bae462212/error.txt
 #EXTINF:-1 tvg-chno="69" tvg-name="Record Recife" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Recife (Opção 1)
 https://live.lixe.net/hls/g3/Record%20Guararapes%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="69" tvg-name="Record Recife" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record Recife (Opção 2)
@@ -246,7 +246,7 @@ https://live.lixe.net/hls/g3/TV%20Guararapes%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="70" tvg-name="Record RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record RJ (Opção 1)
 https://live.lixe.net/hls/g3/Record%20TV%20RIO%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="70" tvg-name="Record RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record RJ (Opção 2)
-https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/d4db4b4764195804bac5f37d83f44932/error.txt
+https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/93063e332f02f08eda772126bee7f931/error.txt
 #EXTINF:-1 tvg-chno="71" tvg-name="Record RS" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record RS
 https://live.lixe.net/hls/g3/Record%20TV%20RS%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="72" tvg-name="Record SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta",Record SP (Opção 1)
@@ -274,9 +274,9 @@ https://live.lixe.net/hls/g3/Record%20TV%20Cidade%20Fortaleza%20HD%20TV/index.m3
 #EXTINF:-1 tvg-chno="75" tvg-name="Record TV Tropical RN" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/SSMf2e/logo.png" group-title="TV Aberta",Record TV Tropical RN
 https://live.lixe.net/hls/g3/TV%20TROPICAL%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="76" tvg-name="Rede Brasil" tvg-type="live" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="TV Aberta",Rede Brasil (Opção 1)
-https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8
-#EXTINF:-1 tvg-chno="76" tvg-name="Rede Brasil" tvg-type="live" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="TV Aberta",Rede Brasil (Opção 2)
 https://live.lixe.net/hls/g2/Rede%20Brasil%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-chno="76" tvg-name="Rede Brasil" tvg-type="live" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="TV Aberta",Rede Brasil (Opção 2)
+https://live.lixe.net/hls/g3/Rede%20Brasil%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="76" tvg-name="Rede Brasil" tvg-type="live" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="TV Aberta",Rede Brasil (Opção 3)
 https://grupoa.satlabscloud.com.br/REDE_BRASIL_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
 #EXTINF:-1 tvg-chno="77" tvg-name="Rede Família" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/fB5W58/logo.png" group-title="TV Aberta",Rede Família
@@ -308,7 +308,7 @@ https://live.lixe.net/hls/g3/SBT%20RJ%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="86" tvg-name="SBT RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT RJ (Opção 2)
 https://live.lixe.net/hls/g5/SBT%20RJ%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="86" tvg-name="SBT RJ" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT RJ (Opção 3)
-https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/16e99a1414621ffdaf4783e8f85f0b4e/error.txt
+https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/df6a27409609e28d34be1680bfca9d70/error.txt
 #EXTINF:-1 tvg-chno="87" tvg-name="SBT RN" tvg-type="live" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV Aberta",SBT RN
 https://live.lixe.net/hls/g3/TV%20PONTA%20NEGRA%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="88" tvg-name="SBT RS" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff8002171452.19958932.png" group-title="TV Aberta",SBT RS
@@ -322,7 +322,7 @@ https://live.lixe.net/hls/g3/SBT%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="90" tvg-name="SBT SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT SP (Opção 3)
 https://live.lixe.net/hls/g3/SBT%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="90" tvg-name="SBT SP" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta",SBT SP (Opção 4)
-https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/c45e191aa74f592a03d4076635331976/error.txt
+https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/efa9481b756344087df4e5028de55a2c/error.txt
 #EXTINF:-1 tvg-chno="91" tvg-name="SBT TV Alterosa Leste" tvg-type="live" tvg-logo="https://pixcdn.cfd/stella/img/SgugkL/logo.png" group-title="TV Aberta",SBT TV Alterosa Leste
 https://live.lixe.net/hls/g3/SBT%20TV%20Alterosa%20Leste%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="92" tvg-name="SBT TV Alterosa MG" tvg-type="live" tvg-logo="http://jaetv.live/uploads/logo_69ff8002171452.19958932.png" group-title="TV Aberta",SBT TV Alterosa MG (Opção 1)
@@ -352,6 +352,8 @@ https://live.lixe.net/hls/g3/Tv%20Clube%20Web%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="101" tvg-name="TV Cultura" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura (Opção 1)
 https://live.lixe.net/hls/g3/TV%20Cultura%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-chno="101" tvg-name="TV Cultura" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura (Opção 2)
+https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/5f5f3686a8746692481702cdc0ec545a/error.txt
+#EXTINF:-1 tvg-chno="101" tvg-name="TV Cultura" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura (Opção 3)
 https://grupoa.satlabscloud.com.br/TV_CULTURA_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-chno="101" tvg-name="TV Cultura" tvg-type="live" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura (Opção 3)
 https://ead4b3c9fdc3e9249a77d85b02335735.sv-nl-07-cloudfront-net.lat/stream/5f5f3686a8746692481702cdc0ec545a/error.txt
