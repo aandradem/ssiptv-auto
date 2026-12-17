@@ -1,47 +1,258 @@
-name: Atualizar Canais Ao Vivo (todo dia)
+import argparse
+import hashlib
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
 
-on:
-  schedule:
-    # Todo dia as 08:00 UTC (05:00 de Brasilia)
-    - cron: '0 8 * * *'
-  workflow_dispatch:
-    inputs:
-      novas_listas:
-        description: 'URL(s) de novas listas M3U ou Xtream enviadas pelo painel do celular (uma por linha)'
-        required: false
-        default: ''
+RAIZ_REPO = Path(__file__).resolve().parent.parent
+ARQUIVO_FONTES = RAIZ_REPO / "config" / "fontes_aovivo.json"
+ARQUIVO_SAIDA = RAIZ_REPO / "listas" / "aovivo.m3u"
+ARQUIVO_CACHE = RAIZ_REPO / "cache" / "aovivo_ultimo.m3u"
 
-concurrency:
-  group: atualizar-lista
-  cancel-in-progress: false
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+)
 
-jobs:
-  aovivo:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
 
-    steps:
-      - uses: actions/checkout@v4
+def carregar_fontes() -> list[str]:
+    if not ARQUIVO_FONTES.exists():
+        return []
+    try:
+        dados = json.loads(ARQUIVO_FONTES.read_text(encoding="utf-8"))
+        if isinstance(dados, list):
+            return [u.strip() for u in dados if isinstance(u, str) and u.strip()]
+    except Exception as exc:
+        print(f"[AVISO] Falha ao ler {ARQUIVO_FONTES}: {exc}", file=sys.stderr)
+    return []
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
 
-      - name: Atualizar canais ao vivo
-        env:
-          NOVAS_LISTAS_PAINEL: ${{ github.event.inputs.novas_listas }}
-        run: python scripts/atualizar_lista.py --aovivo
+def salvar_fontes(urls: list[str]) -> None:
+    ARQUIVO_FONTES.parent.mkdir(parents=True, exist_ok=True)
+    ordenadas = sorted(set(u.strip() for u in urls if u.strip()))
+    ARQUIVO_FONTES.write_text(
+        json.dumps(ordenadas, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
 
-      - name: Publicar atualizacoes
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if git diff --staged --quiet; then
-            echo "Nenhuma alteracao."
-            exit 0
-          fi
-          git commit -m "Auto: atualizacao dos canais ao vivo"
-          git pull --rebase -X ours origin main || true
-          git push origin main
+
+def extrair_urls_texto(texto: str) -> list[str]:
+    if not texto:
+        return []
+    candidatas = re.split(r"[\s,;]+", texto.strip())
+    validas = []
+    for item in candidatas:
+        url = item.strip().strip('"').strip("'")
+        parsed = urllib.parse.urlparse(url)
+        if parsed.scheme in ("http", "https") and parsed.netloc:
+            validas.append(url)
+    return validas
+
+
+def normalizar_url_xtream_aovivo(url: str) -> str:
+    """
+    Se receber uma URL Xtream API ou get.php sem type definido,
+    garante o modo ao vivo quando aplicavel.
+    """
+    parsed = urllib.parse.urlparse(url)
+    qs = urllib.parse.parse_qs(parsed.query, keep_blank_values=True)
+
+    if parsed.path.endswith("/get.php") and "type" not in qs:
+        qs["type"] = ["m3u_plus"]
+        nova_query = urllib.parse.urlencode(qs, doseq=True)
+        return urllib.parse.urllib.parse.urlunparse(parsed._replace(query=nova_query)) if hasattr(urllib.parse, "urllib") else urllib.parse.urlunparse(parsed._replace(query=nova_query))
+
+    return url
+
+
+def normalizar_chave_url(url: str) -> str:
+    """Normaliza URL para deduplicacao sem perder parametros essenciais de stream."""
+    url = url.strip()
+    parsed = urllib.parse.urlparse(url)
+    scheme = parsed.scheme.lower()
+    netloc = parsed.netloc.lower()
+    path = re.sub(r"/+", "/", parsed.path)
+    return urllib.parse.urlunparse((scheme, netloc, path, "", parsed.query, ""))
+
+
+def baixar_m3u(url: str, timeout: int = 12) -> str | None:
+    url_alvo = normalizar_url_xtream_aovivo(url)
+    req = urllib.request.Request(
+        url_alvo,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "*/*",
+            "Connection": "close",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            status = getattr(resp, "status", 200)
+            if status != 200:
+                print(f"[AVISO] HTTP {status} em {url_alvo}", file=sys.stderr)
+                return None
+            bruto = resp.read()
+            if not bruto:
+                print(f"[AVISO] Resposta vazia em {url_alvo}", file=sys.stderr)
+                return None
+            return bruto.decode("utf-8", errors="replace")
+    except urllib.error.HTTPError as exc:
+        print(f"[ERRO] HTTPError {exc.code} ao baixar {url_alvo}", file=sys.stderr)
+    except urllib.error.URLError as exc:
+        print(f"[ERRO] URLError ({exc.reason}) ao baixar {url_alvo}", file=sys.stderr)
+    except TimeoutError:
+        print(f"[ERRO] Timeout ({timeout}s) ao baixar {url_alvo}", file=sys.stderr)
+    except Exception as exc:
+        print(f"[ERRO] Falha inesperada em {url_alvo}: {exc}", file=sys.stderr)
+    return None
+
+
+def parsear_e_deduplicar(conteudos_m3u: list[str]) -> list[dict]:
+    """
+    Extrai entradas (#EXTINF + URL), ignora itens sem URL valida e deduplica por URL.
+    Preserva a ordem original de aparicao.
+    """
+    itens = []
+    urls_vistas = set()
+
+    for m3u in conteudos_m3u:
+        linhas = m3u.splitlines()
+        extinf_atual = None
+        extgrp_atual = None
+
+        for linha_bruta in linhas:
+            linha = linha_bruta.strip()
+            if not linha:
+                continue
+
+            if linha.startswith("#EXTINF:"):
+                extinf_atual = linha
+                match_grp = re.search(r'group-title="([^"]*)"', linha, flags=re.IGNORECASE)
+                if match_grp and match_grp.group(1).strip():
+                    extgrp_atual = match_grp.group(1).strip()
+            elif linha.startswith("#EXTGRP:"):
+                grp = linha.split(":", 1)[1].strip()
+                if grp:
+                    extgrp_atual = grp
+            elif linha.startswith("#"):
+                continue
+            else:
+                parsed = urllib.parse.urlparse(linha)
+                if parsed.scheme in ("http", "https") and parsed.netloc:
+                    chave = normalizar_chave_url(linha)
+                    if chave not in urls_vistas:
+                        urls_vistas.add(chave)
+                        if not extinf_atual:
+                            extinf_atual = '#EXTINF:-1,Canal Ao Vivo'
+                        itens.append(
+                            {
+                                "extinf": extinf_atual,
+                                "grupo": extgrp_atual or "AO VIVO",
+                                "url": linha,
+                            }
+                        )
+                extinf_atual = None
+                extgrp_atual = None
+
+    return itens
+
+
+def montar_m3u_ssiptv(itens: list[dict]) -> str:
+    linhas = ["#EXTM3U"]
+    for item in itens:
+        extinf = item["extinf"]
+        if 'audio-track="' not in extinf:
+            if "," in extinf:
+                prefixo, titulo = extinf.split(",", 1)
+                extinf = f'{prefixo} audio-track="por",{titulo}'
+        grupo = item["grupo"].replace("\n", " ").strip()
+        linhas.append(extinf)
+        linhas.append(f"#EXTGRP:{grupo}")
+        linhas.append(item["url"])
+    return "\n".join(linhas) + "\n"
+
+
+def sha256_texto(texto: str) -> str:
+    return hashlib.sha256(texto.encode("utf-8")).hexdigest()
+
+
+def atualizar_aovivo(novas_listas_raw: str, timeout: int) -> int:
+    fontes_salvas = carregar_fontes()
+    novas_urls = extrair_urls_texto(novas_listas_raw)
+
+    if novas_urls:
+        fontes_combinadas = sorted(set(fontes_salvas + novas_urls))
+        salvar_fontes(fontes_combinadas)
+        print(f"[INFO] {len(novas_urls)} URL(s) processada(s) de NOVAS_LISTAS_PAINEL.")
+    else:
+        fontes_combinadas = fontes_salvas
+
+    if not fontes_combinadas:
+        print("[AVISO] Nenhuma URL configurada em NOVAS_LISTAS_PAINEL ou config/fontes_aovivo.json.")
+        return 0
+
+    m3us_baixados = []
+    for url in fontes_combinadas:
+        print(f"[INFO] Baixando fonte: {url}")
+        conteudo = baixar_m3u(url, timeout=timeout)
+        if conteudo:
+            m3us_baixados.append(conteudo)
+
+    if m3us_baixados:
+        itens = parsear_e_deduplicar(m3us_baixados)
+        if not itens:
+            print("[AVISO] Fontes responderam, mas nenhum canal valido foi extraido.", file=sys.stderr)
+            return 1
+        m3u_final = montar_m3u_ssiptv(itens)
+        ARQUIVO_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        ARQUIVO_CACHE.write_text(m3u_final, encoding="utf-8")
+        print(f"[INFO] Total de canais unicos processados: {len(itens)}")
+    elif ARQUIVO_CACHE.exists():
+        print("[AVISO] Todas as fontes falharam; usando cache local anterior.")
+        m3u_final = ARQUIVO_CACHE.read_text(encoding="utf-8")
+    else:
+        print("[ERRO] Todas as fontes falharam e nao ha cache disponivel.", file=sys.stderr)
+        return 1
+
+    ARQUIVO_SAIDA.parent.mkdir(parents=True, exist_ok=True)
+    conteudo_atual = ARQUIVO_SAIDA.read_text(encoding="utf-8") if ARQUIVO_SAIDA.exists() else ""
+
+    if sha256_texto(conteudo_atual) == sha256_texto(m3u_final):
+        print("[INFO] Nenhuma mudanca real na lista de canais ao vivo.")
+        return 0
+
+    ARQUIVO_SAIDA.write_text(m3u_final, encoding="utf-8")
+    print(f"[SUCESSO] Lista atualizada em {ARQUIVO_SAIDA}")
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Atualizador de canais ao vivo M3U/Xtream.")
+    parser.add_argument(
+        "--aovivo",
+        action="store_true",
+        help="Executa a rotina de atualizacao de canais ao vivo.",
+    )
+    parser.add_argument(
+        "--timeout",
+        type=int,
+        default=int(os.getenv("REQUEST_TIMEOUT", "12")),
+        help="Timeout por requisicao HTTP em segundos (padrao: 12).",
+    )
+    args = parser.parse_args()
+
+    if not args.aovivo:
+        print("Use --aovivo para atualizar os canais ao vivo.")
+        return 1
+
+    novas_listas_raw = os.getenv("NOVAS_LISTAS_PAINEL", "")
+    return atualizar_aovivo(novas_listas_raw=novas_listas_raw, timeout=args.timeout)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
