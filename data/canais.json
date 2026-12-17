@@ -1106,8 +1106,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://live.lixe.net/hls/g3/GLOBO%20SP%20HD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -3483,8 +3483,8 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/21ilsertww/out/v1/124c84cbafc745b6b2c47fc9be606727/cenc.mpd",
-        "nome": "HD · 1280x720",
+        "url": "https://live.lixe.net/hls/g3/MEGAPIX%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -4080,8 +4080,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/TNT%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/stream/78ccc3327961abc677d3cf00604a8cdd/error.txt",
+        "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -5738,7 +5738,7 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/Sportynet%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/Sportynet%2B%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
         "agente": "",
@@ -6080,7 +6080,7 @@
     "categoria": "PPV",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/COMBATE%20HD%2B%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
@@ -6098,7 +6098,7 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/COMBATE%20HD%2B%20TV/index.m3u8",
+        "url": "https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8",
         "nome": "FHD",
         "referer": "",
         "agente": "",
@@ -6450,8 +6450,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/DISCOVERY%20KIDS%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://live.lixe.net/hls/g6/DISCOVERY%20KIDS%20UHD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -7059,8 +7059,8 @@
     "categoria": "Documentários",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/History%20HD%20TV/index.m3u8",
-        "nome": "HD",
+        "url": "https://live.lixe.net/hls/g3/History%20UHD%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -7077,8 +7077,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/History%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://live.lixe.net/hls/g3/History%20HD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
