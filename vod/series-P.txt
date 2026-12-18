@@ -81,6 +81,7 @@ Paraíso	2009	0	181
 Paraíso Tropical	2007	0	258
 Parallel Me	2025	0	8
 Parallel World Pharmacy		0	12
+Paranoia Agent		0	13
 Paranoid	2016	0	8
 Paranormal	2005	0	6
 Paranormal 911		0	6
@@ -97,7 +98,7 @@ Paripi Koumei		0	11
 Paris Has Fallen		0	8
 Parish	2024	0	6
 Parot		0	10
-Parques Nacionais dos Estados Unidos		0	5
+Parques Nacionais dos Estados Unidos		1	5
 Partiu Texas (2026)		1	6
 Partiu XV	2025	1	3
 Partners for Justice		1	32
@@ -197,7 +198,7 @@ Pequeno Príncipe e Seus Amigos		1	39
 Pequeno Problema	2022	1	26
 Pequenos Desastres	2025	1	6
 Pequenos Gigantes da Natureza	2019	1	34
-Pequenos Grandes Lutadores		1	6
+Pequenos Grandes Lutadores		2	6
 Pequenos Incêndios por Toda Parte		2	8
 Pequenos Profetas	2026	2	6
 Perception: Truques da Mente		2	39
@@ -297,7 +298,7 @@ Pintando com John		2	12
 Pioneiros do Velho Oeste	2018	2	4
 Pionek		2	6
 Pipoca da Ivete		2	25
-Pisando Fundo		2	10
+Pisando Fundo		3	10
 Piscinas Incríveis		3	16
 Pistol	2022	3	6
 Pit Babe		3	13
@@ -306,6 +307,7 @@ Pit Stop do Coração		3	25
 Pitch	2016	3	10
 Pivoting: Rodando Na Vida		3	10
 PJ Masks: Heróis de Pijama		3	58
+Planet Survival		3	52
 Planet With		3	12
 Planeta Azul		3	7
 Planeta Bizarro		3	12
@@ -363,7 +365,6 @@ Pokémon: As Neves de Hisui		3	3
 Pokémon Crônicas		3	16
 Pokemon Horizontes A Serie		3	101
 Poker Face	2023	3	22
-Polar Bear Cafe		3	45
 Polaris: Conspiração Política	2025	3	9
 Poldark: Herói de Guerra		3	43
 Pole Position	1984	3	13
@@ -397,7 +398,7 @@ Por Dentro da Pixar		3	20
 Por Dentro das Prisões Mais Severas do Mundo		3	27
 Por Ela Sou Eva	2012	3	164
 Por Ela Sou Eva - Por Ella Soy Eva		3	165
-Por Que as Mulheres Matam		3	20
+Por Que as Mulheres Matam		4	20
 Por que Diacho Comprei Essa Casa?		4	12
 Por Que Matei Minha Familia?		4	4
 Por que Odiamos?		4	6
@@ -497,7 +498,7 @@ Princess Lover!		4	12
 Princess Principal		4	12
 Princess Tutu		4	22
 PriPara		4	145
-Prisão de Mentiras	2021	4	97
+Prisão de Mentiras	2021	5	97
 Prisao de Mentiras - Mahkum		5	31
 Prisão de Mulheres		5	58
 Prisioneira 951		5	4

@@ -1,3 +1,8 @@
+@4x20: Quick Hits
+1	1	dub	19:319039/1/1
+1	2	dub	19:319039/1/2
+1	3	dub	19:319039/1/3
+1	4	dub	19:319039/1/4
 @4x4 Sob Medida
 1	1	dub	21:102346,33:46918,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2830654.mp4
 1	2	dub	21:102347,33:46919,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2830655.mp4
@@ -1361,15 +1366,25 @@
 1	1	dub	23:399515,27:399515
 @2020 - Japão Submerso	2020
 1	1	dub	33:144196
+1	1	leg	19:94423/1/1.mp4?lang=leg
 1	2	dub	33:144197
+1	2	leg	19:94423/1/2.mp4?lang=leg
 1	3	dub	33:144198
+1	3	leg	19:94423/1/3.mp4?lang=leg
 1	4	dub	33:144199
+1	4	leg	19:94423/1/4.mp4?lang=leg
 1	5	dub	33:144200
+1	5	leg	19:94423/1/5.mp4?lang=leg
 1	6	dub	33:144201
+1	6	leg	19:94423/1/6.mp4?lang=leg
 1	7	dub	33:144202
+1	7	leg	19:94423/1/7.mp4?lang=leg
 1	8	dub	33:144203
+1	8	leg	19:94423/1/8.mp4?lang=leg
 1	9	dub	33:144204
+1	9	leg	19:94423/1/9.mp4?lang=leg
 1	10	dub	33:144205
+1	10	leg	19:94423/1/10.mp4?lang=leg
 @＜JUNG KOOK: I AM STILL＞ THE ORIGINAL
 1	1	leg	19:276230/1/1.mp4?lang=leg
 1	2	leg	19:276230/1/2.mp4?lang=leg

@@ -48,8 +48,9 @@ Magarsus		0	8
 Magatsu Wahrheit: Zuerst		0	10
 Maggie: A Vidente	2022	0	13
 Maggie e Bianca		0	24
-Magi		0	41
+Magi		0	53
 Magi: As Aventuras de Sinbad		0	13
+Magi: As Aventuras de Sinbad [67340]		0	4
 Magia Record Mahou Shoujo Madoka☆Magica Gaiden		0	13
 Magia Record: Puella Magi Madoka Magica Side Story	2020	0	25
 Magias & Miados		0	9
@@ -97,7 +98,7 @@ Mais Um Final Feliz		0	1
 Major		0	26
 Majutsushi Kunon wa Mieteiru		0	10
 Makai Ouji: Devils and Realist		0	10
-Makanai: Cozinhando para A Casa Maiko		0	9
+Makanai: Cozinhando para A Casa Maiko		1	9
 Make Me Tingle (2026)		1	10
 MAKE MY DAY		1	8
 Makeine: Too Many Losing Heroines!		1	12
@@ -119,7 +120,7 @@ Malditos		1	7
 Maldivas		1	7
 Malevolent Spirits: Mononogatari		1	28
 Malhação	1995	1	277
-Malhação	1999	1	231
+Malhação	1999	1	277
 Malhação	2000	1	350
 Malhação	2002	1	322
 Malhação	2008	1	258
@@ -197,7 +198,7 @@ Mare of Easttown		1	7
 Margarita		1	79
 Margarita: Faça Sua História Valer a Pena	2024	1	80
 Margô Está em Apuros	2026	1	8
-Maria, a Caprichosa	2026	1	64
+Maria, a Caprichosa	2026	2	64
 Maria do Bairro		2	185
 Maria e o Cangaço	2025	2	6
 Maria Esperança	2007	2	97
@@ -297,7 +298,7 @@ Matérias de Capa (2020)		2	6
 Matices	2025	2	6
 Mating Season	2026	2	10
 Matlock		2	35
-Matlock: Uma Advogada Improvável	2024	2	35
+Matlock: Uma Advogada Improvável	2024	3	35
 Mato Seihei no Slave		3	12
 Matori e Kyoken Homens do Submundo		3	4
 Mau Comportamento		3	4
@@ -338,7 +339,6 @@ Mecânica em Família		3	8
 Mechanical Marie		3	12
 Med Cezir Vidas Alheias		3	146
 Medabots	1999	3	129
-Medaka Box		3	23
 Medaka Kuroiwa is Impervious to My Charms		3	12
 Medalha de Honra		3	8
 Medalist	2025	3	22
@@ -674,6 +674,7 @@ Mistérios Inexplorados com Danny Trejo	2024	6	8
 Mistérios no Alasca		6	8
 Mistérios Revelados: Edição Alienígena		6	6
 Mistérios Revelados: Enigmas Militares		6	6
+Mistérios sem Solução [105177]		6	32
 Mistérios sem Solução	2020	6	26
 Mistérios Subterrâneos	2020	6	3
 Mistletoe Murders		6	6
@@ -684,6 +685,7 @@ Mix Tape		6	4
 Mnemosyne		6	6
 Mo		6	8
 Mob Psycho 100	2016	6	37
+Mobile Suit Gundam		6	43
 Mobile Suit Gundam GQuuuuuuX	2025	6	12
 Mobile Suit Gundam: Iron-Blooded Orphans		6	50
 Mobile Suit Gundam: Requiem for Vengeance	2024	6	6
@@ -696,8 +698,8 @@ Mocro Maffia		6	8
 Modernos de Meia Idade		6	10
 Mohi El Deen Ibn Arabi		6	30
 Molang		6	130
-Molly McGee e o Fantasma		6	40
-Mom	2013	6	170
+Molly McGee e o Fantasma		7	40
+Mom	2013	7	170
 Momentary Lily		7	14
 Momentos de calma		7	6
 Momfluencer A Mae de Todas as Mentiras		7	9
@@ -719,7 +721,7 @@ Monsieur Spade		7	6
 Monster	2004	7	74
 Monster but Wild		7	14
 Monster High	2022	7	46
-Monster Musume: Everyday Life with Monster Girls		7	10
+Monster Musume: Everyday Life with Monster Girls		7	12
 Monster Musume no Iru Nichijou		7	12
 Monsterland		7	8
 Monstro: A História de Ed Gein	2025	7	8
@@ -787,7 +789,6 @@ MOURINHO		7	3
 Mouse		7	20
 Move		7	5
 Movidos a Diesel	2016	7	75
-Moyashimon		7	19
 Mr. Bean		7	14
 Mr. Bean A Série		7	14
 Mr. Bean: A Série Animada	2002	7	128
@@ -797,7 +798,7 @@ Mr. Iglesias		7	10
 Mr Inbetween		7	26
 Mr. Magoo	1960	7	59
 Mr McMahon		7	6
-Mr. Mercedes		7	30
+Mr. Mercedes		8	30
 Mr. Mikami's Classroom		8	10
 Mr Mikamis Classroom		8	10
 Mr Osomatsu		8	95
@@ -823,7 +824,7 @@ Mudanças do Coração		8	10
 Mugen No Ryvius		8	26
 Mugyutto! Black Clover	2019	8	8
 Muhammad Ali: O Maior	2026	8	8
-Muhyo & Roji's Bureau of Supernatural Investigation		8	21
+Muhyo & Roji's Bureau of Supernatural Investigation		8	24
 Muito Assustador Mesmo		8	20
 Muito Esforçado	2025	8	8
 Muito Velho Para Morrer Jovem		8	10
@@ -875,6 +876,7 @@ Mushoku no Eiyuu Betsu ni Skill Nanka Iranakatta n da ga		8	12
 Mushoku Tensei: Jobless Reincarnation	2021	8	63
 Mushoku Tensei Jobless Reincarnation Dublado		8	27
 Music Box		8	1
+Music Girls		8	12
 Mussolini o Primeiro Facista		8	2
 Mutante Rex	2010	8	58
 Muteking the Dancing Hero	2021	8	12
@@ -896,8 +898,8 @@ My Ex&#039;s Wedding		8	5
 My Ex's Wedding (2026)		8	6
 My Fellow Citizens		8	36
 My First Girlfriend is a Gal		8	10
-My Friends Little Sister Has It In for Me		8	12
-My Gift Lvl 9999 Unlimited Gacha		8	12
+My Friends Little Sister Has It In for Me		9	12
+My Gift Lvl 9999 Unlimited Gacha		9	12
 My Gift Lvl 9999 Unlimited Gacha: Backstabbed in a Backwater Dungeon, I&#039;m Out for Revenge!		9	2
 My Happy End		9	16
 My Hero Academia	2016	9	170
@@ -909,7 +911,7 @@ My Lethal Man		9	24
 My Life Is Murder (2019)		9	22
 My Little Monster		9	13
 My Little Pony:  A Amizade é Mágica	2010	9	117
-My Love	2026	9	23
+My Love	2026	9	24
 My Love From The Star		9	21
 My Love Story!!		9	24
 My Lovely Boxer		9	12
@@ -928,6 +930,7 @@ My Runway		9	6
 My Safe Zone		9	8
 My Secret, Terrius		9	16
 My Sesame Street Friends		9	25
+My Sister, My Writer		9	12
 My Son Jeffrey The Dahmer Family Tapes		9	4
 My Status as an Assassin Obviously Exceeds the Heros		9	12
 My Stepmom's Daughter Is My Ex		9	12
@@ -936,11 +939,12 @@ My Sweet Dear		9	8
 My Teen Romantic Comedy SNAFU		9	38
 My Tutor, My Love (2026)		9	8
 My Wife Has No Emotion		9	12
+My Wife is the Student Council President! S2		9	25
 Mya Go		9	52
 Myriad Colors Phantom World		9	13
 MYSTERIA Friends		9	10
 Mysterious Disappearances		9	12
-Mysterious Girlfriend X		9	11
+Mysterious Girlfriend X		9	13
 Mystery Road: Origin		9	12
 Mystic Nine	2026	9	23
 Mystic Pop Up Bar		9	12

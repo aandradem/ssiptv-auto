@@ -37,7 +37,8 @@ Face a Face com o Inimigo	dub=18:5765
 Face Oculta	dub=18:11761
 Faceless (2021)	dub=22:307929,26:307929,32:72252	leg=20:154930,32:72252,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788608.mp4
 Faces da Guerra (2021)	dub=18:633503,22:370903,22:370902,26:370903,26:370902,32:249863,32:249877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794792.mp4	leg=32:249877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794765.mp4
-Faces da Morte (1978)	dub=20:266630,18:12237,22:378216,22:362604,26:378216,26:362604,32:53419,32:72256,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784796.mp4	leg=32:72256,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788638.mp4
+Faces da Morte	dub=32:53419,32:72256,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784796.mp4	leg=32:72256,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788638.mp4
+Faces da Morte (1978)	dub=20:266630,22:378216,22:362604,26:378216,26:362604
 Faces da Morte 2 (1981)	dub=18:15900,20:266631
 Faces da Morte (2026)	dub=32:301097	leg=18:855435.mp4?lang=leg,32:301097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796972.mp4
 Faces da Morte 3 (1985)	dub=20:266632
@@ -94,8 +95,10 @@ False Colors	dub=22:43824,26:43824,32:72304	leg=32:72304,http://encontreaquix.or
 False Positive (2021)	leg=20:154932
 Falsidade (2019)	dub=18:534011,20:287487,22:67486,26:67486,32:44539,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782497.mp4
 Falso Positivo (2021)	dub=18:591634,20:306231,22:395687,22:395686,26:395687,26:395686,32:314646,32:314504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801500.mp4	leg=32:314504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801402.mp4
-Falsos Milionários (2020)	dub=20:74158,22:134008,22:134002,26:134008,26:134002,32:26040,32:72314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778557.mp4	leg=32:72314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788773.mp4
-Fama	dub=18:3537,18:28665
+Falsos Milionários	dub=32:26040,32:72314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778557.mp4	leg=32:72314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788773.mp4
+Falsos Milionários (2020)	dub=20:74158,22:134008,22:134002,26:134008,26:134002
+Fama	dub=18:3537
+Fama [28665]	dub=18:28665
 Fama a Qualquer Preço (2018)	dub=18:462693,22:196776,22:196775,26:196776,26:196775,32:15167,32:72319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775944.mp4	leg=20:154938,32:72319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788804.mp4
 Fama e Tragédia de um Astro Colombiano	dub=18:950511
 Família (2023)	dub=18:1204812,22:403843,22:403842,26:403843,26:403842,32:26041,32:72309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778574.mp4	leg=32:72309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788740.mp4
@@ -122,8 +125,9 @@ Fanatismo Macabro	dub=18:42735
 Fanfic (2023)	dub=18:1117698,20:152022	leg=20:154941
 Fanfik	dub=22:195259,22:195258,26:195259,26:195258,32:26058,32:72328,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778256.mp4	leg=32:72328,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788885.mp4
 Fanny Lye Deliverd	dub=18:443072,22:63075,26:63075,32:72340	leg=32:72340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788980.mp4
-Fantasia (1940)	dub=18:756,20:21049,22:128542,26:128542,32:9496
-Fantasia (2000)	dub=22:128584,26:128584,32:9499,32:9496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774256.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774221.mp4
+Fantasia	dub=32:9496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774221.mp4
+Fantasia (1940)	dub=18:756,20:21049,22:128542,26:128542
+Fantasia (2000)	dub=22:128584,26:128584,32:9499,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774256.mp4
 Fantasia 2000 (1999)	dub=20:21050
 Fantasias de Princesa (2019)	dub=18:588972,20:40663
 Fantasias Escondidas De Ceos Mulheregos	dub=32:303100	leg=32:303100,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799265.mp4
@@ -142,12 +146,14 @@ Fantasmas de Guerra (2020)	dub=20:306853,20:141032,22:174622,22:174621,26:174622
 Fantasmas de Marte (2001)	dub=18:10016,22:384688,22:384687,26:384688,26:384687,32:3669,32:307398,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803837.mp4	leg=32:307398,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799790.mp4
 Fantasmas de Sugar Land (2019)	dub=18:586245,20:40664,20:42750,22:30391,26:30391
 Fantasmas do Abismo	dub=18:24982
-Fantasmas do Passado (1996)	dub=20:152954,22:155510,22:155497,26:155510,26:155497,32:48851,32:72357,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783553.mp4	leg=32:72357,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789107.mp4
+Fantasmas do Passado	dub=32:48851,32:72357,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783553.mp4	leg=32:72357,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789107.mp4
+Fantasmas do Passado (1996)	dub=20:152954,22:155510,22:155497,26:155510,26:155497
 Fantasmas do Passado (2017)	dub=18:423236
 Fantasmas na Casa Branca	dub=18:911904,22:328473,22:328472,26:328473,26:328472,32:72362	leg=32:72362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788619.mp4
 Fantástica - Uma Aventura no Mundo Boonie Bears (2017)	dub=18:462927,22:45091,26:45091,32:9508,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774325.mp4
-Fantasy Football (2022)	dub=18:879513,22:186481,22:186479,26:186481,26:186479,32:15123,32:72366
-Fantasy Football (2023)	dub=20:148718,32:15123,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775564.mp4	leg=32:72366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788647.mp4
+Fantasy Football	dub=32:15123,32:72366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775564.mp4	leg=32:72366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788647.mp4
+Fantasy Football (2022)	dub=18:879513,22:186481,22:186479,26:186481,26:186479
+Fantasy Football (2023)	dub=20:148718
 Farejando Vingança 2: Cidade dos Lobos (2025)	dub=18:1439112,20:281187,22:359065,22:359064,26:359065,26:359064,32:55868,32:496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785336.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804691.mp4	leg=32:72379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788715.mp4
 Farejando Vingança 2 Cidade dos Lobos 4K	dub=22:359063,26:359063,32:55868
 Farejando Vingança (2023)	dub=18:939335,20:239484,20:218913,22:244658,22:244657,26:244658,26:244657,32:3673,32:72368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803870.mp4	leg=32:72368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788670.mp4
@@ -215,8 +221,9 @@ Fathima	dub=32:72400	leg=32:72400,http://encontreaquix.org:80/movie/3llohwk4g9/k
 Fathom	dub=22:112396,26:112396,32:72403	leg=32:72403,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788898.mp4
 Fathom - Nas Profundezas (2021)	leg=20:29011,20:154947
 Fátima	dub=18:209629,22:395688,22:317228,26:395688,26:317228,32:26336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778461.mp4
+Fátima - A História de um Milagre	dub=32:26340,32:73202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778488.mp4	leg=32:73202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788873.mp4
 Fátima: A História de um Milagre (2020)	leg=20:155047
-Fátima - A História de um Milagre (2021)	dub=18:520318,20:76402,22:189914,22:189912,26:189914,26:189912,32:26340,32:73202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778488.mp4	leg=32:73202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788873.mp4
+Fátima - A História de um Milagre (2021)	dub=18:520318,20:76402,22:189914,22:189912,26:189914,26:189912
 Fátima no Brasil	dub=22:348795,26:348795
 Fator de Risco	dub=18:277546,22:394778,22:394777,26:394778,26:394777,32:314451,32:314505,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801114.mp4	leg=32:314505,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801433.mp4
 Fatos Estranhos	dub=18:74555,22:321267,22:321266,26:321267,26:321266,32:48846,32:72408,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783524.mp4	leg=32:72408,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788922.mp4
@@ -285,8 +292,9 @@ Feliz Ano Novo... de Novo 4K	dub=22:244659,26:244659,32:55864
 Feliz Assalto! (2025)	dub=18:1218762,20:279247,22:354014,22:354013,26:354014,26:354013,32:55884,32:504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785428.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796082.mp4	leg=32:72520,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788839.mp4
 Feliz Assalto! 4K	dub=22:354142,26:354142,32:55884
 Feliz Halloween Scooby-Doo!	dub=22:75052,26:75052,32:9510,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774356.mp4
-Feliz Natal (2005)	dub=18:11661,22:353475,22:353474,26:353475,26:353474,32:508,32:72515	leg=18:11661.mp4?lang=leg
-Feliz Natal (2008)	dub=18:72705,32:508,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795830.mp4	leg=32:72515,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788813.mp4
+Feliz Natal	dub=32:508,32:72515,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795830.mp4	leg=32:72515,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788813.mp4
+Feliz Natal (2005)	dub=18:11661,22:353475,22:353474,26:353475,26:353474	leg=18:11661.mp4?lang=leg
+Feliz Natal (2008)	dub=18:72705
 Feliz Natal,Drake & Josh	dub=18:33871
 FELIZ NATAL, MEU TRILIONARIO!	dub=32:301975	leg=32:301975,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798017.mp4
 Feliz Segunda	leg=18:1289088.mp4?lang=leg,32:72525,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788863.mp4
@@ -320,7 +328,8 @@ Férias em Roma	dub=18:39227
 Férias em Taipei (2023)	dub=18:745391,20:157956,22:210990,22:210989,26:210990,26:210989,32:55998,32:42016,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785371.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782033.mp4	leg=32:73286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789062.mp4
 Férias em Taipei 4K	dub=22:211620,26:211620,32:55998
 Férias Forçadas (2025)	dub=18:1284505,20:286817,22:366726,22:366725,26:366726,26:366725,32:97384,32:97360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794291.mp4	leg=32:97360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794027.mp4
-Férias Frustradas (1983)	dub=20:91352,22:249715,22:20622,26:249715,26:20622,32:15292,32:15170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775963.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775960.mp4
+Ferias Frustradas	dub=32:15170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775960.mp4
+Férias Frustradas (1983)	dub=20:91352,22:249715,22:20622,26:249715,26:20622,32:15292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775963.mp4
 Férias Frustradas (2015)	dub=18:296099,20:257272
 Ferias Frustradas de Natal (1989)	dub=18:5825
 Férias Frustradas de Verão (2009)	dub=20:285411,22:20621,26:20621,32:15165,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775929.mp4
@@ -353,7 +362,8 @@ Festas!	dub=32:26075,32:72560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf09
 Festival Charlie Chaplin	dub=18:593804
 Festival da Morte (2018)	dub=18:496245
 Festival de Artes de Hazelton (2024)	dub=18:1212667,20:289025,22:368119,26:368119,32:98797,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794488.mp4
-Festival Eurovision da Canção: A Saga de Sigrit e Lars (2020)	dub=18:531454,20:3047,22:48261,26:48261,32:15174,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775978.mp4
+Festival Eurovision da Canção A Saga de Sigrit e Lars	dub=32:15174,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775978.mp4
+Festival Eurovision da Canção: A Saga de Sigrit e Lars (2020)	dub=18:531454,20:3047,22:48261,26:48261
 Festival Eurovision da Canção: A Saga de Sigrit e Lars (2022)	dub=20:91118
 Festival of the Living Dead (2024)	dub=18:1126094
 Festival Sangrento (2018)	dub=18:472226,20:285416,22:63105,26:63105,32:15187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775597.mp4
@@ -405,7 +415,8 @@ Filho Nativo 4K	dub=22:250658,26:250658,32:55900
 Filhos	dub=22:388043,26:388043,32:309519	leg=32:309519,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800229.mp4
 Filhos da Dinamarca	dub=18:571689	leg=18:571689.mp4?lang=leg
 Filhos da Esperança (2006)	dub=18:9693,22:20989,26:20989,32:26102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778565.mp4
-Filhos da Guerra	dub=18:8996,22:323695,22:323694,26:323695,26:323694,32:26111,32:72581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778262.mp4	leg=32:72581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788893.mp4
+Filhos da Guerra	dub=18:8996,32:26111,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778262.mp4	leg=32:72581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788893.mp4
+Filhos da Guerra [31169]	dub=18:31169,22:323695,22:323694,26:323695,26:323694,32:26111,32:72581
 Filhos da Mafia (2001)	dub=18:7501
 Filhos da Noite	dub=22:400044,26:400044,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802270.mp4
 Filhos da Violência	dub=22:318626,22:318625,26:318626,26:318625,32:21389,32:72592,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777151.mp4	leg=32:72592,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788971.mp4
@@ -437,7 +448,8 @@ Fim de Festa	dub=18:441849,22:400442,22:314672,26:400442,26:314672,32:26135,http
 Fim de Festa (2019)	dub=18:650040,20:1831
 Fim do Mundo	dub=22:377225,22:377224,26:377225,26:377224,32:33900,32:254262,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780213.mp4	leg=32:254262,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795806.mp4
 Fim dos Dias (1999)	dub=18:9946,20:1932
-Fim dos Tempos (2008)	dub=20:152959,22:20026,26:20026,32:3701,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803627.mp4
+Fim dos Tempos	dub=32:3701,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803627.mp4
+Fim dos Tempos (2008)	dub=20:152959,22:20026,26:20026
 Fim dos Tempos (2012)	dub=18:111443
 Fim dos Tempos (2013)	dub=18:326260,32:303257,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799026.mp4
 Fim Macabro	dub=18:1186749
@@ -561,7 +573,8 @@ Flow 4K	dub=22:314464,22:301844,26:314464,26:301844,32:40591
 Fluidity (2019)	dub=18:552659,22:160607,22:160606,26:160607,26:160606,32:26177,32:72747,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778247.mp4	leg=20:155000,32:72747,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788775.mp4
 Flummels: Extintos! (2021)	dub=18:664236,22:139259,22:139244,26:139259,26:139244,32:37343,32:72742,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781024.mp4	leg=32:72742,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788745.mp4
 Flutuação	dub=18:528089	leg=18:528089.mp4?lang=leg
-Flutuar (2019)	dub=18:679794,22:333272,22:333271,26:333272,26:333271,32:55947,32:26172,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785579.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778224.mp4	leg=32:301099,32:72759,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797019.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788856.mp4
+Flutuar	dub=32:55947,32:26172,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785579.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778224.mp4	leg=32:72759,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788856.mp4
+Flutuar (2019)	dub=18:679794,22:333272,22:333271,26:333272,26:333271,32:301099	leg=32:301099,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797019.mp4
 Flutuar (2024)	dub=18:895959,20:238357
 Flutuar 4K	dub=22:261337,26:261337,32:55947
 Fluxo (2023)	dub=18:1165506,20:192941,20:283659,22:230300,26:230300,32:38250,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781445.mp4
@@ -580,7 +593,8 @@ Fogg	dub=18:667155	leg=18:667155.mp4?lang=leg
 Fogo &amp; Chama: Um Amor Proibido	dub=18:561605
 Fogo & Chama Um Amor Proibido	dub=22:405837,22:405836,26:405837,26:405836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084967.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085022.mp4
 Fogo Contra Fogo (2023)	dub=18:949,22:385815,22:385814,26:385815,26:385814,32:3717,32:308160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800051.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803917.mp4	leg=32:308123,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799870.mp4
-Fogo Cruzado (2021)	dub=20:74164,22:314002,22:314001,26:314002,26:314001,32:3729,32:72754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803967.mp4	leg=20:155015,32:72754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788830.mp4
+Fogo Cruzado	dub=32:3729,32:72754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803967.mp4	leg=32:72754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788830.mp4
+Fogo Cruzado (2021)	dub=20:74164,22:314002,22:314001,26:314002,26:314001	leg=20:155015
 Fogo Cruzado (2023)	dub=18:926680,20:257525,32:300817,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805155.mp4
 FOGO ENTRE NOS	dub=32:302789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798645.mp4
 Fogo no Céu (1993)	dub=18:15613,20:282355,22:322829,26:322829,32:35849,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781062.mp4
@@ -621,10 +635,12 @@ Fora da Trilha	dub=18:430293,22:106826,26:106826,32:3741,http://encontreaquix.or
 Fora de Alcance (2004)	dub=18:36272,20:152964
 Fora de Alcance (2014)	dub=20:280515.mkv
 Fora de Combate (2018)	dub=18:429194
-Fora de Controle (2008)	dub=18:8944,22:387608,22:387605,26:387608,26:387605,32:524,32:72814
+Fora de Controle	dub=32:524,32:309265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795896.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800378.mp4	leg=32:72814,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788847.mp4
+Fora de Controle [1160119]	dub=18:1160119,32:524,32:72814
+Fora de Controle (2008)	dub=18:8944,22:387608,22:387605,26:387608,26:387605
 Fora de Controle (2023)	dub=18:1065300,20:277500,32:301100	leg=32:301100,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797050.mp4
 Fora de Controle (2024)	dub=18:1193115,20:289869	leg=18:1193115.mp4?lang=leg
-Fora de Controle (2025)	dub=18:1248226,20:303055,32:524,32:309265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795896.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800378.mp4	leg=32:72814,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788847.mp4
+Fora de Controle (2025)	dub=18:1248226,20:303055
 Fora de Mim (2024)	dub=18:971606,20:250928,22:296498,22:296497,26:296498,26:296497,32:300777,32:55952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796979.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785612.mp4	leg=32:72819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788870.mp4
 Fora de Mim 4K	dub=22:297087,22:296571,26:297087,26:296571,32:55952,32:300777
 Fora de Rumo (2005)	dub=18:8999,20:40667
@@ -656,8 +672,9 @@ Forcados a Casar Decididos a Amar - O caminho de Silva ate o Amor	dub=32:302954	
 Forças do Destino	dub=18:1641
 Forças Especiais	dub=18:74513,22:311851,26:311851,32:3757,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803621.mp4
 Forças Hostis (2023)	dub=18:1163574,20:272067,22:343955,22:343954,26:343955,26:343954,32:251423,32:3798,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804755.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803516.mp4	leg=32:72895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788931.mp4
-Forças Malignas (2018)	dub=18:567409,22:89298,26:89298,32:48925
-Forças Malignas (2019)	dub=20:152967,32:48925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783604.mp4
+Forcas Malignas	dub=32:48925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783604.mp4
+Forças Malignas (2018)	dub=18:567409,22:89298,26:89298
+Forças Malignas (2019)	dub=20:152967
 Forças Obscuras (2024)	dub=18:858161,20:279543,22:354118,22:354117,26:354118,26:354117,32:535,32:72906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795961.mp4	leg=32:72906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788987.mp4
 Force Of Nature	dub=22:48262,26:48262,32:72845	leg=32:72845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788965.mp4
 Ford V Ferrari	dub=22:34183,26:34183,32:72852	leg=32:72852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789095.mp4
@@ -848,9 +865,10 @@ Frank e Jesse - Fora da Lei	dub=18:42706,22:398513,22:398512,26:398513,26:398512
 Frank & Penelope (2022)	dub=18:899294,20:145770,20:152968,22:180307,22:180302,26:180307,26:180302,32:44578,32:72940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782720.mp4	leg=20:155028,32:72940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788824.mp4
 Frank & Penelope LEG (2022)	leg=20:145955
 Frankenhooker: Que Pedaço de Mulher	dub=18:27274
-Frankenstein (1931)	dub=18:3035,22:352256,22:352255,26:352256,26:352255,32:48959,32:72949
+Frankenstein	dub=32:48959,32:72949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783944.mp4	leg=32:72949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788897.mp4
+Frankenstein (1931)	dub=18:3035,22:352256,22:352255,26:352256,26:352255
 Frankenstein (2015)	dub=20:152969
-Frankenstein (2025)	dub=18:1062722,20:277539,32:48959,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783944.mp4	leg=32:72949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788897.mp4
+Frankenstein (2025)	dub=18:1062722,20:277539
 Frankenstein Aula de Anatomia	dub=22:401183,26:401183	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802381.mp4
 Frankenstein Entre Anjos e Demônios (2014)	dub=18:100241,22:192673,26:192673,32:48954,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783755.mp4
 Frankenstein: Legacy (2025)	dub=18:1114072,22:254084,26:254084,32:72944	leg=32:72944,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788850.mp4
@@ -889,6 +907,7 @@ Free Willy - A Grande Fuga (2010)	dub=18:34751,20:268490,22:100357,26:100357,32:
 Freediver	dub=18:1387739,22:368184,22:368183,26:368184,26:368183,32:99777,32:99009	leg=32:99009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794722.mp4
 Freelance (2023)	dub=18:897087,22:246191,26:246191,32:72984	leg=32:72984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789134.mp4
 Freestyle (2023)	dub=18:1152797,20:159317,22:214607,22:214602,26:214607,26:214602,32:21411,32:72996,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777291.mp4	leg=32:72996,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788810.mp4
+Frei Galvão, o Arquiteto da Luz (2013)	dub=20:310619
 Freiras em Fuga	dub=22:340460,26:340460,32:73001	leg=18:11131.mp4?lang=leg,32:73001,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788838.mp4
 Fremont	dub=22:252787,26:252787,32:72992	leg=32:72992,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788763.mp4
 French Girl	dub=22:256269,26:256269,32:73006	leg=32:73006,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788862.mp4
@@ -978,7 +997,8 @@ Fugindo da Terra do Nunca (2022)	dub=18:762006,20:248985,22:288813,22:288812,26:
 Fugindo do Amor (2021)	dub=18:785539,20:42671,22:115497,26:115497,32:42032,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782172.mp4	leg=20:155041
 Fugindo do Inferno (1963)	dub=20:260329,22:397905,22:397904,26:397905,26:397904,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805266.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801736.mp4
 Fugindo do Paraíso (2023)	dub=18:1146225,20:247376,22:283252,22:283251,26:283252,26:283251,32:3780,32:73114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803856.mp4	leg=32:73114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789077.mp4
-Fugindo do Passado	dub=22:311853,22:311852,26:311853,26:311852,32:3786,32:73135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803890.mp4	leg=32:73135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789169.mp4
+Fugindo do Passado	dub=32:3786,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803890.mp4	leg=32:73135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789169.mp4
+Fugindo do Passado [26269]	dub=18:26269,22:311853,22:311852,26:311853,26:311852,32:3786,32:73135
 Fugindo para a Casa da Vovó	dub=18:50327
 Fugindo Para Viver	dub=18:48129
 Fugir Do Meu Marido Destinado (2024)	dub=20:261132
@@ -1008,9 +1028,10 @@ Fungos Teia da Vida	dub=22:340108,26:340108,32:73159	leg=18:1108815.mp4?lang=leg
 Funmilayo Ransome-Kuti	dub=22:348299,26:348299,32:73154	leg=18:1255192.mp4?lang=leg,32:73154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788889.mp4
 Furacão A Luta Interna	dub=22:180578,22:180577,26:180578,26:180577,32:26331,32:73160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778435.mp4	leg=32:73160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788934.mp4
 Fureru (2024)	dub=18:1214138,22:362582,26:362582,32:73170	leg=18:1214138.mp4?lang=leg,32:73170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789091.mp4
-Furia [828846]	dub=18:828846,22:403801,22:403800,26:403801,26:403800
+Furia [828846]	dub=18:828846
+Fúria	dub=22:403801,22:403800,26:403801,26:403800,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806005.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805988.mp4
 Fúria (2014)	dub=18:242310
-Fúria (2019)	dub=20:127398,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806005.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805988.mp4
+Fúria (2019)	dub=20:127398
 Fúria Assassina	dub=22:273066,22:273065,26:273066,26:273065,32:44606,32:73271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782483.mp4	leg=18:28560.mp4?lang=leg,32:73271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789184.mp4
 Fúria Assassina (2024)	dub=18:879412,20:242614
 Fúria Cannabis (2015)	dub=18:289716

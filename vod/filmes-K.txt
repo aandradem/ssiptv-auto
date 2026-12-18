@@ -153,8 +153,9 @@ Kin (2018)	dub=18:425505,22:321269,22:22031,26:321269,26:22031,32:4569,32:76387,
 King Cobra	dub=18:390584
 King Gnu Live at TOKYO DOME	dub=22:403277,26:403277	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802767.mp4
 King Ivory: Vício das Ruas (2025)	dub=18:1155324,20:307036,22:387279,22:387278,26:387279,26:387278,32:308966,32:308974,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800175.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799967.mp4	leg=20:302878,32:308969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800383.mp4
-King Kong (1933)	dub=18:244,22:100421,26:100421,32:27193
-King Kong (2005)	dub=18:254,20:259150,32:27193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778817.mp4
+King Kong	dub=32:27193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778817.mp4
+King Kong (1933)	dub=18:244,22:100421,26:100421
+King Kong (2005)	dub=18:254,20:259150
 King Kong vs. Godzilla	dub=18:686487
 King - Meu Melhor Amigo (2022)	dub=18:892527,20:125369,22:161493,22:161492,26:161493,26:161492,32:11995,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774935.mp4
 King of Dallas (2024)	dub=18:1358819
@@ -171,8 +172,9 @@ Kingdom Reino Ashin do Norte	dub=22:113024,26:113024,32:27203,http://encontreaqu
 Kings: Los Angeles em Chamas (2017)	dub=18:408873,20:71612,22:30538,26:30538,32:42127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782009.mp4
 Kingsglaive Final Fantasy XV (2016)	dub=18:390734,20:282358,22:382655,22:382654,26:382655,26:382654,32:36004,32:76428,https://embedplayer2.xyz/cdn/hls/f43533060dfa61f274e238fca03a6632/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780679.mp4	leg=32:301125,32:76428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797000.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789559.mp4
 Kingsman O Círculo Dourado	dub=22:109089,26:109089,32:4573,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803751.mp4
-Kingsman: Serviço Secreto (2014)	dub=20:1953,20:3097.mkv,32:4634,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803749.mp4
-Kingsman: Servico Secreto (2015)	dub=18:207703,22:96856,26:96856,32:4634
+Kingsman Serviço Secreto	dub=32:4634,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803749.mp4
+Kingsman: Serviço Secreto (2014)	dub=20:1953,20:3097.mkv
+Kingsman: Servico Secreto (2015)	dub=18:207703,22:96856,26:96856
 Kipchoge - Correndo Rumo à História	leg=18:852390.mp4?lang=leg
 Kipchoge: The Last Milestone (2021)	leg=20:155917
 Kiriku e a Feiticeira	dub=18:21348
@@ -229,6 +231,7 @@ Kryptic (2025)	dub=18:1229910,20:280192,22:356852,22:356851,26:356852,26:356851,
 Kryptonita	dub=18:365002
 Kubo e as Cordas Mágicas (2016)	dub=18:313297,20:2810,22:128570,26:128570,32:9736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774468.mp4
 Kuffs: Um Tira Por Acaso	dub=18:14603
+Kung Fu (2026)	dub=20:310625
 Kung Fu Futebol Clube (2001)	dub=18:11770,22:399153,22:399152,26:399153,26:399152,32:15900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776000.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801937.mp4
 Kung Fu Magoo	dub=18:71797
 Kung Fu Mortal (2014)	dub=18:290864,20:297222

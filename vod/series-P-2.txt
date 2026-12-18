@@ -1,3 +1,10 @@
+@Pequenos Grandes Lutadores
+1	1	dub	19:241568/1/1
+1	2	dub	19:241568/1/2
+1	3	dub	19:241568/1/3
+1	4	dub	19:241568/1/4
+1	5	dub	19:241568/1/5
+1	6	dub	19:241568/1/6
 @Pequenos Incêndios por Toda Parte
 1	1	dub	21:54496,23:297324,23:62795,27:297324,27:62795,33:18665,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2877791.mp4
 1	2	dub	21:54497,23:297325,23:62796,27:297325,27:62796,33:18666,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2877792.mp4
@@ -3369,14 +3376,3 @@
 2	12	dub	23:230634,27:230634,33:109067,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2825604.mp4
 2	13	dub	23:232133,27:232133,33:109068,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2825605.mp4
 2	14	dub	23:234744,27:234744,33:109069,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2825606.mp4
-@Pisando Fundo
-1	1	dub	19:158913/1/1,21:120635,23:155575,27:155575,33:152593,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2857658.mp4
-1	2	dub	19:158913/1/2,21:120636,23:155576,27:155576,33:152594,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2857659.mp4
-1	3	dub	19:158913/1/3,21:120637,23:155577,27:155577,33:152595,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2857660.mp4
-1	4	dub	19:158913/1/4,21:120638,23:155578,27:155578,33:152596,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2857661.mp4
-1	5	dub	19:158913/1/5,21:120639,23:155579,27:155579,33:152597,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2857662.mp4
-1	6	dub	19:158913/1/6,21:120640,23:155580,27:155580,33:152598,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2857663.mp4
-1	7	dub	19:158913/1/7,21:120641,23:155581,27:155581,33:152599,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2857664.mp4
-1	8	dub	19:158913/1/8,21:120642,23:155582,27:155582,33:152600,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2857665.mp4
-1	9	dub	19:158913/1/9,21:120643,23:155583,27:155583,33:152601,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2857666.mp4
-1	10	dub	19:158913/1/10,21:120644,23:155584,27:155584,33:152602,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2857667.mp4
