@@ -1047,6 +1047,20 @@
 1	24	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=63085&s=1&e=24&versao=dub
 1	25	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=63085&s=1&e=25&versao=dub
 1	26	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=63085&s=1&e=26&versao=dub
+@Uta No Prince-Sama
+1	1	leg	19:46095/1/1.mp4?lang=leg
+1	2	leg	19:46095/1/2.mp4?lang=leg
+1	3	leg	19:46095/1/3.mp4?lang=leg
+1	4	leg	19:46095/1/4.mp4?lang=leg
+1	5	leg	19:46095/1/5.mp4?lang=leg
+1	6	leg	19:46095/1/6.mp4?lang=leg
+1	7	leg	19:46095/1/7.mp4?lang=leg
+1	8	leg	19:46095/1/8.mp4?lang=leg
+1	9	leg	19:46095/1/9.mp4?lang=leg
+1	10	leg	19:46095/1/10.mp4?lang=leg
+1	11	leg	19:46095/1/11.mp4?lang=leg
+1	12	leg	19:46095/1/12.mp4?lang=leg
+1	13	leg	19:46095/1/13.mp4?lang=leg
 @Utawarerumono
 1	1	leg	https://nsrv.classotaku.app/file/classgg/3173/1.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/3173/2.mp4

@@ -3628,6 +3628,19 @@
 1	6	dub	19:225180/1/6,23:224588,27:224588,33:154571,https://nsrv.classotaku.app/file/classgg/182/6.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2859667.mp4
 1	7	dub	19:225180/1/7,23:224589,27:224589,33:154572,https://nsrv.classotaku.app/file/classgg/182/7.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2859668.mp4
 1	8	dub	19:225180/1/8,23:224590,27:224590,33:154573,https://nsrv.classotaku.app/file/classgg/182/8.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2859669.mp4
+@Samurai Girl Ran
+1	1	dub	19:21320/1/1
+1	2	dub	19:21320/1/2
+1	3	dub	19:21320/1/3
+1	4	dub	19:21320/1/4
+1	5	dub	19:21320/1/5
+1	6	dub	19:21320/1/6
+1	8	dub	19:21320/1/8
+1	9	dub	19:21320/1/9
+1	10	dub	19:21320/1/10
+1	11	dub	19:21320/1/11
+1	12	dub	19:21320/1/12
+1	13	dub	19:21320/1/13
 @Samurai Girls
 1	1	leg	https://nsrv.classotaku.app/file/classgg/2940/1.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/2940/2.mp4
@@ -4039,12 +4052,3 @@
 2	9	dub	19:90802/2/9
 2	10	dub	19:90802/2/10
 2	11	dub	19:90802/2/11
-@Sandokan	2025
-1	1	dub	19:271855/1/1,21:282773,23:362846,27:362846,33:247180,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993870.mp4
-1	2	dub	19:271855/1/2,21:282774,23:362847,27:362847,33:247181,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993871.mp4
-1	3	dub	19:271855/1/3,21:282775,23:362848,27:362848,33:247182,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993872.mp4
-1	4	dub	19:271855/1/4,21:282776,23:362849,27:362849,33:247183,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993873.mp4
-1	5	dub	19:271855/1/5,21:282777,23:362850,27:362850,33:247184,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993874.mp4
-1	6	dub	19:271855/1/6,21:282778,23:362851,27:362851,33:247185,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993875.mp4
-1	7	dub	19:271855/1/7,21:282779,23:362852,27:362852,33:247186,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993876.mp4
-1	8	dub	19:271855/1/8,21:282780,23:362853,27:362853,33:247187,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993877.mp4

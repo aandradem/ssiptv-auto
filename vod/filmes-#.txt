@@ -1,18 +1,44 @@
+???	dub=18:1520326
 Вниз	dub=32:307263,32:307361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799577.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799809.mp4	leg=32:307321,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799705.mp4
 Голосовой помощник	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801730.mp4
+Кукушка	dub=18:1308217
+Я был спутником солнца	dub=18:264652	leg=18:264652.mp4?lang=leg
+السرب	dub=18:799258
+الليل	dub=18:836250
 المجهولة	dub=32:311334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800440.mp4
 المهايطية	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801932.mp4
+سیصد و شانزده	dub=18:296492
+شعلوں میں	dub=18:1111867
+ماریا	dub=18:1186819
 धुरंधर	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804699.mp4
 ப்யார் ப்ரேமா கல்யாணம்	dub=32:313270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801131.mp4
 ఉస్తాద్ భగత్ సింగ్	dub=32:313905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805227.mp4
 ది ప్యారడైజ్	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085640.mp4
 దె కాల్ హిమ్ ఓజి	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794608.mp4
 మాస్ జాతర	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794577.mp4
-焚城	dub=22:408177,22:407879,26:408177,26:407879,32:36756,32:53441,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796170.mp4
+വുൾഫ്	dub=18:819910
+ท่าแร่	dub=18:1410193
+スパイダーマン	dub=18:438561
+スラムダンク 全国制覇だ！桜木花道	leg=18:338380.mp4?lang=leg
+スラムダンク 湘北最大の危機! 燃えろ桜木花道	leg=18:338382.mp4?lang=leg
+ソクラテス	dub=18:1110082
+デッド・ウォーター	dub=18:1046572
+ヘルタースケルター	leg=18:104524.mp4?lang=leg
+东极岛	leg=18:1305653.mp4?lang=leg
+名探偵コナン- 工藤新一への挑戦状	dub=18:334118
+名探偵コナンドラマスペシャル「工藤新一の復活！黒の組織との対決」	dub=18:47338
+媽, 如果我是吸血鬼	leg=18:987546.mp4?lang=leg
+志愿军：存亡之战	dub=18:1298727
+木兰之巾帼英豪	dub=18:694228	leg=18:694228.mp4?lang=leg
+焚城	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796170.mp4
+燃冬	leg=18:923150.mp4?lang=leg
+维和防暴队	dub=18:881544
+过家家	leg=18:1305715.mp4?lang=leg
+齐天大圣·万妖之城	leg=18:580287.mp4?lang=leg
+버티고	dub=22:408177,22:407879,26:408177,26:407879,32:36756,32:53441	leg=18:598075.mp4?lang=leg
 000 A.C	dub=22:157949,26:157949,32:1409
 000 Espécies de Abelhas	dub=32:59493	leg=18:1053600.mp4?lang=leg,32:59493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785850.mp4
-20.000 Léguas Submarinas	dub=18:173,32:33353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780039.mp4
-20.000 Léguas Submarinas [30266]	dub=18:30266,22:48161,26:48161,32:33353
+20.000 Léguas Submarinas	dub=18:173,22:48161,26:48161,32:33353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780039.mp4
 23.000 Vidas (2026)	dub=18:1656220,20:303057,22:387495,22:387494,26:387495,26:387494,32:309169,32:309175,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800163.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800219.mp4	leg=32:309176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800495.mp4
 000 Vidas 4K	dub=22:387532,26:387532,32:309169
 007: A Servico Secreto de Sua Majestade (1969)	dub=18:668,22:382260,22:382259,26:382260,26:382259,32:1354,32:300951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803044.mp4	leg=32:300951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797108.mp4
@@ -86,9 +112,8 @@
 1000% Eu: Crescendo Juntos e Misturados	leg=18:1104004.mp4?lang=leg
 10000 Anos Depois	dub=18:337302
 1001 Historias do Pernalonga (1982)	dub=18:26730
-101 Dalmatas	dub=32:8303,32:59561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773956.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773957.mp4	leg=32:59561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785836.mp4
-101 Dálmatas (1961)	dub=20:20997
-101 Dalmatas (1996)	dub=18:11674,22:349837,22:316293,26:349837,26:316293
+101 Dálmatas (1961)	dub=20:20997,32:8303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773956.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773957.mp4	leg=32:59561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785836.mp4
+101 Dalmatas (1996)	dub=18:11674,22:349837,22:316293,26:349837,26:316293,32:8303,32:59561
 101 Dálmatas 2 - A Aventura de Patch em Londres (2003)	dub=18:13654,20:20998
 102 Dalmatas (2000)	dub=18:10481
 103 Gol	dub=18:949811
