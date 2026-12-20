@@ -1,1 +1,34 @@
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Ambiente e segredos
+.env
+*.local
+*.secret
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Caches voláteis (gerenciar via GitHub Actions Cache / Artifacts)
+data/xtream_cache.json
+data/xtream_cache_*.json
+data/capas_cache.json
+data/ultimo_envio_painel.json
+data/saude_links.json
+data/saude_vod.json
+
+# Binários pesados (publicar em GitHub Releases)
+*.apk
+
+# Opcional: descomente se passar a gerar vod/ e listas pesadas apenas na branch dist
+# vod/
+# completa.m3u
+# filmes.m3u
