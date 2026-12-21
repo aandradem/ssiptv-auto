@@ -3123,8 +3123,8 @@
     "categoria": "Filmes e Séries",
     "fontes": [
       {
-        "url": "https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8",
-        "nome": "HD",
+        "url": "https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -3141,8 +3141,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/HBO%20PLUS%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -4089,8 +4089,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/TNT%20UHD%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://live.lixe.net/hls/g3/TNT%20HD%20TV/index.m3u8",
+        "nome": "HD",
         "referer": "",
         "agente": "",
         "chave": "",
@@ -7042,6 +7042,15 @@
     "categoria": "Documentários",
     "fontes": [
       {
+        "url": "https://live.lixe.net/hls/g3/History%20HD%2B%20TV/index.m3u8",
+        "nome": "FHD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 163.6,
+        "ativo": true
+      },
+      {
         "url": "https://live.lixe.net/hls/g3/History%20HD%20TV/index.m3u8",
         "nome": "HD",
         "referer": "",
@@ -8473,8 +8482,8 @@
         "ativo": true
       },
       {
-        "url": "https://live.lixe.net/hls/g3/TLC%20HD%2B%20TV/index.m3u8",
-        "nome": "FHD",
+        "url": "https://b993ffa3358e2e0cfd4f4e13437e5507.sv-nl-07-cloudfront-net.lat/stream/194f47d9de63839e26ca1a62a19021ac/error.txt",
+        "nome": "HD · 1280x720",
         "referer": "",
         "agente": "",
         "chave": "",

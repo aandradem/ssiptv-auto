@@ -4,7 +4,8 @@ B Daman Crossfire		0	26
 B Gata H Kei		0	12
 B.O.	2023	0	8
 B Positive	2020	0	34
-B-PROJECT		0	12
+B-PROJECT		0	24
+B-PROJECT S2		0	24
 B: The Beginning		0	14
 Ba Da Bean	2021	0	52
 Babanba Banban Vampire		0	12
@@ -47,9 +48,9 @@ Bakuage Sentai Boonboomger		0	48
 Bakugan		0	48
 Bakugan 3.1	2023	0	13
 Bakuman		0	75
+Bakumatsu		0	12
 Bakumatsu Kikansetsu Irohanihoheto		0	3
 Bakuretsu Hunters		0	26
-Bakuten!!		0	12
 Balacobaco		0	163
 Balaraw: A Ilha de Sangue		0	6
 Ballard: Crimes Sem Resposta	2025	0	10
@@ -72,6 +73,7 @@ Bandidos nao podem governar o Mundo - Eşkıya Dünyaya Hükümdar Olmaz		0	181
 Bang Bang	2005	0	178
 Bang Bang Baby		0	10
 BanG Dream!		0	23
+BanG Dream! Garupa Pico S3		0	39
 BanG Dream! It's MyGO!!!!!		0	13
 BanG Dream! YUME∞MITA		0	13
 Bangkok Buddies		0	13
@@ -96,8 +98,8 @@ Barbie: Um Toque de Mágica	2023	0	26
 Barca de Palavras		0	10
 Barganha	2022	0	6
 Barra Brava		0	8
-Barra Bravas		0	8
-Barrabrava		0	16
+Barra Bravas		1	8
+Barrabrava		1	16
 Barracuda Queens	2023	1	12
 Barrados no Baile	1990	1	171
 Barrados no Baile: Nova Geração	2008	1	114
@@ -161,7 +163,7 @@ Beartown		1	5
 Beast Games	2024	1	20
 Beast Tamer		1	13
 Beast Wars II: Super Life-Form Transformers		1	42
-BEASTARS - O Lobo Bom		1	27
+BEASTARS - O Lobo Bom		1	36
 Beat Bugs		1	52
 BEAT RUNNERS		1	10
 Beatless		1	20
@@ -178,7 +180,7 @@ Beckham		1	4
 Beckham: Salve Nosso Time		1	4
 Becoming Elizabeth	2022	1	8
 Bee e o Gatiorrinho	2014	1	16
-Beelzebub		1	60
+Beelzebub		1	61
 Beethoven		1	13
 Beforeigners: Os Visitantes	2019	1	12
 Beheneko The Elf Girls Cat is Secretly an S Ranked Monster		1	12
@@ -196,8 +198,8 @@ Bela Vida		1	11
 Belas Maldições	2019	1	13
 Beleza Fatal	2025	1	40
 Beleza Impiedosa	2022	1	12
-Beleza Interior		1	16
-Beleza Plástica		1	8
+Beleza Interior		2	16
+Beleza Plástica		2	8
 Beleza Pura	2008	2	258
 Beleza Sombrias		2	13
 Beleza Verdadeira	2020	2	16
@@ -225,7 +227,7 @@ Ben 10: Omniverse	2012	2	80
 Ben 10: Supremacia Alienígena	2010	2	72
 Ben Bu Cihana Sığmazam		2	33
 Ben Hur		2	2
-Ben-Hur: A Série	2026	2	31
+Ben-Hur: A Série	2026	2	38
 Ben Leman		2	13
 Ben-To		2	12
 Benjaman Kyle: O Homem Sem Identidade	2026	2	4
@@ -296,8 +298,8 @@ Bill Russell: Lenda da NBA	2023	2	2
 Billions	2016	2	84
 Billy Joel And So It Goes		2	2
 Billy the Kid	2022	2	24
-Binbou Shimai Monogatari		2	10
-Binbougami Ga!		2	13
+Binbou Shimai Monogatari		3	10
+Binbougami Ga!		3	13
 Binchou-tan		3	3
 Biohackers		3	12
 Biologia Avançada		3	34
@@ -316,7 +318,7 @@ Black Box		3	13
 Black Bullet		3	11
 Black Butler	2008	3	77
 Black Cat	2024	3	20
-Black Clover	2017	3	302
+Black Clover	2017	3	303
 Black Doves	2024	3	12
 Black Dynamite	2012	3	10
 Black Earth Rising		3	8
@@ -328,6 +330,7 @@ Black Mirror	2011	3	33
 Black Monday		3	20
 Black Narcissus		3	3
 Black Rabbit	2025	3	8
+Black★Rock Shooter		3	8
 Black Rock Shooter: Amanhecer	2022	3	12
 Black Sails	2014	3	38
 Black Snow		3	12
@@ -345,13 +348,14 @@ Blade of the Immortal		3	13
 Blade Runner	2099	3	8
 Blade Runner 2099	2099	3	8
 Blade Runner: Black Lotus		3	13
+Blade & Soul		3	13
 Bladedance of Elementalers		3	12
 Blades of the Guardians		3	15
 Blanca		3	12
 BlazBlue Alter Memory		3	8
 Blaze and the Monster Machines		3	20
 Blaze e os Monster Machines		3	20
-Bleach	2004	3	1058
+Bleach	2004	3	1061
 Bleach: Thousand-Year Blood War	2025	3	50
 Blend S		3	8
 Blindspotting	2021	3	16
@@ -394,10 +398,10 @@ BNA		3	9
 Boa Noite, Mundo		3	12
 Boa Sorte, Charlie!	2010	3	100
 Boardwalk Empire: O Império do Contrabando		3	56
-Boate Kiss: A Tragédia de Santa Maria	2023	3	5
-Bob Burnquist: A Lenda do Skate	2024	3	4
-Bob Esponja Calça Quadrada	1999	3	483
-Bob, o Construtor		3	52
+Boate Kiss: A Tragédia de Santa Maria	2023	4	5
+Bob Burnquist: A Lenda do Skate	2024	4	4
+Bob Esponja Calça Quadrada	1999	4	483
+Bob, o Construtor		4	52
 Bob's Burgers	2011	4	447
 Bob Zoom	2012	4	22
 Bobby e Giada na Itália		4	4
@@ -494,10 +498,10 @@ Breaking Bad A Química do Mal		4	62
 Breakthrough: Bem-Vindo ao Futuro		4	6
 Breathe		4	8
 Breathe: Pelas Sombras	2020	4	20
-Breeders	2020	4	30
-Breeze By The Sea		4	12
-Brega & Chique	1987	4	247
-Brene Brown Atlas do Coracao		4	5
+Breeders	2020	5	30
+Breeze By The Sea		5	12
+Brega & Chique	1987	5	247
+Brene Brown Atlas do Coracao		5	5
 Briarpatch		5	10
 Brickleberry	2012	5	36
 Bridgerton	2020	5	32
@@ -548,7 +552,7 @@ BULLBUSTER		5	12
 BULLET/BULLET	2025	5	12
 Bulletproof		5	6
 Bump		5	20
-Bungo and Alchemist -Gears of Judgement- (2020)		5	13
+Bungo and Alchemist -Gears of Judgement		5	13
 Bungo Stray Dogs	2016	5	147
 Bungo Stray Dogs WAN!		5	21
 Búnker		5	8
@@ -556,6 +560,7 @@ Bunnicula, O Vampiro Coelho		5	104
 Buraco - Cukur		5	132
 Burn Notice: Operacao Miami		5	99
 BURN THE WITCH		5	3
+Burn-Up! Excess		5	4
 Burning Bush		5	3
 Burst Angel		5	24
 Busca de Jade		5	40
