@@ -242,7 +242,8 @@ Barítono: Lulu Santos 70 Anos	dub=22:194475,26:194475
 Bark (2024)	dub=18:1146892,18:1324381,22:357616,22:357615,26:357616,26:357615,32:314,32:65785,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795716.mp4	leg=32:65785,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787310.mp4
 Barra Nova	dub=18:1170081,22:375088,26:375088,32:253623,32:254708,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795226.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796266.mp4
 Barra Pesada	dub=22:384659,22:384658,26:384659,26:384658,32:307374,32:307390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799483.mp4	leg=32:307390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799517.mp4
-Barrabás (1961)	dub=18:202643,20:91322,18:213386,22:344548,22:48170,26:344548,26:48170,32:24157,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777923.mp4
+Barrabás	dub=18:213386,32:24157,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777923.mp4
+Barrabás (1961)	dub=18:202643,20:91322,22:344548,22:48170,26:344548,26:48170
 Barrabás (2019)	dub=18:24248,20:282836
 Barraco de Família (2023)	dub=18:1000146,20:153062,22:199877,26:199877,32:37787,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781295.mp4
 Barravento	dub=22:382364,26:382364,32:301294,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797231.mp4
@@ -255,8 +256,9 @@ Baseado em Fatos Reais	dub=22:320219,22:320218,26:320219,26:320218,32:44016,32:6
 Basma (2024)	dub=18:1238284,20:238845,22:264465,22:264464,26:264465,26:264464,32:24153,32:65795,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777894.mp4	leg=32:65795,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787361.mp4
 Basquete Shaolin: Águias das Quadras (2008)	dub=20:2536
 Bastardos Inglórios (2009)	dub=20:690,18:16869,22:382407,22:382406,26:382407,26:382406,32:24167,32:65790,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778002.mp4	leg=32:65790,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797126.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787335.mp4
-Bastardoz (2020)	dub=18:613093,22:165677,22:165664,26:165677,26:165664,32:13457,32:65815
-Bastardoz (2022)	dub=20:126999,32:13457,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775153.mp4	leg=32:65815,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787475.mp4
+Bastardoz	dub=32:13457,32:65815,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775153.mp4	leg=32:65815,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787475.mp4
+Bastardoz (2020)	dub=18:613093,22:165677,22:165664,26:165677,26:165664
+Bastardoz (2022)	dub=20:126999
 Bastardoz (2022) (2022)	leg=20:154418
 Bastidores da Comédia	dub=18:19973
 Bastidores de um Casamento	dub=18:60422
@@ -288,10 +290,12 @@ Batendo de Frente	dub=18:102059
 Bater ou Correr (2000)	dub=18:8584,20:2537,22:20541,26:20541,32:13463,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775225.mp4
 Bater ou Correr em Londres (2003)	dub=18:6038,20:2538
 Bâtiment 5	dub=22:278675,26:278675,32:66827	leg=18:978035.mp4?lang=leg,32:66827,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787634.mp4
-Batismo de Sangue (2007)	dub=18:35967,22:376301,22:205549,26:376301,26:205549,32:44020,32:65829
-Batismo de Sangue (2022)	dub=18:740952,20:154679,32:44020,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782703.mp4	leg=32:65829,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787565.mp4
-Batman (1989)	dub=18:268,20:239412,22:158013,22:158012,26:158013,26:158012,32:2375,32:65853
-Batman (2022)	dub=18:414906,20:121120,20:126657,32:54856,32:2375,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784842.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803047.mp4	leg=18:414906.mp4?lang=leg,32:65853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787292.mp4
+Batismo de Sangue	dub=32:44020,32:65829,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782703.mp4	leg=32:65829,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787565.mp4
+Batismo de Sangue (2007)	dub=18:35967,22:376301,22:205549,26:376301,26:205549
+Batismo de Sangue (2022)	dub=18:740952,20:154679
+Batman	dub=20:126657,32:54856,32:2375,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784842.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803047.mp4	leg=32:65853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787292.mp4
+Batman (1989)	dub=18:268,20:239412,22:158013,22:158012,26:158013,26:158012
+Batman (2022)	dub=18:414906,20:121120	leg=18:414906.mp4?lang=leg
 Batman 4K	dub=22:158183,26:158183,32:54856
 Batman A Alma do Dragão	dub=22:92018,26:92018,32:8885,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774243.mp4
 Batman A Máscara do Fantasma	dub=18:14919,32:8894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774346.mp4	leg=32:65843,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787237.mp4
@@ -497,8 +501,10 @@ Bem-Vindo a Marly-Gomont	dub=18:393764
 Bem-Vindo À Meia-Idade (2020)	dub=18:503929,20:19278
 Bem-Vindo à Morte Súbita	dub=22:130837,22:130831,26:130837,26:130831,32:2407,32:66072,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802942.mp4	leg=32:66072,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787379.mp4
 Bem-Vindo a São Paulo	dub=22:394493,26:394493,32:313968,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801320.mp4
+Bem vindo a Selva	dub=18:10159,32:2405,32:2411,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802914.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802975.mp4
+Bem-vindo à Selva [205724]	dub=18:205724,32:2405,32:2411
 Bem-vindo à Selva (2003)	dub=20:257275
-Bem Vindo à Selva (2013)	dub=20:2539,18:10159,18:205724,22:349844,22:19936,26:349844,26:19936,32:2405,32:2411,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802914.mp4
+Bem Vindo à Selva (2013)	dub=20:2539,22:349844,22:19936,26:349844,26:19936
 Bem-vindo à Tarzana (2021)	dub=18:787738,20:291542,22:370138,22:370137,26:370138,26:370137,32:249179,32:249209,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794544.mp4	leg=32:249209,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794573.mp4
 Bem-Vindo à Vida	dub=18:98548
 Bem-Vindo ao Círculo	dub=22:318997,22:318996,26:318997,26:318996,32:47960,32:66066,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783519.mp4	leg=32:66066,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787350.mp4
@@ -520,7 +526,8 @@ Ben 10: Extinção Alien X	dub=18:882878
 Ben 10 Invasão Alienígena	dub=18:25642,22:128615,26:128615,32:2421,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803074.mp4
 Ben 10: O Segredo do Omnitrix	dub=18:15403
 Ben Collins Stunt Driver	dub=22:378662,22:378661,26:378662,26:378661,32:255422,32:255445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804996.mp4	leg=32:255445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796394.mp4
-Ben-Hur (1959)	dub=18:665,20:91323,22:376764,22:212265,26:376764,26:212265,32:2419,32:2415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803039.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803007.mp4
+Ben-Hur	dub=32:2415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803007.mp4
+Ben-Hur (1959)	dub=18:665,20:91323,22:376764,22:212265,26:376764,26:212265,32:2419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803039.mp4
 Ben-Hur (2016)	dub=18:271969,32:300805,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804931.mp4
 Ben Is Back Legendado	leg=22:22064,26:22064,32:66061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787328.mp4
 Ben, O Rato Assassino (1972)	dub=18:42476
@@ -534,7 +541,8 @@ Bendito corazón	dub=22:390581,26:390581,32:311090	leg=32:311090,http://encontre
 Bendito Fruto (2004)	dub=18:244252
 Beneath (2025)	dub=18:1483698
 Beneath the Surface (2022)	leg=18:896448.mp4?lang=leg,20:154455
-Benedetta (2021)	dub=18:454527,22:352955,22:352954,26:352955,26:352954,32:54904,32:326,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785166.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795776.mp4	leg=20:154456,32:66102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787559.mp4
+Benedetta	dub=32:54904,32:326,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785166.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795776.mp4	leg=32:66102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787559.mp4
+Benedetta (2021)	dub=18:454527,22:352955,22:352954,26:352955,26:352954	leg=20:154456
 Benedetta (2022)	dub=20:125274
 Benedetta 4K	dub=22:192085,26:192085,32:54904
 Bengala e Croche Maiara e Maraisa	dub=20:102073
@@ -706,8 +714,9 @@ Black Is King (2020)	dub=22:64454,26:64454,32:66261	leg=18:719643.mp4?lang=leg,2
 Black Mirror - Bandersnatch (2018)	dub=18:569547,22:21287,26:21287,32:33654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780119.mp4
 Black Mold	dub=22:407349,22:407348,26:407349,26:407348
 Black Noise	dub=22:246176,26:246176,32:66267	leg=18:169858.mp4?lang=leg,32:66267,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787349.mp4
-Black Ops - Operação Secreta (2019)	dub=18:614208,22:117394,22:117059,26:117394,26:117059,32:47982,32:66272	leg=20:154470
-Black Ops - Operação Secreta (2020)	dub=20:42665,32:47982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783243.mp4	leg=32:66272,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787405.mp4
+Black Ops - Operação Secreta	dub=32:47982,32:66272,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783243.mp4	leg=32:66272,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787405.mp4
+Black Ops - Operação Secreta (2019)	dub=18:614208,22:117394,22:117059,26:117394,26:117059	leg=20:154470
+Black Ops - Operação Secreta (2020)	dub=20:42665
 Black Power De Volta ao Sul	dub=22:391579,26:391579,32:311337	leg=32:311337,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800528.mp4
 Black Site (2018)	leg=20:154471
 Black Tea - O Aroma do Amor	dub=22:400930,26:400930	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802703.mp4
@@ -745,7 +754,9 @@ Blast Beat (2018)	dub=18:653659,22:108310,26:108310,32:66315	leg=20:154480,32:66
 Blast Beat: Um Sonho na América (2021)	dub=20:113094,22:150147,22:150143,26:150147,26:150143,32:24274,32:66310,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777893.mp4	leg=20:154481,32:66310,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787348.mp4
 Blaze (2022)	dub=22:149414,22:149408,26:149414,26:149408,32:24279,32:66320,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777921.mp4	leg=20:154483,32:66320,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787404.mp4
 Blaze Legendado	leg=22:23738,26:23738,32:66305,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787323.mp4
-Bleach	dub=18:420426,18:640282,22:21218,26:21218,32:33664,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780184.mp4
+Bleach	dub=18:420426,32:33664,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780184.mp4
+Bleach [640282]	dub=18:640282
+Bleach [794004]	dub=18:794004,22:21218,26:21218,32:33664
 Bleach- 2 - The Diamond Dust Rebellion (2007)	dub=18:17101
 Bleach: Fade to Black (2008)	dub=18:17165
 Bleach: Memories of Nobody (2006)	dub=18:15575,https://embedplayer2.xyz/cdn/hls/ba0c9c32f38111f5349a3d247c27f15d/master.txt
@@ -762,7 +773,9 @@ Blind Justice [664803]	dub=18:664803,22:114400,26:114400,32:34935
 Blindado (2024)	dub=18:1182387,20:258395,22:316844,22:316843,26:316844,26:316843,32:2461,32:66343,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803136.mp4	leg=32:66343,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787555.mp4
 Blinded By The Light Legendado	leg=22:29638,26:29638,32:66339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787525.mp4
 Bling Ring A Gangue de Hollywood	dub=18:96936,22:382553,22:382552,26:382553,26:382552,32:24297,32:301024,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778029.mp4	leg=32:301024,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797152.mp4
-Blink (2022)	dub=18:1340168,18:26203,22:354212,22:299596,26:354212,26:299596,32:54948,32:21206,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785057.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777110.mp4	leg=20:261252,32:66353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787609.mp4
+Blink	dub=18:1340168,32:54948,32:21206,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785057.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777110.mp4	leg=32:66353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787609.mp4
+Blink [26203]	dub=18:26203,32:21206,32:66353
+Blink (2022)	dub=22:354212,22:299596,26:354212,26:299596	leg=20:261252
 Blink (2024)	dub=20:252251
 Blink 4K	dub=22:299613,26:299613,32:54948
 Bliss: Em Busca da Felicidade (2021)	dub=18:613911,20:41758,20:65537,22:94167,26:94167,32:54938,32:35588,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785024.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780813.mp4
@@ -796,8 +809,9 @@ Bloody Tennis	dub=22:400221,26:400221	leg=http://encontreaquix.org:80/movie/3llo
 Blossom	dub=18:1083235
 Blow the Man Down	dub=18:1016808,22:41632,26:41632,32:24293,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778001.mp4
 Blowback - Anjo da Morte	dub=18:129935,22:311125,26:311125,32:2477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803265.mp4
-Blue Bayou (2021)	dub=18:644089,22:160435,22:160418,26:160435,26:160418,32:24306,32:66389	leg=20:154493
-Blue Bayou (2022)	dub=20:125306,32:24306,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778076.mp4	leg=32:66389,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787426.mp4
+Blue Bayou	dub=32:24306,32:66389,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778076.mp4	leg=32:66389,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787426.mp4
+Blue Bayou (2021)	dub=18:644089,22:160435,22:160418,26:160435,26:160418	leg=20:154493
+Blue Bayou (2022)	dub=20:125306
 Blue Box	dub=18:823379,22:374625,22:374624,26:374625,26:374624,32:253652,32:254709,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796293.mp4	leg=32:253631,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795357.mp4
 Blue Film	dub=18:1398655,22:398818,22:383563,26:398818,26:383563,32:306373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801807.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801910.mp4	leg=32:306373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799479.mp4
 Blue Heron	dub=22:384456,26:384456,32:307272	leg=32:307272,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799630.mp4
@@ -888,8 +902,9 @@ Bom Demais Pra Ser Verdade	dub=22:141520,26:141520
 Bom Dia, Natal!	dub=18:746043,22:180638,22:180634,26:180638,26:180634
 Bom Dia Sem Companhia (2023)	dub=18:874619,20:274163,22:347327,26:347327,32:37830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781175.mp4
 Bom Dia Vietna (1987)	dub=18:801,22:360872,22:360871,26:360872,26:360871
-Bom Garoto (2022)	dub=18:983507,22:395939,22:297416,26:395939,26:297416,32:47995,32:66462
-Bom Garoto (2026)	dub=20:304418,32:47995,32:315415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783326.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801548.mp4	leg=18:1381027.mp4?lang=leg,32:66462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787428.mp4
+Bom Garoto	dub=32:47995,32:315415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783326.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801548.mp4	leg=32:66462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787428.mp4
+Bom Garoto (2022)	dub=18:983507,22:395939,22:297416,26:395939,26:297416
+Bom Garoto (2026)	dub=20:304418	leg=18:1381027.mp4?lang=leg
 Bom Menino (2025)	dub=18:1422096,20:280254,22:356890,22:356889,26:356890,26:356889,32:54998,32:338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784955.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795953.mp4	leg=32:66472,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787489.mp4
 Bom Menino 4K	dub=22:356888,26:356888,32:54998
 Bombay Rose	dub=18:587317,22:97169,26:97169,32:9061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774291.mp4
@@ -913,8 +928,9 @@ Bones, o Anjo das Trevas (2001)	dub=18:11380
 Bonga, o Vagabundo	dub=18:189883,22:329648,22:64377,26:329648,26:64377
 Bonita Como Nunca	dub=18:43787,22:122915,26:122915,32:41641,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782062.mp4
 Bonitas e Gostosas	dub=22:376765,26:376765,32:253852
+Bonitinha, Mas Ordinária	dub=18:197759
 Bonitinha, Mas Ordinária (1963)	dub=18:248244
-Bonitinha, Mas Ordinária (2013)	dub=20:1814.avi,18:197759
+Bonitinha, Mas Ordinária (2013)	dub=20:1814.avi
 Bonitinha mas Ordinária ou Otto Lara Rezende	dub=22:376766,26:376766,32:253792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795476.mp4
 Bonnie & Clyde: Justified	dub=18:230938
 Bonnie e Clyde - Uma Rajada de Balas (1967)	dub=18:475,22:338599,26:338599,32:21210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777132.mp4
@@ -1017,8 +1033,9 @@ Brava Gente Brasileira	dub=18:249756
 Brave Citizen	dub=22:320559,26:320559,32:66609	leg=32:66609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787472.mp4
 BraveStorm	dub=18:459075
 Bravetown	dub=18:300666
-Bravura Indomita (1969)	dub=18:17529,22:382555,22:382554,26:382555,26:382554,32:34944,32:301029
-Bravura Indômita (2010)	dub=18:44264,20:63946,32:34944,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780515.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780548.mp4	leg=32:301029,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797386.mp4
+Bravura Indômita	dub=32:34944,32:301029,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780515.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780548.mp4	leg=32:301029,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797386.mp4
+Bravura Indomita (1969)	dub=18:17529,22:382555,22:382554,26:382555,26:382554
+Bravura Indômita (2010)	dub=18:44264,20:63946
 Brazil O Filme (1985)	dub=18:68,20:285246,22:363866,22:363865,26:363866,26:363865,32:300908,32:13617,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796614.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775154.mp4	leg=32:66604,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787442.mp4
 Brazilian Beats	dub=18:1097987,22:336131,26:336131,32:37840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781248.mp4
 Brazilian Beats 2	dub=18:1517552,22:336132,26:336132,32:37853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781319.mp4
@@ -1078,9 +1095,10 @@ Brincando com Tubarões (2021)	dub=18:776553,20:42677,22:114394,26:114394
 Brincando de Deus (2021)	dub=18:717693,20:157942,22:210704,22:210703,26:210704,26:210703,32:13640,32:66695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775319.mp4	leg=32:66695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787664.mp4
 Brindando o Natal	dub=18:1730031
 Bring Them Down	dub=22:316905,26:316905,32:66700	leg=32:66700,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787686.mp4
+Brinquedo Assassino	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806572.mp4
 Brinquedo Assassino (1988)	dub=18:10585,20:773,20:152816,22:247346,22:247345,26:247346,26:247345,32:48023,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783498.mp4
 Brinquedo Assassino 2 (1990)	dub=18:11186,20:774,22:403987,22:403986,26:403987,26:403986,32:48036,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783587.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806435.mp4
-Brinquedo Assassino (2019)	dub=18:533642,20:775,32:48027,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783526.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806572.mp4
+Brinquedo Assassino (2019)	dub=18:533642,20:775,32:48027,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783526.mp4
 Brinquedo Assassino 3	dub=18:11187,22:404772,22:404771,26:404772,26:404771,32:48040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783190.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806798.mp4
 Brinquedos do Terror (2021)	dub=20:152817,22:88696,26:88696,32:48045,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783221.mp4
 Britney x Spears	dub=22:130239,26:130239,32:66690	leg=18:797594.mp4?lang=leg,32:66690,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787645.mp4
@@ -1132,9 +1150,10 @@ Bud 3: Jogando Futebol	dub=18:20755
 Bud 4: É Uma Jogada Perfeita!	dub=18:21518
 Bud: Uma Nova Cãofusão (2006)	dub=18:9973
 Budapest	dub=18:672406
+Buddy	leg=32:66734,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787624.mp4
 Buddy [457620]	dub=22:400550,22:299614,26:400550,26:299614,32:66734	leg=18:457620.mp4?lang=leg
 Buddy (2024)	dub=18:1230407
-Buddy (2026)	leg=18:1514026.mp4?lang=leg,20:308939,32:66734,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787624.mp4
+Buddy (2026)	leg=18:1514026.mp4?lang=leg,20:308939
 Buddy Games	dub=22:89389,26:89389,32:66744	leg=32:66744,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787675.mp4
 Buffalo 66	leg=18:9464.mp4?lang=leg
 Buffalo Bill	dub=18:43499
@@ -1174,12 +1193,14 @@ Burlesque (2010)	dub=20:267807,22:101654,26:101654,32:24417,http://encontreaquix
 Burlesque: Heart of the Glitter Tribe (2017)	dub=18:439114	leg=18:439114.mp4?lang=leg,20:154525
 Burning Bright (2019)	dub=18:39957,22:44605,26:44605,32:66812	leg=20:154526,18:278512.mp4?lang=leg,32:66812,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787495.mp4
 Burning Lies	leg=18:827976.mp4?lang=leg
-Busca Alucinante	dub=18:199420,18:43642
+Busca Alucinante	dub=18:199420
+Busca Alucinante [43642]	dub=18:43642
 Busca de Vingança	dub=18:333812
 Busca Desesperada	dub=18:349456
-Busca Explosiva (1999)	dub=18:32305,22:330493,22:330492,26:330493,26:330492,32:2551,32:66807
+Busca Explosiva	dub=32:2551,32:66807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803163.mp4	leg=32:66807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787464.mp4
+Busca Explosiva (1999)	dub=18:32305,22:330493,22:330492,26:330493,26:330492
 Busca Explosiva 2	dub=18:27310,22:405771,22:405770,26:405771,26:405770
-Busca Explosiva (2006)	dub=18:8975,32:2551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803163.mp4	leg=32:66807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787464.mp4
+Busca Explosiva (2006)	dub=18:8975
 Busca Explosiva 3	dub=18:171581
 Busca Explosiva 4	dub=18:329540,22:348096,26:348096,32:2555,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803196.mp4
 Busca Explosiva 5: Campo de Batalha (2017)	dub=18:445993,22:395239,22:395238,26:395239,26:395238,32:2559,32:314486,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803227.mp4	leg=32:314486,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801455.mp4
@@ -1188,8 +1209,9 @@ Busca Frenética	dub=18:10675,22:112975,26:112975,32:44072,http://encontreaquix.
 Busca Implacável 2 (2012)	dub=18:82675,20:1907,22:19953,26:19953,32:2566,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803326.mp4
 Busca Implacável (2008)	dub=20:1908,22:19955,26:19955,32:2560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803260.mp4
 Busca Implacável 3	dub=22:19954,26:19954,32:2563,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803293.mp4
-Busca Interminável (2021)	dub=18:785853,22:182306,22:182300,26:182306,26:182300,32:2567,32:66813	leg=20:154529
-Busca Interminável (2022)	dub=20:146784,32:2567,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803360.mp4	leg=32:66813,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787528.mp4
+Busca Interminável	dub=32:2567,32:66813,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803360.mp4	leg=32:66813,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787528.mp4
+Busca Interminável (2021)	dub=18:785853,22:182306,22:182300,26:182306,26:182300	leg=20:154529
+Busca Interminável (2022)	dub=20:146784
 Busca Mortal	dub=22:398507,22:398506,26:398507,26:398506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802067.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801721.mp4
 Busca no Deserto (2020)	dub=18:596864,22:199622,22:199621,26:199622,26:199621,32:24421,32:66818,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777960.mp4	leg=32:66818,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787560.mp4
 Busca Sangrenta	dub=18:45569

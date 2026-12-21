@@ -11,8 +11,9 @@ N121 Bus de nuit	dub=22:389305,22:389304,26:389305,26:389304,32:310539,32:310542
 Na Balada	dub=22:390151,22:390150,26:390151,26:390150,32:310659,32:310680,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800372.mp4	leg=32:310680,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800559.mp4
 Na Balada do Amor (2019)	dub=18:581998,22:211916,22:211915,26:211916,26:211915,32:17059,32:79748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776175.mp4	leg=20:158047,32:79748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790465.mp4
 Na Batida do Amor	dub=18:376658,22:391866,22:391865,26:391866,26:391865,32:28229,32:79775,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779167.mp4	leg=32:79775,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790627.mp4
-Na Batida do Coracao (2012)	dub=22:103727,22:102646,26:103727,26:102646,32:17072,32:28233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776323.mp4
-Na Batida do Coração (2020)	dub=20:42392,32:28233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778733.mp4
+Na Batida do Coracao	dub=32:28233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778733.mp4
+Na Batida do Coracao (2012)	dub=22:103727,22:102646,26:103727,26:102646,32:17072,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776323.mp4
+Na Batida do Coração (2020)	dub=20:42392
 NA CADEIA PELO QUERIDINHO DA FAMILIA	dub=32:301604,32:303266,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797297.mp4	leg=32:303266,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799345.mp4
 Na Calada da Noite	dub=18:32048
 Na Cama com a Família Pedro	leg=18:1133698.mp4?lang=leg
@@ -38,7 +39,8 @@ Na Linha de Fogo	dub=18:9386,22:108290,26:108290,32:5183,http://encontreaquix.or
 Na Linha de Frente (2021)	dub=18:733989,20:159442,22:216049,22:216048,26:216049,26:216048,32:45005,32:79764,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782718.mp4	leg=32:79764,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790566.mp4
 Na Mente de um Assassino em Série	dub=22:219935,22:219934,26:219935,26:219934,32:49876,32:79770,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783904.mp4	leg=32:79770,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790598.mp4
 Na Mente do Demônio (2021)	dub=18:774021,20:73844,22:133790,22:133774,26:133790,26:133774,32:79781	leg=20:158051,32:79781,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790243.mp4
-Na Mesma Onda (2021)	dub=18:694256,20:42393,22:100127,26:100127,32:28240,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778797.mp4
+Na Mesma Onda	dub=32:28240,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778797.mp4
+Na Mesma Onda (2021)	dub=18:694256,20:42393,22:100127,26:100127
 Na Mesma Onda (2022)	dub=20:126135
 Na Mira (2022)	dub=18:634528,20:216770,18:916964,22:233782,22:233781,26:233782,26:233781,32:5187,32:79792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804288.mp4	leg=32:301153,32:79792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796949.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790300.mp4
 Na Mira Da Fé (2018)	dub=18:492259
@@ -48,7 +50,8 @@ Na Mira do Chefe (2008)	dub=18:8321,22:109038,26:109038,32:17068,http://encontre
 Na Mira do Inimigo (2022)	dub=18:944865,20:246260,18:13507,22:279137,22:279136,26:279137,26:279136,32:5191,32:79786,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804323.mp4	leg=32:79786,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790270.mp4
 Na Mira do Medo (2018)	dub=18:539619,20:3108.mkv
 Na Mira do Perigo (2021)	dub=20:42598,22:386811,22:386810,26:386811,26:386810,32:5195,32:308646,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803966.mp4	leg=32:308646,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800072.mp4
-Na Mira dos Assassinos (2012)	dub=18:707,20:302180,18:82485,22:259014,22:259013,26:259014,26:259013,32:5194,32:79802,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803951.mp4	leg=32:79802,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790362.mp4
+Na Mira dos Assassinos	dub=18:82485,32:5194,32:79802,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803951.mp4	leg=32:79802,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790362.mp4
+Na Mira dos Assassinos (2012)	dub=18:707,20:302180,22:259014,22:259013,26:259014,26:259013
 Na Mira dos Assassinos (2022)	dub=18:874705,20:236807
 Na Mira dos Mercenários (2023)	dub=20:299103,22:359069,22:359068,26:359069,26:359068,32:705,32:79797,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804975.mp4	leg=32:79797,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790332.mp4
 Na Natureza Selvagem	dub=22:352225,22:352224,26:352225,26:352224,32:5211,32:79807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804078.mp4	leg=32:79807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790417.mp4
@@ -90,7 +93,8 @@ Na Trilha do Perigo (2023)	dub=18:972619,20:251666,22:297821,22:297820,26:297821
 Na Zona Cinzenta (2026)	dub=18:1122573,20:301480,22:385742,22:385741,26:385742,26:385741,32:308088,32:308269,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799900.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799994.mp4	leg=32:301156,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797017.mp4
 Na Zona Cinzenta 4K	dub=22:386126,22:385851,26:386126,26:385851,32:308088,32:308269
 Nada a Esconder (2018)	dub=20:2316,22:394782,22:20722,26:394782,26:20722,32:17076,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776350.mp4
-Nada a Perder (1997)	dub=18:11676,20:286671,22:93522,22:21047,26:93522,26:21047,32:17077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776378.mp4
+Nada a Perder	dub=32:17077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776378.mp4
+Nada a Perder (1997)	dub=18:11676,20:286671,22:93522,22:21047,26:93522,26:21047
 Nada A Perder 2	dub=22:31423,26:31423,32:40901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805404.mp4
 Nada a Perder 2: Não Se Pode Esconder a Verdade (2019)	dub=18:580077,20:276153
 Nada a Perder (2018)	dub=18:502581,20:276152
@@ -179,7 +183,8 @@ Não é Tarde Para Recomeçar	dub=18:64514
 Não Enche! (2023)	dub=18:1106053,20:209220,22:230582,22:230579,26:230582,26:230579,32:17289,32:80741,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776231.mp4	leg=32:80741,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790728.mp4
 Não Entre	dub=22:371656,26:371656,32:250485	leg=18:999136.mp4?lang=leg,32:250485,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794957.mp4
 Não Espere Muito do Fim do Mundo	dub=18:937085,22:261689,26:261689,32:80736	leg=32:80736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790751.mp4
-Não Estamos Sós (2016)	dub=18:408268,20:263970,18:1023751,22:329333,22:329332,26:329333,26:329332,32:36156,32:80747,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780809.mp4	leg=32:80747,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790777.mp4
+Não Estamos Sós	dub=18:1023751,32:36156,32:80747,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780809.mp4	leg=32:80747,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790777.mp4
+Não Estamos Sós (2016)	dub=18:408268,20:263970,22:329333,22:329332,26:329333,26:329332
 Não Estamos Sós (2021)	dub=20:282345
 Não Estou Sozinha (2024)	dub=18:1137205,20:275372,22:349002,22:349001,26:349002,26:349001,32:50034,32:80753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784190.mp4	leg=32:80753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790807.mp4
 Nao eu nao Aceito Amor Toxico	dub=32:303408	leg=32:303408,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799209.mp4
@@ -187,11 +192,14 @@ Não Existem Anjos Negros	dub=18:1876051
 Não Faça o Que Eu Faço	dub=32:17294,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776271.mp4
 Não Faça Tempestade em Copo D'Água A Vida de Kristine	dub=18:885658,22:399675,26:399675	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802118.mp4
 Não Fale com Estranhos (2021)	dub=18:1015261,20:247363,22:283260,22:283259,26:283260,26:283259,32:50027,32:80758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784138.mp4	leg=32:80758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790838.mp4
-Não Fale o Mal (2022)	dub=18:1114513,22:291884,22:291260,26:291884,26:291260,32:57245,32:50042,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785663.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783712.mp4	leg=20:158087,18:833339.mp4?lang=leg,32:80763,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790868.mp4
+Não Fale o Mal	dub=18:1114513,32:57245,32:50042,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785663.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783712.mp4	leg=32:80763,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790868.mp4
+Não Fale o Mal [833339]	dub=32:50042,32:80763	leg=18:833339.mp4?lang=leg
+Não Fale o Mal (2022)	dub=22:291884,22:291260,26:291884,26:291260	leg=20:158087
 Não Fale o Mal (2024)	dub=20:249441
 Não Fale o Mal 4K	dub=22:292101,26:292101,32:57245
-Não Feche os Olhos (2020)	dub=18:515454,22:269958,22:269957,26:269958,26:269957,32:36161,32:80774
-Não Feche os Olhos (2021)	dub=20:21481.mkv,32:36161,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780838.mp4	leg=32:80774,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790552.mp4
+Não Feche os Olhos	dub=32:36161,32:80774,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780838.mp4	leg=32:80774,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790552.mp4
+Não Feche os Olhos (2020)	dub=18:515454,22:269958,22:269957,26:269958,26:269957
+Não Feche os Olhos (2021)	dub=20:21481.mkv
 Nao Ha Escapatoria Parte 1	dub=22:389593,26:389593
 Nao Ha Escapatoria Parte 2	dub=22:389594,26:389594
 Não há Mais Histórias Sem Nós	dub=22:404307,26:404307,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806320.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806446.mp4
@@ -309,6 +317,8 @@ Nas Terras Perdidas 4K	dub=22:325902,26:325902,32:57158
 Nas Trevas	dub=18:463322,22:25103,26:25103,32:49899,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784023.mp4
 Nasa 60 anos: Jornada para o Futuro (2018)	dub=18:523798
 NASA, Nazis and the Space Race	dub=22:383653,26:383653
+Nasce Uma Estrela [19610]	dub=18:19610
+Nasce Uma Estrela [3111]	dub=18:3111,32:28286,32:253830
 Nasce uma Estrela (2018)	dub=20:239734,20:270100,18:22692,18:332562,22:376925,22:376924,26:376925,26:376924,32:57163,32:57168	leg=32:253830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795815.mp4
 Nasce uma Estrela 4K	dub=22:362247,22:21493,26:362247,26:21493,32:57163,32:57168
 Nascer (2023)	dub=18:1516698,20:227983,32:46490,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783132.mp4	leg=32:59465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786244.mp4
@@ -346,8 +356,9 @@ Natal em Evergreen	dub=22:407628,22:407627,26:407628,26:407627
 Natal em Evergreen Boas Notícias	dub=18:630921,22:191447,22:191446,26:191447,26:191446,32:39946,32:80028,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781530.mp4	leg=32:80028,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790505.mp4
 Natal em Evergreen Cartas ao Papai Noel	dub=18:550025,22:191454,22:191453,26:191454,26:191453,32:53132,32:80035,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784690.mp4	leg=32:80035,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790567.mp4
 Natal em Evergreen Casamento à Vista	dub=22:350929,26:350929,32:80032	leg=32:80032,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790536.mp4
-Natal em Familia (1998)	dub=18:17037,22:233497,22:233493,26:233497,26:233493,32:39961,32:80040
-Natal em Família (2021)	dub=18:1612572,20:216766,18:853540,32:39961,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781597.mp4	leg=32:80040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790599.mp4
+Natal em Família	dub=18:853540,32:39961,32:80040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781597.mp4	leg=32:80040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790599.mp4
+Natal em Familia (1998)	dub=18:17037,22:233497,22:233493,26:233497,26:233493
+Natal em Família (2021)	dub=18:1612572,20:216766
 Natal em Grand Valley (2018)	dub=18:550024,20:71620,22:31599,26:31599,32:39951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781552.mp4
 Natal em Harmonia (2022)	dub=18:1028935,20:145877,22:180639,22:180636,26:180639,26:180636,32:39956,32:80045,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781575.mp4	leg=20:158058,32:80045,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790630.mp4
 Natal em Harmonia LEG (2022)	leg=20:145982
@@ -389,15 +400,17 @@ Natal no Paraíso LEG (2022)	leg=20:146013
 Natal no Restaurante Chinês (2022)	dub=18:1028186,20:169604,22:227392,22:227391,26:227392,26:227391,32:40055,32:80122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781739.mp4	leg=32:80122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790293.mp4
 Natal no Riacho	dub=18:554279,22:178291,22:178276,26:178291,26:178276,32:53149,32:80131,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784458.mp4	leg=32:80131,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790355.mp4
 Natal Outra Vez (2022)	dub=18:1053419,20:146970,22:182646,22:182645,26:182646,26:182645,32:40066,32:80126,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781791.mp4	leg=20:158061,32:80126,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790324.mp4
-Natal Para Sempre	dub=18:569982,18:744948,22:226995,26:226995,32:40050,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781718.mp4
+Natal Para Sempre	dub=18:569982,32:40050,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781718.mp4
+Natal Para Sempre [744948]	dub=18:744948,22:226995,26:226995,32:40050
 Natal por Escrito (2020)	dub=18:746048,22:144099,22:144081,26:144099,26:144081,32:40070,32:80145,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781821.mp4	leg=32:80145,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790435.mp4
 Natal, Reforma e Amor (2022)	dub=18:1015169,20:252793,22:400864,22:300624,26:400864,26:300624
 Natal S.A. (2015)	dub=18:26528,22:131024,26:131024,32:40075,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781849.mp4	leg=20:158062
+Natal Sangrento	dub=18:801937,32:97452,32:49904,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794157.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784045.mp4	leg=32:80136,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790385.mp4
 Natal Sangrento [475249]	dub=18:475249,22:365034,22:365033,26:365034,26:365033,32:49904,32:80136
 Natal Sangrento 2: Retorno Macabro	dub=18:50719
 Natal Sangrento (2012)	dub=32:301158	leg=32:301158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797075.mp4
 Natal Sangrento (2019)	dub=18:551808,20:817,20:949
-Natal Sangrento (2025)	dub=18:1577232,20:284382,18:801937,32:97452,32:49904,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794157.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784045.mp4	leg=32:80136,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790385.mp4
+Natal Sangrento (2025)	dub=18:1577232,20:284382
 Natal Sangrento 4K	dub=22:365063,26:365063,32:97452
 Natal sem Filtro (2022)	dub=18:1032454,20:145895,22:181109,22:181101,26:181109,26:181101,32:40080,32:80148,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781880.mp4	leg=20:158065,32:80148,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790457.mp4
 Natal sem Filtro LEG (2022)	leg=20:145997
@@ -424,7 +437,8 @@ Nauru	dub=18:690581,22:373386,26:373386,32:251718,32:254780,http://encontreaquix
 Nausicaä do Vale do Vento (1984)	dub=18:81	leg=https://embedplayer2.xyz/cdn/hls/e6b1686579e9e1881afb411e3849ebe9/master.txt
 Navalny	dub=22:257780,26:257780,32:80175	leg=32:80175,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790633.mp4
 Navio da Xuxa (2023)	dub=18:1105577,20:151395,22:190583,26:190583
-Navio de Sangue (2019)	dub=18:618585,20:148719,22:231343,22:231342,26:231343,26:231342,32:45045,32:80191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782602.mp4	leg=32:301159,32:80191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797102.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790368.mp4
+Navio de Sangue	dub=32:45045,32:80191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782602.mp4	leg=32:80191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790368.mp4
+Navio de Sangue (2019)	dub=18:618585,20:148719,22:231343,22:231342,26:231343,26:231342,32:301159	leg=32:301159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797102.mp4
 Navio de Sangue (2023)	dub=18:1214891,20:209333
 Navio dos Amaldiçoados (2024)	dub=18:1251973,20:249095,22:341042,22:341041,26:341042,26:341041,32:49914,32:80220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783717.mp4	leg=32:80220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790665.mp4
 Navio Fantasma (2002)	dub=18:9645,20:281293,22:21766,26:21766,32:49924,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783774.mp4
@@ -627,8 +641,9 @@ No Jogo do Amor (2021)	dub=18:874965,20:73860,22:133797,22:133786,26:133797,26:1
 NO LABIRINTO DO AMOR	dub=32:301535,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797599.mp4
 NO LEITO DA VINGANCA	dub=32:302010,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798199.mp4
 No Life Zero	dub=32:17181,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776316.mp4
-No Limite (1997)	dub=18:9433,20:251542,22:297068,26:297068,32:5267
-No Limite (2015)	dub=20:1972,32:5267,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804153.mp4
+No Limite	dub=32:5267,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804153.mp4
+No Limite (1997)	dub=18:9433,20:251542,22:297068,26:297068
+No Limite (2015)	dub=20:1972
 No Limite da Justiça (2026)	dub=18:1380417,20:309047,22:403298,22:401042,26:403298,26:401042,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085668.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802769.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802691.mp4
 No Limite da Justiça 4K	dub=22:404148,26:404148
 No Limite da Realidade (1983)	dub=18:15301,20:282381,22:117081,26:117081,32:36147,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780758.mp4
@@ -691,7 +706,8 @@ Noah Kahan: Out of Body (2026)	dub=18:1492341,20:294237,22:374210,22:374209,26:3
 Noah Kahan Out of Body 4K	dub=22:390343,26:390343,32:311020
 Nöbetçi	dub=22:401661,26:401661	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802548.mp4
 Nobody	dub=18:615457,22:102499,26:102499,32:80461	leg=32:80461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790455.mp4
-Nocaute (2015)	dub=18:307081,18:44745,22:20122,26:20122,32:5291,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803969.mp4
+Nocaute	dub=18:44745,32:5291,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803969.mp4
+Nocaute (2015)	dub=18:307081,22:20122,26:20122
 Nocaute (2024)	dub=18:931642,20:239535
 Nocebo (2022)	dub=18:782936,20:153201,22:200987,22:200986,26:200987,26:200986,32:49962,32:80456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783996.mp4	leg=32:80456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790488.mp4
 Nocturna	leg=18:26700.mp4?lang=leg
@@ -783,7 +799,8 @@ Norman	dub=22:94154,26:94154,32:80517	leg=32:80517,http://encontreaquix.org:80/m
 Noroi A Lenda de Kagutaba (2005)	dub=18:21506
 North Hollywood (2021)	dub=18:681355,20:130047,22:162971,22:162966,26:162971,26:162966,32:28384,32:80535,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779032.mp4	leg=32:80535,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790672.mp4
 Noryang: O Mar da Morte (2023)	dub=18:660360,20:308462,22:400970,22:400969,26:400970,26:400969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802610.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802682.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802803.mp4
-Nós (2019)	dub=20:64928,18:719030,18:458723,22:386263,22:386262,26:386263,26:386262,32:57264,32:50078,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805598.mp4	leg=20:28974,20:158092,18:458723.mp4?lang=leg,32:308374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799941.mp4
+Nós [458723]	dub=18:458723,32:50078,32:308374	leg=18:458723.mp4?lang=leg
+Nós (2019)	dub=20:64928,18:719030,22:386263,22:386262,26:386263,26:386262,32:57264,32:50078,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805598.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805623.mp4	leg=20:28974,20:158092,32:308374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799941.mp4
 Nós 4K	dub=22:25489,26:25489,32:57264
 Nós Acreditamos em Vocês	dub=22:386855,26:386855,32:308649	leg=32:308649,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800176.mp4
 Nos Bares da Cidade Rick e Renner	dub=20:102123
@@ -852,8 +869,9 @@ Nossos Fantasmas (2021)	dub=18:856396,20:232922,22:256339,22:256338,26:256339,26
 Nossos Sonhos de Marte (2022)	dub=18:767825,22:156675,22:156672,26:156675,26:156672,32:17259,32:80614,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776462.mp4	leg=20:158080,32:80614,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790765.mp4
 Nossos Tempos (2025)	dub=18:1426680,20:263028,22:328103,22:328102,26:328103,26:328102,32:311823,32:42324,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800640.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782238.mp4	leg=32:80620,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790824.mp4
 Nossos Tempos 4K	dub=22:391691,26:391691,32:311823
-Nostalgia (2018)	dub=18:442709,22:22572,26:22572,32:28396
-Nostalgia (2022)	dub=18:541724,32:28396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779123.mp4	leg=20:158083
+Nostalgia	dub=18:541724,32:28396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779123.mp4
+Nostalgia (2018)	dub=18:442709,22:22572,26:22572
+Nostalgia (2022)	leg=20:158083
 Nostalgia Ciência: Onde Estão Todos os Alienígenas? (2020)	dub=20:42761,22:64397,26:64397
 Not Alone (2021)	dub=18:894453
 Not Friends	dub=22:254087,26:254087,32:80617	leg=32:80617,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790793.mp4

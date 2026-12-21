@@ -40,8 +40,9 @@ Warriors - Os Selvagens da Noite	dub=22:20288,26:20288,32:8168,http://encontreaq
 Wasabi	dub=18:2110,22:310268,26:310268,32:8176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804861.mp4
 Washerwoman (2023)	dub=20:270712
 Wasp Network	dub=22:48220,26:48220,32:95943	leg=32:95943,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794092.mp4
-Wasp Network: Rede de Espiões (2019)	dub=18:451184,20:42014,22:48219,26:48219,32:33238
-Wasp Network: Rede de Espiões (2020)	dub=32:33238,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780050.mp4	leg=20:28989,20:158567
+Wasp Network Rede de Espiões	dub=32:33238,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780050.mp4
+Wasp Network: Rede de Espiões (2019)	dub=18:451184,20:42014,22:48219,26:48219
+Wasp Network: Rede de Espiões (2020)	leg=20:28989,20:158567
 Wastelander - Guerreiros do Deserto (2018)	dub=18:497985,20:282405,22:193273,22:193272,26:193273,26:193272,32:36726,32:95960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781127.mp4	leg=32:95960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793797.mp4
 Wasteman	dub=22:394745,26:394745,32:314606	leg=18:1307373.mp4?lang=leg,32:314606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801471.mp4
 Watchmen Capítulo 1	dub=18:1155058,22:318452,22:318450,26:318452,26:318450,32:59306,32:11795,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785942.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774628.mp4	leg=32:95949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793734.mp4
@@ -113,8 +114,9 @@ Who Are You Charlie Brown	dub=22:112410,26:112410,32:96047	leg=32:96047,http://e
 Who Killed Our Father?	dub=22:194209,26:194209
 Why	dub=32:11816,32:96053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774827.mp4	leg=32:96053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793960.mp4
 Why, Charlie Brown, Why?	dub=22:324019,22:324018,26:324019,26:324018
-Wicked (2021)	dub=18:402431,22:314469,22:314467,26:314469,26:314467,32:34841,32:40625	leg=20:261271
-Wicked (2024)	dub=20:257761,20:252972,32:40620,32:34841,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780539.mp4	leg=32:40625
+Wicked	dub=32:40620,32:34841,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780539.mp4	leg=32:40625
+Wicked (2021)	dub=18:402431,22:314469,22:314467,26:314469,26:314467	leg=20:261271
+Wicked (2024)	dub=20:257761,20:252972
 Wicked 4K	dub=22:314468,22:301065,26:314468,26:301065,32:40620
 Wicked Parte 2 (2025)	dub=18:967941
 Wicked: Parte II (2025)	dub=20:281624,22:359207,22:359206,26:359207,26:359206,32:59318,32:1323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786067.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795931.mp4	leg=32:96058,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793979.mp4

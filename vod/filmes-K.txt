@@ -153,7 +153,8 @@ Kin (2018)	dub=18:425505,22:321269,22:22031,26:321269,26:22031,32:4569,32:76387,
 King Cobra	dub=18:390584
 King Gnu Live at TOKYO DOME	dub=22:403277,26:403277	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802767.mp4
 King Ivory: Vício das Ruas (2025)	dub=18:1155324,20:307036,22:387279,22:387278,26:387279,26:387278,32:308966,32:308974,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800175.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799967.mp4	leg=20:302878,32:308969,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800383.mp4
-King Kong (1933)	dub=18:244,18:10730,22:100421,26:100421,32:27193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778817.mp4
+King Kong	dub=18:10730,32:27193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778817.mp4
+King Kong (1933)	dub=18:244,22:100421,26:100421
 King Kong (2005)	dub=18:254,20:259150
 King Kong vs. Godzilla	dub=18:686487
 King - Meu Melhor Amigo (2022)	dub=18:892527,20:125369,22:161493,22:161492,26:161493,26:161492,32:11995,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774935.mp4

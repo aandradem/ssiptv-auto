@@ -1544,8 +1544,8 @@
 1	80	dub	19:135023/1/80,21:227740,23:250881,27:250881,33:163356,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3054677.mp4
 1	81	dub	19:135023/1/81,21:227743,23:250882,27:250882,33:163357,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3054678.mp4
 @A Ninja and an Assassin Under One Roof
-1	1	dub	23:318176,27:318176
-1	1	leg	https://nsrv.classotaku.app/file/classgg/63/1.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2999030.mp4
+1	1	dub	19:278050/1/1,23:318176,27:318176
+1	1	leg	19:278050/1/1.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/63/1.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2999030.mp4
 1	2	dub	23:318812,27:318812
 1	2	leg	https://nsrv.classotaku.app/file/classgg/63/2.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2999031.mp4
 1	3	dub	23:319506,27:319506
@@ -4919,7 +4919,8 @@
 1	9	leg	19:229610/1/9.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=229610&s=1&e=9&versao=leg
 1	10	leg	19:229610/1/10.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=229610&s=1&e=10&versao=leg
 1	11	leg	19:229610/1/11.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=229610&s=1&e=11&versao=leg
-1	12	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=229610&s=1&e=12&versao=leg
+1	12	dub	19:229610/1/12
+1	12	leg	19:229610/1/12.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=229610&s=1&e=12&versao=leg
 @A Ponte
 1	1	leg	21:298263
 1	2	leg	21:298264

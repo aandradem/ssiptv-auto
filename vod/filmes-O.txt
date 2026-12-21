@@ -24,7 +24,8 @@ O Acampamento de Natal	dub=18:983224,22:190637,22:190635,26:190637,26:190635,32:
 O Acampamento do Medo (2021)	dub=18:635771,22:196301,22:196300,26:196301,26:196300,32:50088,32:80916,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784012.mp4	leg=32:80916,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790508.mp4
 O Acerto (2020)	dub=18:594174,20:287525,22:48198,26:48198,32:45094,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783034.mp4
 O Acerto de Contas (2021)	dub=20:275371,22:348814,22:348813,26:348814,26:348813,32:50093,32:80920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784034.mp4	leg=32:80920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790540.mp4
-O Acidente	dub=18:1027254,18:441762,22:193071,26:193071,32:28493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778997.mp4
+O Acidente	dub=18:1027254,32:28493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778997.mp4
+O Acidente [441762]	dub=18:441762,22:193071,26:193071,32:28493
 O Acidente do Piano	dub=22:357782,26:357782,32:80928	leg=32:80928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790573.mp4
 O Acontecimento (2022)	dub=18:793998,20:128700,22:169720,22:169636,26:169720,26:169636,32:28502,32:80923,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779055.mp4	leg=32:80923,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790605.mp4
 O Acordo [266797]	dub=18:266797,22:400945,22:200804,26:400945,26:200804,32:28497,32:80939
@@ -77,8 +78,9 @@ O Amanhecer Mais Escuro	dub=18:423733
 O Amante (2008)	dub=18:17606,32:96703,32:96891,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794258.mp4	leg=32:96891,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794304.mp4
 O Amante da Rainha	dub=18:88273,22:111595,26:111595,32:28520,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779150.mp4
 O Amante de Júlia (2022)	dub=18:928334,20:91130,22:147444,26:147444,32:28530,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778834.mp4
-O Amante de Lady Chatterley (1981)	dub=18:35685,22:363893,22:363892,26:363893,26:363892,32:42357,32:80967	leg=32:301165,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797249.mp4
-O Amante de Lady Chatterley (2022)	dub=20:145900,20:248100,32:42357,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782054.mp4	leg=20:158093,32:80967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790867.mp4
+O Amante de Lady Chatterley	dub=32:42357,32:80967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782054.mp4	leg=32:80967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790867.mp4
+O Amante de Lady Chatterley (1981)	dub=18:35685,22:363893,22:363892,26:363893,26:363892,32:301165	leg=32:301165,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797249.mp4
+O Amante de Lady Chatterley (2022)	dub=20:145900,20:248100	leg=20:158093
 O Amante de Lady Chatterley LEG (2022)	leg=20:146000
 O Amante de Minha Mulher	dub=18:438975
 O AMANTE LADRAO - LADRA DE CORACAO - THE THIEF LOVER	dub=32:301528,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797365.mp4
@@ -168,7 +170,8 @@ O Ano em que Meus Pais Saíram de Férias (2006)	dub=18:14421
 O Ano Mais Violento	dub=18:241239
 O Ano que Vivemos em Perigo	dub=18:11541,22:355737,22:355736,26:355737,26:355736,32:42383,32:81033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782193.mp4	leg=32:81033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790887.mp4
 O Apanhador de Almas (2025)	dub=18:1061661,20:303821
-O Apanhador de Sonhos (2003)	dub=18:6171,22:146800,22:146797,26:146800,26:146797,32:50125,32:81038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783887.mp4	leg=32:81038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790921.mp4
+O Apanhador de Sonhos	dub=32:50125,32:81038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783887.mp4	leg=32:81038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790921.mp4
+O Apanhador de Sonhos (2003)	dub=18:6171,22:146800,22:146797,26:146800,26:146797
 O Apanhador de Sonhos (2021)	dub=18:793002,20:91131
 O Aplicativo (2019)	dub=18:653522,20:3006,22:33393,26:33393,32:28560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779039.mp4
 O Apocalipse (2004)	dub=18:58433,22:152003,22:21637,26:152003,26:21637,32:34258,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780719.mp4
@@ -187,7 +190,8 @@ O Armário [540957]	dub=18:540957,32:50126,32:81061
 O Armario (2020)	dub=18:571625,18:1413858,22:144394,22:144390,26:144394,26:144390,32:50126,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783914.mp4	leg=32:81061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790649.mp4
 O Armário do Diabo	dub=22:384225,22:384224,26:384225,26:384224,32:307344,32:307296,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799505.mp4	leg=32:307296,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799842.mp4
 O Armário Mágico (2024)	dub=20:249514,22:292306,26:292306,32:38702,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781287.mp4
-O Arrebatamento	dub=18:1268823,18:352040,22:380477,22:110822,26:380477,26:110822,32:34259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780132.mp4
+O Arrebatamento	dub=18:1268823,32:34259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780132.mp4
+O Arrebatamento [352040]	dub=18:352040,22:380477,22:110822,26:380477,26:110822,32:34259
 O Arrebatamento 2	dub=18:51138,22:110823,26:110823,32:34263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780164.mp4
 O Arrependimento no Espelho	dub=32:303012,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798804.mp4
 O Articulador	dub=18:11458,22:311232,26:311232,32:28564,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779063.mp4
@@ -217,8 +221,9 @@ O Assassino em Série de Long Island	dub=22:162334,26:162334,32:21603,http://enc
 O Assassino Happy Face: A Mente de um Monstro (2021)	dub=20:126365
 O Assassino Mora ao Lado (2022)	dub=18:985335,20:254100,22:303582,22:303581,26:303582,26:303581,32:50153,32:81097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784059.mp4	leg=32:81097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790869.mp4
 O Assassino: O Primeiro Alvo (2017)	dub=18:415842,20:272601,22:20126,26:20126,32:5354,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804023.mp4
-O Assassino Perfeito (2022)	dub=18:846433,22:185188,22:185162,26:185188,26:185162,32:5359,32:81100	leg=20:158094
-O Assassino Perfeito (2023)	dub=20:148615,32:57307,32:5359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785730.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804083.mp4	leg=32:81100,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790901.mp4
+O Assassino Perfeito	dub=32:57307,32:5359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785730.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804083.mp4	leg=32:81100,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790901.mp4
+O Assassino Perfeito (2022)	dub=18:846433,22:185188,22:185162,26:185188,26:185162	leg=20:158094
+O Assassino Perfeito (2023)	dub=20:148615
 O Assobiador (2026)	dub=20:310506,18:1280300
 O Astronauta (2024)	dub=18:636706,20:239565,20:222644,22:251180,22:251179,26:251180,26:251179,32:57314,32:36165,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785324.mp4	leg=32:81105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790481.mp4
 O Ataque (2013)	dub=18:117251,20:1975,22:316428,26:316428,32:5363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804148.mp4
@@ -294,8 +299,9 @@ O Barco e O Rio	dub=18:739483
 O Barco Inferno no Mar	dub=18:387,22:317052,22:317051,26:317052,26:317051,32:37019,32:81177,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781041.mp4	leg=32:81177,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790489.mp4
 o Bart e o Loki	dub=32:10238,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774163.mp4
 O Barulho que Vem do Céu (2022)	dub=18:1019210,22:403857,22:403856,26:403857,26:403856,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802560.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802701.mp4
-O Bastardo (2019)	dub=18:522645,20:254504,22:309539,22:309538,26:309539,26:309538,32:5403,32:81187	leg=32:301171,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797018.mp4
-O Bastardo (2023)	dub=18:980026,20:249251,32:5403,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804000.mp4	leg=32:81187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790588.mp4
+O Bastardo	dub=32:5403,32:81187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804000.mp4	leg=32:81187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790588.mp4
+O Bastardo (2019)	dub=18:522645,20:254504,22:309539,22:309538,26:309539,26:309538,32:301171	leg=32:301171,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797018.mp4
+O Bastardo (2023)	dub=18:980026,20:249251
 O Batedor de Carteiras	dub=18:225883,22:350906,26:350906,32:17379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776489.mp4
 O Bebê de Bridget Jones (2016)	dub=20:286692,22:382420,22:382419,26:382420,26:382419,32:306349,32:301170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799650.mp4	leg=32:301170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796995.mp4
 O Bebê de Maxine: A História de Tyler Perry	leg=18:1180562.mp4?lang=leg
@@ -306,8 +312,9 @@ O Bebe Secreto do Chefe	dub=32:303242	leg=32:303242,http://encontreaquix.org:80/
 O Beco da Morte (2021)	dub=20:238625,22:263714,22:263713,26:263714,26:263713,32:35079,32:81192,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780418.mp4	leg=32:81192,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790619.mp4
 O Beco do Pesadelo (2021)	dub=18:597208,20:113136,20:126642,22:317699,22:317698,26:317699,26:317698,32:57325,32:21612,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785452.mp4	leg=32:81182,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790557.mp4
 O Beijo	dub=18:268686,22:377836,22:343047,26:377836,26:343047,32:28584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779318.mp4
-O Beijo da Morte	dub=18:545371,22:223116,22:223112,26:223116,26:223112,32:50186,32:81197,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783863.mp4	leg=32:81197,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790657.mp4
-O Beijo da Morte (2018)	dub=18:550172,18:6071
+O Beijo da Morte	dub=18:545371,32:50186,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783863.mp4	leg=32:81197,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790657.mp4
+O Beijo da Morte [6071]	dub=18:6071,22:223116,22:223112,26:223116,26:223112,32:50186,32:81197
+O Beijo da Morte (2018)	dub=18:550172
 O Beijo da Mulher Aranha (2025)	dub=18:1214684,20:308468,22:400636,22:400635,26:400636,26:400635,32:81199,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802305.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802423.mp4	leg=32:81199,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790691.mp4
 O Beijo da Tarântula	dub=18:89720,22:340468,26:340468,32:50181,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783833.mp4
 O Beijo da Traição	dub=22:378684,22:378683,26:378684,26:378683,32:255480,32:255456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796235.mp4	leg=32:255456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796277.mp4
@@ -339,7 +346,8 @@ O Bom Garoto LEG (2022)	leg=20:145971
 O Bom Gigante Amigo (2016)	dub=20:73076,22:21248,26:21248,32:34286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780317.mp4
 O Bom Ladrão (2021)	dub=18:906463,20:238365,22:261648,22:261647,26:261648,26:261647,32:28596,32:81235,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778857.mp4	leg=32:81235,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790878.mp4
 O Bom Marido	dub=18:262930
-O Bom Pastor (2006)	dub=18:1247,22:322019,22:322018,26:322019,26:322018,32:5423,32:81241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804151.mp4	leg=32:81241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790910.mp4
+O Bom Pastor	dub=32:5423,32:81241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804151.mp4	leg=32:81241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790910.mp4
+O Bom Pastor (2006)	dub=18:1247,22:322019,22:322018,26:322019,26:322018
 O Bom Pastor (2019)	dub=18:719253,20:260902
 O Bom Professor	dub=18:1000862,22:371909,22:371908,26:371909,26:371908,32:250823,32:81253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795215.mp4	leg=18:1000862.mp4?lang=leg,32:81253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790582.mp4
 O Bom Professor (2019)	dub=32:301172	leg=32:301172,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797049.mp4
@@ -356,17 +364,20 @@ O Brasil Evangélico (2026)	dub=18:1702607,20:303051,22:387547,26:387547,32:3091
 O Brasil Que Não Houve - Getúlio Vargas	dub=18:1542800
 O Brilho de Uma Comunidade	dub=18:546567
 O Brilho do Mar	dub=18:1061645,22:405093,22:405092,26:405093,26:405092,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806962.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806968.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806971.mp4
-O Brilho do Natal	dub=18:627482,18:1372028,22:358061,22:358060,26:358061,26:358060,32:799,32:81258,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795989.mp4	leg=32:81258,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790613.mp4
+O Brilho do Natal	dub=18:627482,32:799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795989.mp4	leg=32:81258,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790613.mp4
+O Brilho do Natal [1372028]	dub=18:1372028,22:358061,22:358060,26:358061,26:358060,32:799,32:81258
 O Brutalista (2024)	dub=18:549509,20:261472,20:258468,22:317305,22:317304,26:317305,26:317304,32:57334,32:40606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785483.mp4	leg=20:261327,32:40610
 O Bruxo (2020)	dub=18:680286,20:252252,22:299602,22:299601,26:299602,26:299601,32:50211,32:81265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784002.mp4	leg=32:81265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790650.mp4
-O Buraco	dub=18:450301,18:45650
+O Buraco	dub=18:450301
+O Buraco [45650]	dub=18:45650
 O Buraco da Agulha	dub=22:399678,22:399677,26:399678,26:399677,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802128.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802154.mp4
 O Buraco Negro	dub=18:9570
 O Buscador (2019)	dub=18:672279,20:73872,22:205190,26:205190,32:28626,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779064.mp4
 o Caçador	dub=32:81387	leg=32:81387,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790615.mp4
 O Caçador de Cabeças	dub=18:86689
 O Caçador de Crocodilos: Rota de Colisão (2002)	dub=18:17043,22:138844,26:138844,32:255740,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796458.mp4
-O Caçador de Dragões	dub=18:31221,18:83930,22:313109,22:313108,26:313109,26:313108,32:5463,32:81390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804038.mp4	leg=32:81390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790647.mp4
+O Caçador de Dragões	dub=18:31221,32:5463,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804038.mp4	leg=32:81390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790647.mp4
+O Caçador de Dragões [83930]	dub=18:83930,22:313109,22:313108,26:313109,26:313108,32:5463,32:81390
 O Cacador de Encrencas	dub=22:96869,26:96869,32:5439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804284.mp4
 O Caçador de Espíritos (2024)	dub=18:1241429,20:266984,22:335239,22:335238,26:335239,26:335238,32:50221,32:81391,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784046.mp4	leg=32:81391,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790678.mp4
 O Caçador de Pipas (2007)	dub=18:7979,20:64930,22:92600,26:92600,32:28608,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778935.mp4
@@ -406,10 +417,12 @@ O Caminho Errado (2025)	dub=18:1422179,20:256870	leg=20:257701,20:261344
 O Caminho para a Eternidade (2010)	dub=18:63348,20:274535,22:48200,22:44166,26:48200,26:44166,32:28628,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779087.mp4
 O Caminho para El Dorado (2000)	dub=18:10501,20:218858,22:64389,26:64389,32:10261,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774395.mp4
 O Caminho para o Coração (2022)	dub=18:987032,20:232942,22:256944,22:256943,26:256944,26:256943,32:28644,32:81283,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779174.mp4	leg=32:81283,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790778.mp4
-O Campeão (1979)	dub=18:30547,22:270564,22:270563,26:270564,26:270563,32:28632,32:81287
-O Campeão (2024)	dub=20:242436,18:1062323,32:28632,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779107.mp4	leg=32:81287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790810.mp4
+O Campeão	dub=18:1062323,32:28632,32:81287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779107.mp4	leg=32:81287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790810.mp4
+O Campeão (1979)	dub=18:30547,22:270564,22:270563,26:270564,26:270563
+O Campeão (2024)	dub=20:242436
 O CAMPEAO SUMIDO QUE DETONOU NO PEDACO	dub=32:301553,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797613.mp4
 O Canal	dub=18:265010
+O Candidato [21711]	dub=18:21711,32:5451
 O Candidato (2018)	dub=18:1046816,20:42410,18:517331,22:89740,26:89740,32:5451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804388.mp4
 O Candidato Honesto 2 (2018)	dub=18:541696,20:2652,22:20732,26:20732,32:17410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776225.mp4
 O Candidato Honesto (2014)	dub=18:254439,20:286693,22:20733,26:20733,32:17414,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776248.mp4
@@ -486,7 +499,8 @@ O Cativo (2025)	dub=18:1238188,20:283195,22:363691,22:363690,26:363691,26:363690
 O Cavaleiro do Dragão (2020)	dub=18:523366,20:65549,22:128582,22:128523,26:128582,26:128523,32:37403,32:81360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780986.mp4	leg=20:158105,32:81360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790877.mp4
 O Cavaleiro do Rei (2022)	dub=18:1005774,20:145439,22:178843,22:178801,26:178843,26:178801,32:28673,32:81382,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779004.mp4	leg=20:158107,32:81382,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790581.mp4
 O CAVALEIRO E A INFLUENCIADORA	dub=32:302177	leg=32:302177,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798301.mp4
-O Cavaleiro Solitário (1985)	dub=18:57201,20:153407,22:114397,26:114397,32:35071,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780773.mp4	leg=18:57201.mp4?lang=leg
+O Cavaleiro Solitário	dub=32:35071,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780773.mp4
+O Cavaleiro Solitário (1985)	dub=18:57201,20:153407,22:114397,26:114397	leg=18:57201.mp4?lang=leg
 O Cavaleiro Solitário (2013)	dub=20:283733
 O Cavalo dos Meus Sonhos (2021)	dub=22:156677,22:156676,26:156677,26:156676,32:17432,32:81377,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776359.mp4	leg=20:158106,32:81377,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790549.mp4
 O Cavalo Falante	dub=18:30690
@@ -509,11 +523,13 @@ O Céu de Suely (2006)	dub=20:281104
 O Céu é de Verdade (2014)	dub=18:236751,20:6073,22:21532,26:21532,32:40918,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805339.mp4
 O Céu Está em Todo Lugar (2022)	dub=18:640265,20:100783,20:126654,22:149587,22:149562,26:149587,26:149562,32:57362,32:81644,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785713.mp4	leg=32:81644,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791005.mp4
 O Céu Mandou Alguém	dub=22:352924,22:352921,26:352924,26:352921,32:35084,32:81650,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780444.mp4	leg=32:81650,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790645.mp4
-O Céu Não Pode Esperar (2010)	dub=18:44219,20:216799,22:317075,22:317074,26:317075,26:317074,32:28768,32:81655,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778855.mp4	leg=32:81655,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790677.mp4
+O Céu Não Pode Esperar	dub=32:28768,32:81655,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778855.mp4	leg=32:81655,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790677.mp4
+O Céu Não Pode Esperar (2010)	dub=18:44219,20:216799,22:317075,22:317074,26:317075,26:317074
 O Céu Não Pode Esperar (2023)	dub=18:1089835,20:258409
 O Céu Não Sabe Meu Nome (2024)	dub=22:393039,22:393038,26:393039,26:393038,32:312567,32:312575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800948.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801201.mp4	leg=32:312557,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800900.mp4
-O Céu Pode Esperar (1978)	dub=18:12185,22:142424,26:142424,32:34301
-O Céu Pode Esperar (2001)	dub=18:16300,20:261492,32:34301,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780429.mp4
+O Céu Pode Esperar	dub=32:34301,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780429.mp4
+O Céu Pode Esperar (1978)	dub=18:12185,22:142424,26:142424
+O Céu Pode Esperar (2001)	dub=18:16300,20:261492
 O Céu Que Nos Protege (1990)	dub=18:24016,22:101661,26:101661,32:28682,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779061.mp4
 O Céu se Enganou	dub=18:3064
 O Chacal (1997)	dub=18:4824,20:1982,22:104424,26:104424,32:5467,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804068.mp4
@@ -581,9 +597,10 @@ O Clube dos Corações Partidos (2000)	dub=18:22597
 O Clube dos Meninos Bilionários (2018)	dub=18:385360,20:64931,22:27002,26:27002,32:28702,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779153.mp4
 O Clube dos Milagres (2023)	dub=18:830721,20:217486,22:236316,22:236314,26:236316,26:236314,32:17462,32:81481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776220.mp4	leg=32:81481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790790.mp4
 O Clube dos Prazeres	dub=18:128452
+O Cobrador de Dívidas	dub=32:311325,32:5471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800646.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800261.mp4	leg=32:309792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800258.mp4
 O Cobrador de Dívidas 2 (2020)	dub=18:647785,20:260561,22:84600,26:84600,32:5475,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804129.mp4
-O Cobrador de Dívidas (2018)	dub=18:513691,22:388396,22:388395,26:388396,26:388395,32:5471,32:309792
-O Cobrador de Dívidas (2026)	dub=18:1630409,20:303183,32:311325,32:5471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800646.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800261.mp4	leg=32:309792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800258.mp4
+O Cobrador de Dívidas (2018)	dub=18:513691,22:388396,22:388395,26:388396,26:388395
+O Cobrador de Dívidas (2026)	dub=18:1630409,20:303183
 O Cobrador de Impostos (2020)	dub=18:531499,20:65340,22:89017,26:89017,32:5487,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804267.mp4	leg=20:158114
 O Código (2012)	dub=18:72387,22:374303,22:98621,26:374303,26:98621,32:5495,32:253305,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804337.mp4	leg=32:253305,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795426.mp4
 O Codigo da Honra	dub=32:302917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798617.mp4
@@ -594,10 +611,12 @@ O Código Tarantino (2006)	dub=18:183766,20:283676,22:319852,26:319852,32:38758,
 O Coelhinho de Veludo (2023)	dub=18:1186957,20:173068,22:229158,22:229139,26:229158,26:229139,32:57353,32:10273,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785635.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774475.mp4	leg=32:81477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790758.mp4
 o Coelho de Brinquedo e a Máquina do Tempo	dub=18:168875,32:10270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774473.mp4
 O Cofre	dub=18:416160
-O Coiote (2013)	dub=18:505394,20:40742,22:33365,26:33365,32:28713
-O Coiote (2019)	dub=20:951,32:28713,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778847.mp4
+O Coiote	dub=32:28713,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778847.mp4
+O Coiote (2013)	dub=18:505394,20:40742,22:33365,26:33365
+O Coiote (2019)	dub=20:951
 O Colar de Coralina	dub=18:472309,22:349052,26:349052,32:38753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781277.mp4
-O Colecionador	dub=18:1145568,18:207270
+O Colecionador	dub=18:1145568
+O Colecionador [207270]	dub=18:207270
 O Colecionador de Corpos 1	dub=22:21787,26:21787,32:50260,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783905.mp4
 O Colecionador de Corpos 2 (2012)	dub=18:134597,20:272489,22:21788,26:21788,32:50266,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783957.mp4
 O Colecionador de Corpos (2009)	dub=18:21407,20:272488
@@ -626,8 +645,9 @@ O Computador de Tênis	dub=18:29228,22:352096,26:352096,32:28724,http://encontre
 O Concerto Maldito, Sinfonia do Mal (2023)	dub=18:845643,20:238353,22:261650,22:261649,26:261650,26:261649
 O Concurso (2013)	dub=18:210802,20:1854
 O Conde (2023)	dub=18:991708,20:159388,22:215057,22:215056,26:215057,26:215056,32:57350,32:50270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785607.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783984.mp4	leg=32:81516,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790669.mp4
-O Conde de Monte Cristo (2002)	dub=18:11362,20:1983,22:309311,22:309310,26:309311,26:309310,32:5485,32:81521
-O Conde de Monte Cristo (2024)	dub=18:1084736,20:254542,32:57356,32:5485,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785658.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804231.mp4	leg=32:81521,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790637.mp4
+O Conde de Monte Cristo	dub=32:57356,32:5485,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785658.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804231.mp4	leg=32:81521,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790637.mp4
+O Conde de Monte Cristo (2002)	dub=18:11362,20:1983,22:309311,22:309310,26:309311,26:309310
+O Conde de Monte Cristo (2024)	dub=18:1084736,20:254542
 O Confessionário (2019)	dub=20:286716,22:144064,26:144064,32:17485,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776362.mp4
 O Confidente da Rainha	dub=18:423899,22:347294,22:347293,26:347294,26:347293,32:28733,32:81532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779033.mp4	leg=32:81532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790718.mp4
 O Confronto (2001)	dub=18:10796,20:1984,22:97191,26:97191,32:5497,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804376.mp4
@@ -636,8 +656,9 @@ O Conselheiro do Amor (2023)	dub=18:1069717,20:298262,22:378722,26:378722,32:255
 O Conselheiro do Crime (2013)	dub=18:109091,20:287545,22:101179,26:101179,32:45137,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782716.mp4
 O Contador 2 (2025)	dub=18:870028,20:262549,22:325107,22:325106,26:325107,26:325106,32:57360,32:21626,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785682.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777656.mp4	leg=32:81526,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790694.mp4
 O Contador (2016)	dub=20:1985,20:2319,22:318575,22:318557,26:318575,26:318557,32:5500,32:81537,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804408.mp4	leg=32:81537,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790741.mp4
-O Contador de Cartas (2021)	dub=18:643532,22:160624,22:160434,26:160624,26:160434,32:28735	leg=20:158113
-O Contador de Cartas (2022)	dub=20:125309,32:28735,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779126.mp4
+O Contador de Cartas	dub=32:28735,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779126.mp4
+O Contador de Cartas (2021)	dub=18:643532,22:160624,22:160434,26:160624,26:160434	leg=20:158113
+O Contador de Cartas (2022)	dub=20:125309
 O Contato (2002)	dub=18:89739
 O Conto (2018)	dub=18:369523,22:211925,22:21059,26:211925,26:21059,32:28738,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779145.mp4
 O Conto da Princesa Kaguya	dub=18:149871,22:281753,26:281753,32:10277,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774478.mp4
@@ -662,7 +683,8 @@ O Corcel Negro (1979)	dub=20:91368,22:20402,26:20402,32:10286,http://encontreaqu
 O Corcunda de Notre Dame (1996)	dub=18:10545,20:21077,18:229389,22:110824,26:110824,32:10297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774537.mp4
 O Corcunda de Notre Dame II – O Segredo do Sino (2002)	dub=18:12448,20:21078,22:110825,26:110825,32:10293,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774508.mp4
 O Coreto (2025)	dub=18:1542309,20:306486,22:397616,26:397616,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801609.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802137.mp4
-O Coro	dub=18:286519,22:335763,22:335762,26:335763,26:335762,32:28745,32:81571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779189.mp4	leg=32:81571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790944.mp4
+O Coro	dub=32:28745,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779189.mp4	leg=32:81571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790944.mp4
+O Coro [286519]	dub=18:286519,22:335763,22:335762,26:335763,26:335762,32:28745,32:81571
 O Corpo [111083]	leg=18:111083.mp4?lang=leg
 O Corpo (2024)	dub=18:1198877,20:295325,18:683784
 O Corpo Aberto (2022)	dub=18:1023156,20:269123
@@ -691,7 +713,8 @@ O Crime Não Descansa (2022)	dub=18:856433,22:292309,22:292308,26:292309,26:2923
 O Crime Não Descansa: A Vingança (2023)	dub=18:1152051,20:307410,22:399555,22:399552,26:399555,26:399552,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802023.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805198.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801889.mp4
 O Crime Não Tira Férias (2023)	dub=18:1160314,20:248981,22:288819,22:288818,26:288819,26:288818,32:5515,32:81597,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804031.mp4	leg=32:81597,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790709.mp4
 O Cristal Encantado	dub=18:11639,22:309875,26:309875,32:34295,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780373.mp4
-O Crítico (2022)	dub=18:992940,18:1018931,22:343937,22:343936,26:343937,26:343936,32:81609	leg=20:257725,32:81609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790787.mp4
+O Crítico	dub=18:1018931,32:81609	leg=32:81609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790787.mp4
+O Crítico (2022)	dub=18:992940,22:343937,22:343936,26:343937,26:343936	leg=20:257725
 O Crítico (2024)	leg=20:261345
 O Cruel Ministério da Guerra	dub=22:261691,26:261691,32:81606	leg=32:81606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790759.mp4
 O Cruzeiro dos Tigres	dub=18:51909
@@ -763,16 +786,19 @@ O Despertar de Sukhee	leg=18:945337.mp4?lang=leg
 O Despertar de Um Assassino	dub=22:387069,22:387068,26:387069,26:387068,32:308809,32:308831,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805163.mp4	leg=32:308831,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800191.mp4
 O Despertar de um Homem (1993)	dub=18:8092,22:101355,26:101355,32:28805,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779122.mp4
 O Despertar de Um Mestre (2018)	dub=18:788024,20:255255,22:311860,22:311859,26:311860,26:311859,32:5536,32:81728,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804222.mp4	leg=32:81728,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790769.mp4
-O Despertar de uma Paixao (2006)	dub=18:14202,32:5528,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804155.mp4	leg=32:81722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790720.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790742.mp4
-O Despertar de Uma Paixão (2023)	dub=18:1072551,20:249515,22:316413,22:316412,26:316413,26:316412,32:5528,32:81722
+O Despertar de uma Paixão	dub=32:5528,32:81722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804155.mp4	leg=32:81722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790720.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790742.mp4
+O Despertar de uma Paixao (2006)	dub=18:14202
+O Despertar de Uma Paixão (2023)	dub=18:1072551,20:249515,22:316413,22:316412,26:316413,26:316412
 O Despertar de Valerie	dub=18:384140,22:316411,22:316410,26:316411,26:316410,32:28796,32:81733,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779078.mp4	leg=32:81733,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790803.mp4
 O Despertar do CEO	dub=32:303433	leg=32:303433,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799199.mp4
-O Despertar do Mal (2022)	dub=20:288763,18:1007205,18:177552
+O Despertar do Mal [177552]	dub=18:177552
+O Despertar do Mal (2022)	dub=20:288763,18:1007205
 O Despertar do Psicopata	dub=18:431112
 O Despertar do Tigre	dub=22:162361,22:162360,26:162361,26:162360,32:53166,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784605.mp4
 O Despertar dos Deuses	dub=18:241958,22:334422,22:334421,26:334422,26:334421,32:5524,32:81738,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804121.mp4	leg=32:81738,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790834.mp4
 O Despertar dos Fantasmas (2023)	dub=18:1125102,20:280262,22:356910,22:356909,26:356910,26:356909,32:823,32:81744,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796066.mp4	leg=32:81744,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790865.mp4
-O Despertar dos Poderes	dub=18:1228973,18:1243544,22:305217,22:305216,26:305217,26:305216,32:10306,32:81760,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774602.mp4	leg=32:81760,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790965.mp4
+O Despertar dos Poderes	dub=18:1228973,32:10306,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774602.mp4	leg=32:81760,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790965.mp4
+O Despertar dos Poderes [1243544]	dub=18:1243544,22:305217,22:305216,26:305217,26:305216,32:10306,32:81760
 O Despertar para a Vida (1992)	dub=18:61418,22:127442,26:127442,32:28791,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779042.mp4
 O Despertar para o Natal (2018)	dub=18:552013,22:128564,22:128510,26:128564,26:128510,32:10310,32:81749,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774635.mp4	leg=20:158118,32:81749,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790895.mp4
 O'Dessa (2025)	dub=18:1075456,20:258140,22:316159,22:316158,26:316159,26:316158,32:57793,32:36296,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785594.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780853.mp4	leg=32:84484,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791736.mp4
@@ -901,8 +927,9 @@ O Drama Menstrual de Jane Austen	dub=22:394807,26:394807,32:314123	leg=32:314123
 O Dublê (2024)	dub=18:746036,20:239751,20:238843,22:264476,22:264474,26:264476,26:264474,32:57390,32:5568,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785474.mp4	leg=32:81891,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790997.mp4
 O Dublê do Diabo	dub=18:62630
 O Duelista	dub=18:376565,22:162993,26:162993,32:5572,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804033.mp4
-O Duelo (2016)	dub=18:333386,20:63966,22:286496,22:286495,26:286496,26:286495,32:17571,32:81905
-O Duelo (2024)	dub=18:264736,20:248595,18:1094605,32:57392,32:17571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785506.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776495.mp4	leg=32:81905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791100.mp4
+O Duelo	dub=18:1094605,32:57392,32:17571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785506.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776495.mp4	leg=32:81905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791100.mp4
+O Duelo (2016)	dub=18:333386,20:63966,22:286496,22:286495,26:286496,26:286495
+O Duelo (2024)	dub=18:264736,20:248595
 O Duelo dos Fora da Lei	dub=18:67328
 O Duelo Final (2017)	dub=18:440777,20:1989,22:22055,26:22055,32:5576,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804063.mp4
 O Duende 4 - No Espaço	dub=18:19287
@@ -980,14 +1007,17 @@ O Escorpião Rei 5: O Livro das Almas (2018)	dub=18:522417,20:1925,20:1993,22:34
 O Escritor Fantasma	dub=22:112998,26:112998,32:45190,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782638.mp4
 O Espaço Entre Nós (2017)	dub=20:71631,22:21573,26:21573,32:42412,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782013.mp4
 O Espaço Infinito (2023)	dub=18:1140842,20:166202,22:226075,26:226075,32:28895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778867.mp4
-O Espaços Entre Nós (2021)	dub=18:536728,22:162029,22:162027,26:162029,26:162027,32:28909
-O Espaços entre Nós (2022)	dub=20:126136,32:28909,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778954.mp4
+O Espaços entre Nós	dub=32:28909,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778954.mp4
+O Espaços Entre Nós (2021)	dub=18:536728,22:162029,22:162027,26:162029,26:162027
+O Espaços entre Nós (2022)	dub=20:126136
 O Espanta Tubarões (2004)	dub=18:10555,20:251445,22:393702,22:24314,26:393702,26:24314,32:10327,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774773.mp4
 O Espantalho (2000)	dub=20:21081
 O Espantalho de Amityville (2021)	dub=18:846284
 O Especial	dub=22:318559,22:318558,26:318559,26:318558,32:82018	leg=32:82018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790973.mp4
 O Especialista (1994)	dub=18:2636,22:371917,22:371916,26:371917,26:371916,32:300833,32:5620,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805255.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803981.mp4	leg=32:250491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795260.mp4
-O Espelho (2015)	dub=20:65151,18:365134,18:157547,22:352410,22:352409,26:352410,26:352409,32:45180,32:38773,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782995.mp4	leg=32:38773,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781373.mp4
+O Espelho	dub=18:365134,32:45180,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782995.mp4	leg=32:38773,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781373.mp4
+O Espelho [157547]	dub=18:157547,32:38773,32:45180
+O Espelho (2015)	dub=20:65151,22:352410,22:352409,26:352410,26:352409
 O Espelho (2018)	dub=18:437375
 O Espetacular Homem-Aranha 2: A Ameaça de Electro (2014)	dub=18:102382,20:63925,22:93647,26:93647,32:5628,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804069.mp4
 O Espetacular Homem-Aranha (2012)	dub=18:1930,20:1996,20:63924,22:385022,22:385021,26:385022,26:385021,32:5624,32:307681,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804010.mp4	leg=18:1930.mp4?lang=leg,32:307681,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799858.mp4
@@ -1006,8 +1036,9 @@ O Estado Vs. Jolly	dub=18:412090
 O ESTAGIARIO E O CHEFE DISFARCADO	dub=32:302703	leg=32:302703,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798672.mp4
 O Estágio	dub=22:375241,26:375241,32:253659	leg=32:253659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795298.mp4
 O Estigma (2018)	dub=20:283703,22:104128,26:104128,32:38774,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781397.mp4
-O Estrangeiro (2010)	dub=20:3114,22:382471,22:382470,26:382471,26:382470,32:5640,32:301178
-O Estrangeiro (2017)	dub=20:1997,18:1429348,32:5640,32:301392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797232.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804197.mp4	leg=32:301178,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797204.mp4
+O Estrangeiro	dub=18:1429348,32:5640,32:301392,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797232.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804197.mp4	leg=32:301178,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797204.mp4
+O Estrangeiro (2010)	dub=20:3114,22:382471,22:382470,26:382471,26:382470
+O Estrangeiro (2017)	dub=20:1997
 O Estrangeiro (2025)	dub=20:299389
 O Estrangulador de Boston (2023)	dub=18:881164,20:151336,22:189535,22:189534,26:189535,26:189534,32:57405,32:45194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785598.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782664.mp4	leg=20:158130,32:82041,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791175.mp4
 o Estranho (2008)	dub=18:1074731,20:153404,22:395363,22:395362,26:395363,26:395362,32:21658,32:314667,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777305.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801865.mp4	leg=32:82049,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790779.mp4
@@ -1080,15 +1111,17 @@ O Fantasma	dub=18:27181,22:351004,22:351003,26:351004,26:351003,32:5660,32:82139
 O Fantasma (1996)	dub=18:9826,20:216349
 O Fantasma da Máquina	dub=18:41651
 O Fantasma da Montanha	dub=22:372768,22:372767,26:372768,26:372767,32:251252,32:251231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795382.mp4	leg=32:251231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795143.mp4
-O Fantasma da Opera	dub=18:86962,22:400065,22:400064,26:400065,26:400064,32:45204,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782721.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802093.mp4
-O Fantasma da Ópera (2004)	dub=18:9833,18:46330
+O Fantasma da Opera	dub=18:86962,32:45204,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782721.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802093.mp4
+O Fantasma da Ópera [46330]	dub=18:46330,22:400065,22:400064,26:400065,26:400064,32:45204
+O Fantasma da Ópera (2004)	dub=18:9833
 O Fantasma do Barba Negra (1968)	dub=18:16249
 O Fantasma do Futuro 2: A Inocência	leg=18:12140.mp4?lang=leg
 O Fantasma do Megaplex	dub=18:26450
 O Fantasma do Teatro (2020)	dub=18:790227,20:216776,22:233806,22:233805,26:233806,26:233805,32:50457,32:82144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784071.mp4	leg=32:82144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790986.mp4
 o Fantasma Trapalhão (1998)	dub=18:128449,32:38778,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781420.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806552.mp4
-O Fantasma Vermelho (2021)	dub=18:575842,22:169147,22:169145,26:169147,26:169145,32:37029,32:82149
-O Fantasma Vermelho (2022)	dub=20:128467,32:37029,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781092.mp4	leg=32:82149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791019.mp4
+O Fantasma Vermelho	dub=32:37029,32:82149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781092.mp4	leg=32:82149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791019.mp4
+O Fantasma Vermelho (2021)	dub=18:575842,22:169147,22:169145,26:169147,26:169145
+O Fantasma Vermelho (2022)	dub=20:128467
 o Fantasminha Camarada	dub=32:34328,32:308650,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780174.mp4	leg=32:308650,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800209.mp4
 O Fantástico Halloween do Tubacão	dub=22:136809,22:136802,26:136809,26:136802,32:256201,32:82154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796725.mp4	leg=32:82154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791049.mp4
 O Fantástico Mundo de Blaze (2022)	dub=18:767254,20:248147,22:284554,22:284553,26:284554,26:284553,32:28929,32:82159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779071.mp4	leg=32:82159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791080.mp4
@@ -1168,11 +1201,13 @@ O Foragido	dub=18:9417,22:97196,26:97196,32:5669,http://encontreaquix.org:80/mov
 O Forasteiro 2	dub=18:18070
 O Forasteiro (2003)	dub=18:18248,18:790104
 O Fotógrafo de Mauthausen (2018)	dub=20:3115.mkv,22:22057,26:22057,32:28979,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779074.mp4
-O Franco Atirador (1978)	dub=18:11778,22:352231,22:352230,26:352231,26:352230,32:37038,32:82242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781144.mp4	leg=32:82242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791166.mp4
+O Franco Atirador	dub=32:37038,32:82242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781144.mp4	leg=32:82242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791166.mp4
+O Franco Atirador (1978)	dub=18:11778,22:352231,22:352230,26:352231,26:352230
 O Franco-Atirador (2015)	dub=18:266396
 O Freelancer O Homem Por Trás da Foto	dub=22:354179,26:354179,32:82231	leg=32:82231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791104.mp4
 O Frio da Morte (2025)	dub=22:350369,26:350369,32:82247	leg=18:1235746.mp4?lang=leg,20:276158,32:82247,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791197.mp4
-O Fugitivo	dub=18:5503,18:29740,22:42927,26:42927,32:5672,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804014.mp4
+O Fugitivo	dub=18:5503,32:5672,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804014.mp4
+O Fugitivo [29740]	dub=18:29740,22:42927,26:42927,32:5672
 O Fundo do Mar	dub=18:20416
 O Funeral do Nosso Melhor Amigo	dub=18:138222
 O Furioso (2017)	dub=18:415381,22:44611,26:44611,32:34338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780235.mp4
@@ -1184,7 +1219,8 @@ O.G. (2018)	dub=18:506558,22:145357,22:145354,26:145357,26:145354,32:30064,32:84
 O Galã (2019)	dub=18:575645,20:286705,22:33528,26:33528,32:17621,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776570.mp4
 O GALA CORRE ATRAS	dub=32:302592,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798351.mp4
 O Galinho Chicken Little	dub=18:9982,22:340472,22:340471,26:340472,26:340471,32:10366,32:82262,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774546.mp4	leg=32:82262,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790853.mp4
-O Gângster (1975)	dub=18:4982,20:91328,22:310267,22:310266,26:310267,26:310266,32:21667,32:82379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777362.mp4	leg=32:82379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791169.mp4
+O Gângster	dub=32:21667,32:82379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777362.mp4	leg=32:82379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791169.mp4
+O Gângster (1975)	dub=18:4982,20:91328,22:310267,22:310266,26:310267,26:310266
 O Gângster (2007)	dub=20:304344
 O Gângster Nômade (2021)	dub=20:239498,20:73887,22:111461,26:111461,32:5724,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804067.mp4
 O Gângster, o Policial e o Diabo (2019)	dub=18:581528,20:42421,22:385024,22:385023,26:385024,26:385023,32:5676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804042.mp4
@@ -1287,17 +1323,20 @@ O Grande Urso	dub=18:67762
 O Grande Xerife	dub=18:232518,22:141510,26:141510,32:35102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780568.mp4
 O Grão	dub=22:382663,26:382663,32:301319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797119.mp4
 O Grilo e a Formiga (2023)	dub=18:676575,20:288756,22:367418,22:367417,26:367418,26:367417,32:98275,32:98360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794810.mp4	leg=32:98360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794665.mp4
-O Grinch (2000)	dub=18:8871,20:310363,22:319163,22:319162,26:319163,26:319162,32:17674,32:10381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776287.mp4
-O Grinch (2018)	dub=18:360920,20:41856,20:308936,32:57455,32:10381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785491.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774713.mp4	leg=32:82367,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791072.mp4
+O Grinch	dub=32:57455,32:10381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785491.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774713.mp4	leg=32:82367,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791072.mp4
+O Grinch (2000)	dub=18:8871,20:310363,22:319163,22:319162,26:319163,26:319162,32:17674,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776287.mp4
+O Grinch (2018)	dub=18:360920,20:41856,20:308936
 O Grinch - Musical (2020)	dub=18:762951,20:64888,22:185262,22:185261,26:185262,26:185261,32:53177,32:82368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784683.mp4	leg=32:82368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791103.mp4
 O Grito 2 (2006)	dub=18:1975,22:384704,22:384703,26:384704,26:384703,32:50472,32:307406,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784157.mp4	leg=32:307406,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799553.mp4
 O Grito (2020)	dub=18:465086,20:833,22:396223,22:396222,26:396223,26:396222,32:50477,32:307405,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784183.mp4	leg=32:307405,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799519.mp4
 O Grito 3 (2009)	dub=18:1977,22:384706,22:384705,26:384706,26:384705,32:50478,32:307404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784211.mp4	leg=32:307404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799489.mp4
 O Grito da Morte	dub=18:340185
 O Grupo (2022)	dub=18:1003264,20:269023
-O Guarda-Costas (1992)	dub=18:619,20:239948,18:20256,22:395290,22:339942,26:395290,26:339942,32:5712,32:82362
+O Guarda-Costas	dub=18:5228,32:5712,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804441.mp4	leg=32:82362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791043.mp4
+O Guarda-Costas [20256]	dub=18:20256,32:5712,32:82362
+O Guarda-Costas (1992)	dub=18:619,20:239948,22:395290,22:339942,26:395290,26:339942
 O Guarda-Costas 2 (2007)	dub=18:20264,20:299452
-O Guarda-Costas (2004)	dub=20:299451,18:5228,32:5712,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804441.mp4	leg=32:82362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791043.mp4
+O Guarda-Costas (2004)	dub=20:299451
 O Guarda-Costas em Ação (1994)	dub=18:18674,20:286719,22:100350,22:21066,26:100350,26:21066,32:17678,32:29038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776334.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779056.mp4
 O Guarda de Auschwitz	dub=18:598824,22:42509,26:42509,32:29034,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779024.mp4
 O Guardião	dub=22:354246,22:354245,26:354246,26:354245,32:5715,32:82373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803979.mp4	leg=32:82373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791136.mp4
@@ -1324,7 +1363,8 @@ O HERDEIRO E SUA DEUSA APEGADA	dub=32:302602,http://encontreaquix.org:80/movie/3
 O Herdeiro Perdido Nas Vesperas De Retomar Tudo	dub=22:389608,26:389608,32:303396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799246.mp4
 O HERDEIRO QUE ME PERSEGUIU	dub=32:301581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797544.mp4
 O Herdeiro Salvo	dub=32:303376	leg=32:303376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799062.mp4
-O Heroi	dub=18:218202,18:425751,22:291839,26:291839,32:29043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779077.mp4
+O Heroi	dub=18:218202,32:29043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779077.mp4
+O Heroi [425751]	dub=18:425751,22:291839,26:291839,32:29043
 O Heroi Cuco	dub=22:30560,26:30560,32:10374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774644.mp4
 O Herói da Família	dub=18:29339,22:384667,22:384666,26:384667,26:384666,32:307378,32:307408,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799612.mp4	leg=32:307408,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799613.mp4
 O Herói de Bucha (2024)	dub=18:1219063,20:296845,22:377999,22:377998,26:377999,26:377998,32:254670,32:254793,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796071.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796296.mp4	leg=32:254658,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796049.mp4
@@ -1452,7 +1492,8 @@ O Impostor (2022)	dub=18:928725,20:240081,18:255157,22:267964,22:267963,26:26796
 O Impostor Mascarado (2022)	dub=18:1046529,20:145913,22:181155,22:181152,26:181155,26:181152,32:82548	leg=32:82548,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791076.mp4
 o Impulso e a Razão	dub=32:251736,32:254790,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795175.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796218.mp4
 O Incrível Homem que Derreteu	dub=18:40231
-O Incrível Hulk (1977)	dub=18:1724,20:2013,18:65294,22:391911,22:391910,26:391911,26:391910,32:5772,32:311885,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804011.mp4	leg=18:1724.mp4?lang=leg,32:311885,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800632.mp4
+O Incrível Hulk	dub=18:65294,32:5772,32:311885,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804011.mp4	leg=32:311885,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800632.mp4
+O Incrível Hulk (1977)	dub=18:1724,20:2013,22:391911,22:391910,26:391911,26:391910	leg=18:1724.mp4?lang=leg
 O Incrível Hulk (2008)	dub=20:296531
 O Incrível Hulk da Marvel: Onde os Monstros Habitam (2016)	dub=20:63926
 O Incrível Mágico Burt Wonderstone	dub=18:124459,22:318531,26:318531,32:17735,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776299.mp4
@@ -1469,14 +1510,16 @@ O Inferno de Gabriel - Parte 3	leg=18:761053.mp4?lang=leg
 O Inferno em Chamas	dub=18:494635
 O Inferno Pode Esperar (2023)	dub=18:1152534,20:289036,22:368190,22:368189,26:368190,26:368189,32:99198,32:99067,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794480.mp4	leg=32:99067,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794568.mp4
 O Infiltrado (2022)	dub=18:818893,20:267116,22:301835,26:301835,32:37050,32:82561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780849.mp4	leg=32:82561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791170.mp4
-O Informante (1999)	dub=18:9008,20:2015,22:104363,22:95536,26:104363,26:95536,32:29113,32:29108,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779120.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779095.mp4
+O Informante	dub=32:29108,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779095.mp4
+O Informante (1999)	dub=18:9008,20:2015,22:104363,22:95536,26:104363,26:95536,32:29113,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779120.mp4
 O Informante (2019)	dub=18:466081,20:21484
 O Início Do Mundo De Greg: Um Filme Original (2023)	dub=18:928833,20:217511,22:237996,22:237995,26:237996,26:237995,32:10393,32:82585,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774485.mp4	leg=32:82585,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790860.mp4
 O Inimaginável	dub=18:518502
 O Inimigo ao Meu Redor (2019)	dub=18:545330
 O Inimigo Está Por Perto (2023)	dub=18:1124272,20:265986,22:330420,22:330419,26:330420,26:330419,32:50512,32:82565,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783878.mp4	leg=32:82565,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791199.mp4
 O Inominável Retorno	dub=18:29098,22:316430,26:316430,32:50517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783906.mp4
-O Inquilino (2006)	dub=20:260560,18:26437,22:320908,26:320908,32:45260,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782654.mp4
+O Inquilino	dub=18:26437,32:45260,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782654.mp4
+O Inquilino (2006)	dub=20:260560,22:320908,26:320908
 O Inquilino (2009)	dub=18:15052
 O Instituto (2017)	dub=18:416166,22:336671,22:336670,26:336671,26:336670,32:50522,32:82570,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783932.mp4	leg=32:82570,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791230.mp4
 O Instituto da Magica	dub=20:65160
@@ -1484,8 +1527,9 @@ O Instituto de Mágica	dub=22:87146,26:87146,32:17742,http://encontreaquix.org:8
 O Internato (2018)	dub=18:531145,22:29109,26:29109,32:50527,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783961.mp4
 O Interrogatório (2020)	dub=18:373858,20:287603,22:192515,22:192514,26:192515,26:192514,32:21695,32:82575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777514.mp4	leg=32:82575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790798.mp4
 O Intruso (2014)	dub=18:136835,20:299979,22:404152,22:21642,26:404152,26:21642,32:45266,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782713.mp4	leg=18:1554956.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806351.mp4
-O Invasor (2001)	dub=18:53960,22:343049,26:343049,32:45270
-O Invasor (2002)	dub=20:287597,32:45270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782743.mp4
+O Invasor	dub=32:45270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782743.mp4
+O Invasor (2001)	dub=18:53960,22:343049,26:343049
+O Invasor (2002)	dub=20:287597
 O Invasor Americano	dub=22:348072,22:348071,26:348072,26:348071,32:82580	leg=32:82580,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790830.mp4
 O Invencível Homem de Ferro	dub=18:13647
 O INVENCIVEL TARDIO	dub=32:301464,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797730.mp4
@@ -1493,7 +1537,8 @@ O Invisivel	dub=22:21069,26:21069,32:29119,http://encontreaquix.org:80/movie/3ll
 O Irlandês	dub=18:398978,22:108557,26:108557,32:29124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779186.mp4
 O IRMAO DELES PERDIDO NO ESPACO - SEU IRMAO PERDIDO NO ESPACO	dub=32:301586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797717.mp4
 O Irmão Desaparecido	dub=18:32540
-O Jantar	dub=18:65485,18:401546
+O Jantar	dub=18:65485
+O Jantar [401546]	dub=18:401546
 O Jantar Está Servido (2020)	dub=18:669770,20:186703,22:230153,22:230130,26:230153,26:230130,32:50537,32:82590,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784007.mp4	leg=32:82590,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790890.mp4
 O Jardim da Fé (2021)	dub=18:814094,20:74121,22:134057,22:134037,26:134057,26:134037,32:29114,32:82601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779141.mp4	leg=20:158143,32:82601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790945.mp4
 O Jardim das Aflições (2017)	dub=18:423303,22:21071,26:21071,32:29161,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779049.mp4
@@ -1512,7 +1557,8 @@ O Jogo da Espionagem (2022)	dub=18:872542,20:239549,20:222653,22:250664,22:25066
 O Jogo da Garrafa (2024)	dub=18:1030983,20:257282,22:313604,22:313602,26:313604,26:313602,32:57479,32:50532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785667.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783987.mp4	leg=20:257730,20:261346,32:82617,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791047.mp4
 O Jogo da Imitação (2014)	dub=18:205596,20:274045,22:21073,26:21073,32:29146,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778923.mp4
 O Jogo da Invocação (2023)	dub=18:926599,20:239441,20:218807,22:246165,22:241570,26:246165,26:241570,32:50542,32:82622,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784029.mp4	leg=32:82622,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791078.mp4
-O Jogo da Morte (1978)	dub=20:63900,18:121377,22:255990,22:98642,26:255990,26:98642,32:5792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804165.mp4
+O Jogo da Morte	dub=18:121377,32:5792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804165.mp4
+O Jogo da Morte (1978)	dub=20:63900,22:255990,22:98642,26:255990,26:98642
 O Jogo da Morte 2 (1981)	dub=20:63901,22:98643,26:98643,32:5788,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804132.mp4
 O Jogo da Morte (2021)	dub=20:232881
 O Jogo da Morte (2024)	dub=18:714567
@@ -1541,10 +1587,12 @@ O Jovem Kieslowski (2014)	dub=18:273912,20:286704,22:89742,26:89742,32:17746,htt
 O Jovem Messias (2016)	dub=18:318850,20:6079,22:110744,26:110744,32:40944,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805381.mp4
 O Jovem Mestre do Kung Fu	dub=18:11563
 O JOVEM SANTO DA ESPADA	dub=32:302048	leg=32:302048,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797972.mp4
-O Jovem Viking (2018)	dub=22:157419,22:157417,26:157419,26:157417,32:53167,32:82668	leg=20:158144
-O Jovem Viking (2022)	dub=20:121109,32:53167,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784635.mp4	leg=32:82668,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791030.mp4
-O Juiz (1995)	dub=18:9482,22:102487,22:102486,26:102487,26:102486,32:34360,32:29153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780434.mp4
-O Juiz (2014)	dub=18:205587,32:29153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778985.mp4
+O Jovem Viking	dub=32:53167,32:82668,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784635.mp4	leg=32:82668,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791030.mp4
+O Jovem Viking (2018)	dub=22:157419,22:157417,26:157419,26:157417	leg=20:158144
+O Jovem Viking (2022)	dub=20:121109
+O Juiz	dub=32:29153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778985.mp4
+O Juiz (1995)	dub=18:9482,22:102487,22:102486,26:102487,26:102486,32:34360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780434.mp4
+O Juiz (2014)	dub=18:205587
 O Juízo	dub=18:510550,22:144880,26:144880,32:50564,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783790.mp4
 O Julgamento (2010)	dub=18:280,18:49057,22:320909,26:320909,32:29163,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779069.mp4
 O Julgamento de Paris	dub=18:13996
@@ -1598,8 +1646,9 @@ O Lendário Cão Guerreiro (2022)	dub=18:366672,20:239547,20:143557,22:176813,22
 O LENDARIO VIDENTE DE TESOUROS	dub=32:301588,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797298.mp4
 O Lenhador (2004)	dub=20:306803,18:1244563,22:127449,26:127449,32:29181,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779156.mp4
 O Leonardo Perdido (2021)	dub=18:822099,22:189922,22:189889,26:189922,26:189889,32:82709	leg=32:82709,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790897.mp4
-O Limite da Traição (1987)	dub=18:651070,20:153411,22:37895,26:37895,32:45280
-O Limite da Traição (2020)	dub=20:959,18:20287,20:126656,32:57509,32:45280,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785447.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782800.mp4
+O Limite da Traição	dub=18:20287,20:126656,32:57509,32:45280,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785447.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782800.mp4
+O Limite da Traição (1987)	dub=18:651070,20:153411,22:37895,26:37895
+O Limite da Traição (2020)	dub=20:959
 O LIMITE DO AMOR	dub=32:301629,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797641.mp4
 O Limite do Medo	dub=18:13548
 O Limite do Prazer	dub=18:976912,22:343215,22:343214,26:343215,26:343214,32:45283,32:82700,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782831.mp4	leg=32:82700,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791271.mp4
@@ -1627,16 +1676,18 @@ O Lobo de Wall Street (2013)	dub=18:106646,20:2325.mkv,22:104427,26:104427,32:29
 O Lobo E O Leão (2021)	dub=18:780382,20:145890,22:180641,22:180627,26:180641,26:180627,32:57518,32:53188,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785508.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784762.mp4	leg=32:82745,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791125.mp4
 O Lobo entre Nós	dub=18:575353,22:183738,22:183736,26:183738,26:183736,32:29205,32:82739,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778933.mp4	leg=32:82739,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791095.mp4
 O Lobo Solitário (2021)	dub=18:829294,20:218878,18:686918,22:242185,22:242184,26:242185,26:242184,32:45286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782859.mp4
-O Lobo Viking (2022)	dub=18:788752,22:186491,22:186490,26:186491,26:186490,32:50586,32:82749	leg=20:158149
-O Lobo Viking (2023)	dub=20:148811,32:50586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783960.mp4	leg=32:82749,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791159.mp4
+O Lobo Viking	dub=32:50586,32:82749,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783960.mp4	leg=32:82749,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791159.mp4
+O Lobo Viking (2022)	dub=18:788752,22:186491,22:186490,26:186491,26:186490	leg=20:158149
+O Lobo Viking (2023)	dub=20:148811
 O Lodo (2020)	dub=20:159573
 O Longo Jogo (2024)	dub=22:275508,26:275508,32:82755	leg=18:1079810.mp4?lang=leg,32:82755,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791226.mp4
 O Lorax: Em Busca da Trúfula Perdida	dub=18:73723,22:386817,22:386816,26:386817,26:386816,32:10398,32:308651	leg=32:308651
 O Lorax: Em Busca da Trúfula Perdida (2012)	dub=18:73723,20:277258,32:10398,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774492.mp4	leg=32:308651,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800236.mp4
 O Lugar da Esperança (2020)	dub=18:653708,20:160213,22:223877,22:223876,26:223877,26:223876,32:29206,32:82754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778964.mp4	leg=32:82754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791191.mp4
 O Lugar Onde Tudo Termina (2013)	dub=18:97367
-O Lutador (1997)	dub=18:12163,22:318561,22:318560,26:318561,26:318560,32:82771,32:256165
-O Lutador (2006)	dub=20:267481,32:256165,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805196.mp4	leg=32:82771,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791291.mp4
+O Lutador	dub=32:256165,32:82771,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805196.mp4	leg=32:82771,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791291.mp4
+O Lutador (1997)	dub=18:12163,22:318561,22:318560,26:318561,26:318560
+O Lutador (2006)	dub=20:267481
 O Lutador De Auschwitz	dub=18:845875,22:194453,22:194452,26:194453,26:194452,32:29220,32:82766,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779059.mp4	leg=32:82766,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791269.mp4
 O Macaco (2025)	dub=18:1124620,20:259084,22:319069,22:319068,26:319069,26:319068,32:50591,32:82761,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783986.mp4	leg=20:261465,32:82761,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791247.mp4
 O Madeireiro (2011)	dub=18:676522,20:283679,22:104129,26:104129,32:38817,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781300.mp4
@@ -1701,9 +1752,10 @@ O Massacre 2	dub=18:27764
 O Massacre da Família Manson (2019)	dub=18:619189	leg=18:619189.mp4?lang=leg,20:158151
 O Massacre da Festa do Pijama (2021)	dub=18:818543,20:278429,22:350385,22:350384,26:350385,26:350384,32:50608,32:82827,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784105.mp4	leg=32:82827,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791254.mp4
 O Massacre da Maré Vermelha (2022)	dub=18:1021921,20:254096,22:303586,22:303585,26:303586,26:303585,32:50619,32:82829,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784160.mp4	leg=32:82829,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791275.mp4
-O Massacre da Serra Elétrica (1974)	dub=20:261752,22:394533,22:394532,26:394533,26:394532,32:249276,32:313949
+O Massacre da Serra Elétrica	dub=18:9373,32:249276,32:313949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794761.mp4	leg=32:313949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801170.mp4
+O Massacre da Serra Elétrica (1974)	dub=20:261752,22:394533,22:394532,26:394533,26:394532
 O Massacre da Serra Eletrica 2 (1986)	dub=18:16337,22:21798,26:21798,32:50624,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783812.mp4
-O Massacre da Serra Elétrica (2003)	dub=20:261751,18:9373,32:249276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794761.mp4	leg=32:313949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801170.mp4
+O Massacre da Serra Elétrica (2003)	dub=20:261751
 O Massacre da Serra Elétrica 3 (1990)	dub=18:25018,22:21799,26:21799,32:50629,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783841.mp4
 O Massacre da Serra Elétrica 3D: A Lenda Continua (2013)	dub=18:76617,20:261750
 O Massacre da Serra Elétrica: O Início (2006)	dub=18:10781,20:261754,22:21796,26:21796,32:50613,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784133.mp4
@@ -1714,8 +1766,9 @@ O Massacre do Moinho de Vento (2016)	dub=18:397514,20:275939
 O Massacre em Guernica	dub=18:363841
 O Massacre na Universidade de Idaho (2023)	dub=18:1099501,20:152418,22:197142,26:197142
 O Mata Sete	dub=18:30131,22:395077,22:395076,26:395077,26:395076,32:314425,32:314540,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801235.mp4	leg=32:314540,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801286.mp4
-O Matador (2005)	dub=18:10835,22:299281,22:76700,26:299281,26:76700,32:5842
-O Matador (2017)	dub=18:466190,20:2018,32:5842,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804066.mp4
+O Matador	dub=32:5842,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804066.mp4
+O Matador (2005)	dub=18:10835,22:299281,22:76700,26:299281,26:76700
+O Matador (2017)	dub=18:466190,20:2018
 O Matador de Aluguel (2022)	dub=18:892447,20:217516,22:237986,22:237985,26:237986,26:237985,32:251436,32:45291,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804695.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782881.mp4	leg=32:82838,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790963.mp4
 O Matador de Elite	dub=18:60404
 O Matador: Missão Resgate (2022)	dub=18:938008,20:146974,22:182625,22:182624,26:182625,26:182624,32:5847,32:82844,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804095.mp4	leg=20:158153,32:82844,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791036.mp4
@@ -1730,8 +1783,9 @@ O Mediador	dub=18:1414022,22:94236,26:94236,32:29271,http://encontreaquix.org:80
 O Mediador (2020)	dub=18:735129,20:42433
 O Medico Chefe e o Papai do meu Bebe	dub=32:302908	leg=32:302908,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798941.mp4
 O Medo Atrás da Tela (2024)	dub=18:1365953,20:295288,22:375705,22:375704,26:375705,26:375704,32:253691,32:254794,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795432.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796324.mp4	leg=32:253380,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795365.mp4
-O Melhor Amigo (2021)	dub=18:869617,20:263966,20:65568,22:387280,22:329336,26:387280,26:329336,32:38828,32:82853	leg=20:158155
-O Melhor Amigo (2025)	dub=20:265566,32:57532,32:38828,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785601.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781389.mp4	leg=32:82853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791118.mp4
+O Melhor Amigo	dub=32:57532,32:38828,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785601.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781389.mp4	leg=32:82853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791118.mp4
+O Melhor Amigo (2021)	dub=18:869617,20:263966,20:65568,22:387280,22:329336,26:387280,26:329336	leg=20:158155
+O Melhor Amigo (2025)	dub=20:265566
 O Melhor Amigo da Noiva (2008)	dub=18:10761,20:254246,22:20750,26:20750,32:17772,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776208.mp4
 O MELHOR AMIGO DO MEU PAI ME FEZ SUA ESPOSA BILIONARIA	dub=32:303160,32:302284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799318.mp4	leg=32:302284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798267.mp4
 O Melhor Amigo do Papai Noel	dub=18:48844
@@ -1739,8 +1793,9 @@ O Melhor da Neve (2022)	dub=18:1023795,20:145787,22:180571,22:180570,26:180571,2
 O Melhor da Neve LEG (2022)	leg=20:145974
 O Melhor de Mim (2014)	dub=18:239571,20:306804,22:148680,26:148680,32:29275,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778975.mp4
 O Melhor de Nós Dois (2025)	dub=18:1238379,20:279538,22:354173,22:354172,26:354173,26:354172,32:861,32:82860,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795874.mp4	leg=32:82860,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791184.mp4
+O Melhor do Mundo	dub=18:929569,32:17775,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776238.mp4	leg=32:82865,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791214.mp4
 O Melhor do Mundo [1446943]	dub=18:1446943,22:318109,22:318108,26:318109,26:318108,32:17775,32:82865	leg=18:1446943.mp4?lang=leg
-O Melhor do Mundo (2023)	dub=20:152609,18:929569,32:17775,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776238.mp4	leg=32:82865,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791214.mp4
+O Melhor do Mundo (2023)	dub=20:152609
 O Melhor do Mundo (2025)	dub=18:888768,20:258595,32:300930,32:301183,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796803.mp4	leg=20:261395,32:301183,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796962.mp4
 O Melhor do Show (2000)	dub=18:13785,20:286755,22:120658,26:120658,32:17779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776278.mp4
 O Melhor Espetáculo de Natal de Todos os Tempos (2024)	dub=18:1206617,20:251667,22:298119,22:298118,26:298119,26:298118,32:57542,32:40143,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785659.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781488.mp4	leg=32:82871,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791239.mp4
@@ -1784,8 +1839,10 @@ O Menino no Espelho (2014)	dub=18:254435,20:283685,22:114373,26:114373,32:38832,
 O Menino que Descobriu o Vento (2019)	dub=18:491480,20:2326,22:21451,26:21451,32:29303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779139.mp4
 O Menino Que Matou Meus Pais (2021)	dub=18:800305,20:65563,22:129587,26:129587,32:29308,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779162.mp4
 O Menino Que Queria Ser Rei (2019)	dub=18:454294,20:3183,20:960,22:21452,26:21452,32:57557,32:34373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785743.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780523.mp4
-O Mensageiro (2019)	dub=18:245916,22:394787,22:394786,26:394787,26:394786,32:34374,32:82907
-O Mensageiro (2024)	dub=18:1156379,20:258466,18:582494,32:34374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780556.mp4	leg=32:82907,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791062.mp4
+O Mensageiro	dub=18:582494,32:34374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780556.mp4	leg=32:82907,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791062.mp4
+O Mensageiro [360695]	dub=18:360695,32:34374,32:82907
+O Mensageiro (2019)	dub=18:245916,22:394787,22:394786,26:394787,26:394786
+O Mensageiro (2024)	dub=18:1156379,20:258466
 O Mensageiro do Último Dia (2020)	dub=18:516632,20:42434,22:112011,26:112011,32:57562,32:50643,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785773.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783964.mp4
 O Mentiroso (1997)	dub=18:1624,20:2659,18:394529,22:125646,22:20753,26:125646,26:20753,32:17811,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776530.mp4
 O Menu (2022)	dub=18:593643,20:146971,18:1230684,22:380579,22:380578,26:380579,26:380578,32:57567,32:45307,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785374.mp4	leg=32:82921,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791160.mp4
@@ -1909,8 +1966,9 @@ O Monstro no Armário (2016)	dub=18:353728
 O Monstro que vive em Mim (2023)	dub=18:1081662,20:159654,22:217909,22:217908,26:217909,26:217908,32:50698,32:83042,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783956.mp4	leg=32:83042,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791083.mp4
 O Mordomo da Casa Branca (2013)	dub=18:132363,20:297990,22:139258,26:139258,32:29355,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779054.mp4
 O Mordomo Trapaceiro	dub=18:33730
-O Morro dos Ventos Uivantes (1992)	dub=18:25095,22:371685,22:371684,26:371685,26:371684,32:29362,32:250507
-O Morro dos Ventos Uivantes (2011)	dub=18:9364,32:250916,32:29362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795154.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779196.mp4	leg=32:250507,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795321.mp4
+O Morro dos Ventos Uivantes	dub=32:250916,32:29362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795154.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779196.mp4	leg=32:250507,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795321.mp4
+O Morro dos Ventos Uivantes (1992)	dub=18:25095,22:371685,22:371684,26:371685,26:371684
+O Morro dos Ventos Uivantes (2011)	dub=18:9364
 “O Morro dos Ventos Uivantes” (2026)	dub=18:1316092,20:292834
 O Motorista	dub=18:648043
 O Motorista de Aplicativo (2020)	dub=18:724901,20:159716,22:219679,22:219678,26:219679,26:219678,32:50703,32:83047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784004.mp4	leg=32:83047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791115.mp4
@@ -1961,8 +2019,9 @@ O Natal dos Mitchell	dub=18:746042,22:169758,22:169740,26:169758,26:169740,32:40
 O Natal dos Mitchell 2 A Competição	dub=18:874196,22:169685,22:169680,26:169685,26:169680,32:40201,32:83117,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781864.mp4	leg=32:83117,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791158.mp4
 O Natal dos Padrinhos Magicos (2013)	dub=18:146712
 O Natal Encantado (2019)	dub=18:633761,22:141464,26:141464,32:34388,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780282.mp4
-O Natal Está no Ar (2017)	dub=18:474981,22:31426,26:31426,32:40196
-O Natal Está no Ar (2019)	dub=18:639609,20:278639,32:40196,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781834.mp4
+O Natal Esta No Ar	dub=32:40196,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781834.mp4
+O Natal Está no Ar (2017)	dub=18:474981,22:31426,26:31426
+O Natal Está no Ar (2019)	dub=18:639609,20:278639
 O Natal Extraordinário de Zoey (2021)	dub=18:872130,20:217489,22:237194,22:237182,26:237194,26:237182,32:40192,32:83133,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781806.mp4	leg=32:83133,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791246.mp4
 O Natal Foi Cancelado (2021)	dub=18:899382
 O Natal Magico (1985)	dub=18:13380
@@ -2015,7 +2074,8 @@ O Ônibus Perdido (2025)	dub=18:1236470,20:273867,22:346949,22:346948,26:346949,
 O Operário (2004)	dub=18:4553,22:157985,26:157985,32:45356,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782873.mp4
 O Oposto do Sexo	dub=18:9844,32:306319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799665.mp4	leg=32:306393,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799658.mp4
 O Orfanato (2007)	dub=18:6537,22:380526,22:231363,26:380526,26:231363,32:29408,32:83169,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779402.mp4	leg=32:83169,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791027.mp4
-O Órfão	dub=18:519139,18:651696,22:345091,22:305218,26:345091,26:305218,32:30002,32:84344,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779240.mp4	leg=32:84344,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791571.mp4
+O Órfão	dub=18:519139,32:30002,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779240.mp4	leg=32:84344,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791571.mp4
+O Órfão [651696]	dub=18:651696,22:345091,22:305218,26:345091,26:305218,32:30002,32:84344
 O Otário (2000)	dub=20:286759,18:10642,22:319007,22:319006,26:319007,26:319006,32:17842,32:83172,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776377.mp4	leg=32:83172,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791059.mp4
 O Ourives (2022)	dub=18:999278,20:255464,22:312308,22:312307,26:312308,26:312307,32:50735,32:83178,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784227.mp4	leg=32:83178,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791135.mp4
 O Ouro de Mackenna (1969)	dub=20:153413,20:221961,22:354251,22:354250,26:354251,26:354250,32:35111,32:83183,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780629.mp4	leg=32:83183,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791181.mp4
@@ -2037,11 +2097,13 @@ O Paciente Perdido (2022)	dub=18:1006917,20:145878,22:180632,22:180630,26:180632
 O Paciente Perdido LEG (2022)	leg=20:145978
 O Pacificador	dub=22:386268,22:386267,26:386268,26:386267,32:5895,32:308376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804060.mp4	leg=32:308376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799989.mp4
 O Pacote (2018)	dub=18:503619,20:273333,18:548791,22:20755,26:20755,32:17835,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776310.mp4
-O Pacto (2006)	dub=18:9954,20:245136,18:1656151,22:403849,22:403848,26:403849,26:403848,32:50745,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783910.mp4
+O Pacto	dub=18:797307,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085584.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802143.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802122.mp4
+O Pacto [1656151]	dub=18:1656151
+O Pacto (2006)	dub=18:9954,20:245136,22:403849,22:403848,26:403849,26:403848,32:50745,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783910.mp4
 O Pacto (2011)	dub=18:74998,32:5900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804091.mp4
 O Pacto (2018)	dub=18:517320,20:3117,32:50736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783853.mp4
 O Pacto (2021)	dub=32:29423,32:83177,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779044.mp4	leg=32:83177,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791106.mp4
-O Pacto (2023)	dub=18:882569,20:152542,18:797307,32:57592,32:37047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785583.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781196.mp4	leg=32:83189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791211.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802122.mp4
+O Pacto (2023)	dub=18:882569,20:152542,32:57592,32:37047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785583.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781196.mp4	leg=32:83189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791211.mp4
 O Pacto dos Lobos	dub=18:6312,22:297070,26:297070,32:50747,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783942.mp4
 O PACTO MILENAR	dub=32:301584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797647.mp4
 O Padeiro (2023)	dub=18:823395,20:166203,22:225683,22:225679,26:225683,26:225679,32:5904,32:83192,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804122.mp4	leg=32:83192,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791238.mp4
@@ -2093,7 +2155,8 @@ O Paraíso é Logo Aqui	dub=18:13107,22:382474,22:382473,26:382474,26:382473,32:
 O Páramo (2021)	dub=18:800410,20:91132,22:145919,22:145917,26:145919,26:145917,32:57639,32:50784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785436.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784154.mp4	leg=32:83503,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791092.mp4
 O Parque dos Sonhos (2019)	dub=20:2834,22:318563,22:318562,26:318563,26:318562,32:10434,32:83226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774825.mp4	leg=32:83226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790990.mp4
 O Parque Macabro	dub=18:40341
-O Passado	dub=18:519674,18:66461,22:178557,22:178551,26:178557,26:178551,32:21708,32:83237,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777603.mp4	leg=32:83237,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791085.mp4
+O Passado	dub=18:519674,32:21708,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777603.mp4	leg=32:83237,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791085.mp4
+O Passado [66461]	dub=18:66461,22:178557,22:178551,26:178557,26:178551,32:21708,32:83237
 O Passado (2019)	dub=18:471507
 O Passado Bate à Porta (2024)	dub=18:1252342,20:269117
 O Passado Não Perdoa	dub=18:6643,22:138859,26:138859,32:35107,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780597.mp4
@@ -2211,7 +2274,8 @@ O Poderoso Chefinho (2017)	dub=18:295693,20:1855,22:20405,26:20405,32:10438,http
 O Policial Desconhecido	dub=18:82784,22:395265,22:395264,26:395265,26:395264,32:314431,32:314546,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801415.mp4	leg=32:314546,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801454.mp4
 O Policial do Futuro	dub=18:383140
 o Policial e o Diabo	dub=32:307660,32:307682,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805118.mp4	leg=32:307682,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799885.mp4
-O Porão	dub=18:18496,18:89747
+O Porão	dub=18:18496
+O Porão [89747]	dub=18:89747
 O Porão da Rua do Grito (2025)	dub=18:1033356,20:290795,22:369991,26:369991,32:99866,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794471.mp4
 O Portal do Paraíso	dub=18:10935,22:138881,26:138881,32:35130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780751.mp4
 O Portal Secreto (2023)	dub=18:830896,20:158673,22:212424,22:212423,26:212424,26:212423,32:34400,32:83360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085623.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780371.mp4	leg=32:83360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790992.mp4
@@ -2224,8 +2288,9 @@ O Povo Contra Larry Flynt (1996)	dub=18:1630
 O Pranto do Mal (2024)	dub=18:1299372,20:258232,20:284583,22:316366,22:316365,26:316366,26:316365,32:50775,32:83378,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784099.mp4	leg=20:261374,32:83378,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791152.mp4
 O Prazer de sua Companhia (2006)	dub=18:7839
 O Preço da Ajuda (2020)	dub=18:648371,20:73906,22:88699,26:88699,32:45390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782642.mp4
-O Preço da Família (2022)	dub=18:1000938,22:185831,22:185823,26:185831,26:185823,32:17923,32:83390	leg=20:158166
-O Preço da Família (2023)	dub=20:148713,32:17923,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776663.mp4	leg=32:83390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791243.mp4
+O Preço da Família	dub=32:17923,32:83390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776663.mp4	leg=32:83390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791243.mp4
+O Preço da Família (2022)	dub=18:1000938,22:185831,22:185823,26:185831,26:185823	leg=20:158166
+O Preço da Família (2023)	dub=20:148713
 O Preço da Ganância	dub=18:422821,22:44563,26:44563,32:29547,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779075.mp4
 O Preço da Herança da Vovó (2024)	dub=20:238696,22:264155,22:264154,26:264155,26:264154,32:17927,32:83405,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776704.mp4	leg=32:83405,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791317.mp4
 O Preco da Liberdade (2016)	dub=18:393765,22:380478,22:21087,26:380478,26:21087,32:29542,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779382.mp4
@@ -2246,25 +2311,28 @@ O Preço do Amanhã (2011)	dub=20:2021,18:49530,22:180355,22:20162,26:180355,26:
 O Preço do Desafio	dub=18:29154
 O Preco Do Passado Sera Cobrado	dub=32:303228	leg=32:303228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799046.mp4
 O Preço do Perdão (2022)	dub=20:245876,22:278098,22:278097,26:278098,26:278097,32:29552,32:83426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779097.mp4	leg=32:83426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791041.mp4
-O Preço do Poder (1969)	dub=18:90540,22:223097,22:221919,26:223097,26:221919,32:29575,32:83435
-O Preço do Poder (2021)	dub=18:659715,20:160130,32:29575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779193.mp4	leg=32:83435,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791141.mp4
+O Preço do Poder	dub=32:29575,32:83435,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779193.mp4	leg=32:83435,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791141.mp4
+O Preço do Poder (1969)	dub=18:90540,22:223097,22:221919,26:223097,26:221919
+O Preço do Poder (2021)	dub=18:659715,20:160130
 O Preco do Prazer (2021)	dub=18:881764,22:219676,22:219675,26:219676,26:219675,32:45400,32:83440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782696.mp4	leg=32:83440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791173.mp4
 O Preço do Silêncio (2005)	dub=20:288840.mkv
 O Preço do Silêncio (2018)	leg=20:158167
 O Preço do Talento (2019)	dub=18:512263,20:42441,22:94174,26:94174,32:29570,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779176.mp4	leg=20:158170
 O Preço dos Pecados (2024)	dub=20:309824
 O Preço Que Pagamos (2023)	dub=20:248596,22:286611,22:286610,26:286611,26:286610,32:50794,32:83445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784204.mp4	leg=32:83445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791203.mp4
-O Predador (1987)	dub=18:106,20:238677,22:383004,22:383003,26:383004,26:383003,32:34410,32:301186,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780426.mp4
+O Predador	dub=18:346910,32:97463,32:306364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794210.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799666.mp4	leg=32:301186,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797191.mp4
+O Predador (1987)	dub=18:106,20:238677,22:383004,22:383003,26:383004,26:383003,32:34410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780426.mp4
 O Predador 2	dub=22:21334,26:21334,32:34411,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780450.mp4
 O Predador 2: A Caçada Continua (1990)	dub=18:169,20:238678,22:382844,22:382843,26:382844,26:382843,32:306363,32:301185,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799633.mp4	leg=32:301185,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797009.mp4
-O Predador (2018)	dub=20:836,18:346910,32:34403,32:97463,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780399.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794210.mp4	leg=20:158274,32:301186,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797191.mp4
+O Predador (2018)	dub=20:836,32:34403,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780399.mp4	leg=20:158274
 O Predador 3	dub=22:21336,26:21336,32:34416,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780476.mp4
 O Predador: A Caçada (2022)	dub=18:766507,20:128468,20:152837,22:169140,22:169133,26:169140,26:169133,32:97669,32:250909,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794236.mp4	leg=32:83384,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791186.mp4
 O Predador Alienígena (2023)	dub=20:275596
 O Predestinado (2014)	dub=18:206487,22:395703,22:395702,26:395703,26:395702,32:36244,32:314548,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780977.mp4	leg=32:314548,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801515.mp4
 O Pregador Sinistro	dub=18:475398
-O Presente (2007)	dub=18:14624,20:298260,22:405843,22:405842,26:405843,26:405842,32:45394
-O Presente (2015)	dub=18:328425,18:697809,32:45394,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782668.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084943.mp4
+O Presente	dub=18:697809,32:45394,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782668.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084943.mp4
+O Presente (2007)	dub=18:14624,20:298260,22:405843,22:405842,26:405843,26:405842
+O Presente (2015)	dub=18:328425
 O Presente de Aniversário (2026)	dub=18:1789549,20:308754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805277.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802831.mp4
 O Presente de Natal de Angela (2020)	dub=18:752455,20:42440,22:89508,26:89508,32:10443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774482.mp4
 O PRESENTE DE NATAL DELE SOU EU	dub=32:301552,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797577.mp4
@@ -2278,7 +2346,8 @@ O PRIMEIRO AMOR DO PRINCIPE	dub=32:301738	leg=32:301738,http://encontreaquix.org
 O Primeiro Amor Do Quarterback	dub=32:303192	leg=32:303192,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798912.mp4
 O Primeiro Ano do Resto de Nossas Vidas	dub=18:11557,22:144108,26:144108,32:29584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779232.mp4
 O Primeiro Assalto de Trem	dub=18:11583
-O Primeiro Homem (2011)	dub=18:369972,20:2334,22:21454,26:21454,32:57612,32:29580,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785693.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779214.mp4
+O Primeiro Homem	dub=32:57612,32:29580,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785693.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779214.mp4
+O Primeiro Homem (2011)	dub=18:369972,20:2334,22:21454,26:21454
 O Primeiro Homem (2018)	dub=20:41861,20:239468
 O Primeiro Mentiroso (2009)	dub=18:23082,20:286718,22:128633,26:128633,32:17936,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776224.mp4
 O Primeiro Milhão (2000)	dub=18:14181,22:21088,26:21088,32:29589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779249.mp4
@@ -2304,22 +2373,26 @@ O Prisioneiro (2019)	dub=18:540122	leg=20:158169
 O Problema e um Garoto de Programa Trouble Is A Callboy	dub=32:303105	leg=32:303105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798936.mp4
 O Procurado (2008)	dub=18:8909,20:2022,22:20163,26:20163,32:5932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804396.mp4
 O Professor	dub=18:45192,22:395267,22:395266,26:395267,26:395266,32:29607,32:83452,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779329.mp4	leg=32:83452,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791253.mp4
-O Professor Aloprado (1963)	dub=18:18331,22:350936,22:350935,26:350936,26:350935,32:17957,32:83457
-O Professor Aloprado (1996)	dub=20:40756,32:17957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776477.mp4	leg=32:83457,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791274.mp4
+O Professor Aloprado	dub=32:17957,32:83457,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776477.mp4	leg=32:83457,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791274.mp4
+O Professor Aloprado (1963)	dub=18:18331,22:350936,22:350935,26:350936,26:350935
+O Professor Aloprado (1996)	dub=20:40756
 O Professor Aloprado 2	dub=22:20759,26:20759,32:17954,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776441.mp4
 O Professor Aloprado 2: A Família Klump (2000)	dub=18:12107
 O Professor Aloprado (2008)	dub=18:39038
 O Profeta	dub=18:21575
 O Profissional	dub=18:101,22:318577,26:318577,32:21718,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777187.mp4
-O Programa	dub=18:1336414,22:299798,26:299798,32:83467	leg=32:83467,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791296.mp4
+O Programa	leg=32:83467,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791296.mp4
+O Programa [1336414]	dub=18:1336414,22:299798,26:299798,32:83467
 O Projeto Adam (2022)	dub=18:696806,20:113130,22:151969,22:151968,26:151969,26:151968,32:36253,32:83462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781035.mp4	leg=32:83462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791321.mp4
 O Projeto de Natal	dub=18:428040,22:357585,26:357585,32:17959,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776500.mp4
 O Promotor (2024)	dub=18:1128650,20:279535,22:354176,22:354175,26:354176,26:354175,32:901,32:83477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804729.mp4	leg=32:83477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791381.mp4
 O Próprio Enterro (2023)	dub=18:763165,20:239665,20:159744,22:219939,22:219938,26:219939,26:219938,32:57628,32:29616,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785845.mp4	leg=32:83493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791032.mp4
-O Protetor 2 (2013)	dub=18:110552,22:256784,22:21646,26:256784,26:21646,32:5936
-O Protetor 2 (2018)	dub=18:345887,20:41862,20:2023,32:57623,32:5936,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785813.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804426.mp4
-O Protetor (2005)	dub=18:8982,20:254269,22:198584,22:21647,26:198584,26:21647,32:5940
-O Protetor (2014)	dub=18:156022,20:237588,32:5940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804455.mp4
+O Protetor	dub=32:5940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804455.mp4
+O Protetor 2	dub=32:57623,32:5936,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785813.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804426.mp4
+O Protetor 2 (2013)	dub=18:110552,22:256784,22:21646,26:256784,26:21646
+O Protetor 2 (2018)	dub=18:345887,20:41862,20:2023
+O Protetor (2005)	dub=18:8982,20:254269,22:198584,22:21647,26:198584,26:21647
+O Protetor (2014)	dub=18:156022,20:237588
 O Protetor 3 Capitulo Final (2023)	dub=18:926393
 O Protetor: Capitulo Final (2023)	dub=20:159821,22:221620,22:221619,26:221620,26:221619,32:57633,32:5960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785873.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804079.mp4	leg=32:83472,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791351.mp4
 O Protetor do Irmão (2021)	dub=18:776659,20:220070,22:246441,22:246440,26:246441,26:246440,32:29603,32:83482,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779309.mp4	leg=32:83482,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790998.mp4
@@ -2344,7 +2417,8 @@ O Quarto dos Esquecidos	dub=18:293452
 O Quarto Escuro	dub=18:425931
 O Quarto Passageiro (2022)	dub=18:791333,20:270831,22:341431,22:341430,26:341431,26:341430,32:17963,32:83519,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776520.mp4	leg=32:83519,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791242.mp4
 O Quarto Sábio	dub=18:81268,22:301050,26:301050,32:29635,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779244.mp4
-O Quarto Secreto	dub=18:80184,18:457041,22:113022,22:95991,26:113022,26:95991,32:45409,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782752.mp4
+O Quarto Secreto	dub=18:80184,32:45409,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782752.mp4
+O Quarto Secreto [457041]	dub=18:457041,22:113022,22:95991,26:113022,26:95991,32:45409
 O Que A Natureza Te Conta	dub=22:353504,26:353504,32:83530	leg=32:83530,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791264.mp4
 O que Acontece Depois (2023)	dub=18:970948,20:248904,22:288520,22:288519,26:288520,26:288519,32:42475,32:83540,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782015.mp4	leg=32:83540,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791314.mp4
 O Que Aconteceu com o Rei dos Golfinhos	dub=18:1046532,22:324556,22:324555,26:324556,26:324555,32:83535	leg=32:83535,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791287.mp4
@@ -2403,21 +2477,24 @@ O Rebelde	dub=18:977942
 O Recepcionista (2020)	dub=20:42446,22:97573,26:97573,32:5968,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804144.mp4	leg=20:158172
 O Recomeço	dub=18:75074,22:394789,22:394788,26:394789,26:394788,32:250826,32:314124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795306.mp4	leg=32:314124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801345.mp4
 O RECOMECO AGORA SOU TITIA DO PRINCIPE ARREPENDIDO	dub=32:301753	leg=32:301753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797606.mp4
-O Redentor	dub=18:289198,18:464723
+O Redentor	dub=18:289198
+O Redentor [464723]	dub=18:464723
 O Reencontro (2012)	dub=20:283833,18:101731,22:398534,22:398533,26:398534,26:398533,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801850.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801830.mp4
 O Reencontro da Turma (2024)	dub=18:869597,20:232917,22:256341,22:256340,26:256341,26:256340,32:17980,32:83600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776640.mp4	leg=32:83600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791256.mp4
 O Refém - Atentado em Madri (2023)	dub=18:1053592,20:239604,20:227960,22:254660,22:254659,26:254660,26:254659,32:29674,32:83609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779161.mp4	leg=32:83609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791301.mp4
 O Reformatório Nickel (2024)	dub=18:1028196,20:255468,22:312304,22:312303,26:312304,26:312303,32:57654,32:29662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785527.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779448.mp4	leg=20:261320,32:83606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791279.mp4
 O Refugiado	dub=18:328796,22:21092,26:21092,32:29665,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779475.mp4
+O Refúgio	dub=18:1384071,32:98559,32:98564,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794708.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794737.mp4	leg=32:83642,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791066.mp4
 O Refúgio [1217690]	dub=18:1217690
 O Refúgio [545237]	dub=18:545237,22:367821,22:367820,26:367821,26:367820,32:29669,32:83642
 O Refúgio (2020)	dub=20:42447,32:301189	leg=32:301189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797264.mp4
 O Refúgio (2024)	dub=18:799882,20:292969	leg=20:261308
-O Refúgio (2026)	dub=20:288768,18:1384071,32:98559,32:98564,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794708.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794737.mp4	leg=32:301188,32:83642,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797237.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791066.mp4
+O Refúgio (2026)	dub=20:288768,32:301188	leg=32:301188,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797237.mp4
 O Regresso (2015)	dub=18:281957,20:63967,18:688734,22:98821,26:98821,32:35154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780461.mp4
 O Regresso de Pinóquio	dub=18:300032
 O Regresso do Corcel Negro	dub=18:24883,22:366108,22:366107,26:366108,26:366107,32:97014,32:97082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794055.mp4	leg=32:97082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794022.mp4
-O Rei (2014)	dub=20:64946,18:504949,22:30559,26:30559,32:29676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779185.mp4
+O Rei	dub=18:504949,32:29676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779185.mp4
+O Rei (2014)	dub=20:64946,22:30559,26:30559
 O Rei (2019)	dub=18:8587
 O REI ALFA E SEU AMOR REJEITADO	dub=32:302818	leg=32:302818,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798614.mp4
 O Rei Alfa e Sua Noiva Virgem	dub=32:302898	leg=32:302898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799033.mp4
@@ -2444,15 +2521,17 @@ O Rei dos Assassinos (2023)	dub=18:1024127,20:159673,22:218873,22:218872,26:2188
 O Rei dos Clones (2023)	dub=18:1127211,20:153059,22:199875,22:199874,26:199875,26:199874,32:83654	leg=32:83654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791168.mp4
 O Rei dos Kickboxers	dub=18:68895
 O Rei dos Ladrões	dub=18:36389
-O Rei dos Reis (1961)	dub=18:36362,20:91379,22:324848,22:324847,26:324848,26:324847,32:10460,32:83659
-O Rei dos Reis (2025)	dub=18:1181107,20:262171,32:10460,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774555.mp4	leg=32:83659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791198.mp4
+O Rei dos Reis	dub=32:10460,32:83659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774555.mp4	leg=32:83659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791198.mp4
+O Rei dos Reis (1961)	dub=18:36362,20:91379,22:324848,22:324847,26:324848,26:324847
+O Rei dos Reis (2025)	dub=18:1181107,20:262171
 O Rei e Eu	dub=18:47288
 O Rei e os Trapalhões (1979)	dub=18:303651,20:283695,22:329691,22:64401,26:329691,26:64401,32:38882,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781359.mp4
 O REI GUARDIAO DISCRETO	dub=32:301736	leg=32:301736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797523.mp4
 O Rei Guerreiro (2017)	dub=18:427395,20:2025,22:22531,26:22531,32:5985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804281.mp4
 O Rei Joe	dub=18:53151
+O Rei Leão	dub=32:57669,32:57674,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785621.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785650.mp4	leg=32:83667,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791432.mp4
 O Rei Leao 1	dub=22:20407,26:20407,32:10469,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774621.mp4
-O Rei Leão (1994)	dub=20:257752,20:2837,22:30407,22:30357,26:30407,26:30357,32:57669,32:57674,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785621.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785650.mp4	leg=32:83667,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791432.mp4
+O Rei Leão (1994)	dub=20:257752,20:2837,22:30407,22:30357,26:30407,26:30357
 O Rei Leao 2	dub=22:20408,26:20408,32:10464,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774589.mp4
 O Rei Leao 2: O Reino de Simba (1998)	dub=18:9732
 O Rei Leão (2019)	dub=18:420818,20:3184,20:963	leg=20:158176
@@ -2466,7 +2545,8 @@ O Rei Macaco: Renascer	leg=18:811634.mp4?lang=leg
 O Rei Perdido (2022)	dub=18:914216,20:249424,22:291886,22:291885,26:291886,26:291885,32:17992,32:83688,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776249.mp4	leg=32:83688,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791527.mp4
 O Rei Piu-Piu (2022)	dub=18:952217,20:151853,22:193038,22:193037,26:193038,26:193037,32:10481,32:83673,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774723.mp4	leg=32:83673,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791454.mp4
 O Rei Tirano	dub=18:1051486,22:378245,22:378244,26:378245,26:378244,32:255424,32:255492,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796577.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805036.mp4	leg=32:255460,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796383.mp4
-O Reino	dub=18:471282,18:4349
+O Reino	dub=18:471282
+O Reino [4349]	dub=18:4349
 O Reino Animal	dub=22:254089,26:254089,32:83683	leg=32:83683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791475.mp4
 O Reino das Espadas	dub=18:466361,22:41205,26:41205,32:5993,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804351.mp4
 O Reino das Guerreiras	dub=18:52651
@@ -2535,7 +2615,8 @@ O Retorno de Sua Majestade	dub=32:303390,http://encontreaquix.org:80/movie/3lloh
 O RETORNO DE TERESINHA	dub=32:302309	leg=32:302309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798112.mp4
 O Retorno de Um Herói (2009)	dub=18:25405,20:275398,22:131059,26:131059,32:29729,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779228.mp4
 O Retorno do Dragão A Cidade Perdida (2011)	dub=18:81870,20:2030,22:20165,26:20165,32:6020,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804077.mp4
-O Retorno do Duende	dub=18:18009,18:518158
+O Retorno do Duende	dub=18:18009
+O Retorno do Duende [518158]	dub=18:518158
 O Retorno do Herói	dub=18:457435
 O Retorno do Incrível Hulk (1977)	dub=18:166890,20:282370,22:315420,26:315420,32:36249,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781005.mp4
 O RETORNO DO JOVEM MESTRE	dub=22:389626,26:389626,32:302261,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797999.mp4
@@ -2565,9 +2646,10 @@ O Risco de uma Decisão	dub=18:32617
 O Ritmo da Selva: O Filme (2020)	dub=18:663459,20:41990,22:67497,26:67497,32:10501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774525.mp4
 O Ritmo da Vingança (2020)	dub=18:466622,20:42122,22:43828,26:43828,32:6028,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804142.mp4
 O Rito da Dança (2024)	dub=18:1058617,20:239950,22:267101,22:267099,26:267101,26:267099,32:57704,32:98570,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785404.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794771.mp4	leg=32:83774,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791002.mp4
-O Ritual (2011)	dub=18:48171,22:407683,22:407682,26:407683,26:407682,32:50838,32:50888,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784048.mp4
+O Ritual	dub=18:93077,32:50888,32:301396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783922.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797330.mp4	leg=32:83779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791038.mp4
+O Ritual (2011)	dub=18:48171,22:407683,22:407682,26:407683,26:407682,32:50838,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784048.mp4
 O Ritual (2017)	dub=18:433808,20:837
-O Ritual (2025)	dub=18:1278950,20:273287,18:93077,32:50888,32:301396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783922.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797330.mp4	leg=32:301191,32:83779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797312.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791038.mp4
+O Ritual (2025)	dub=18:1278950,20:273287,32:301191	leg=32:301191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797312.mp4
 O Ritual do Livro Vermelho (2022)	dub=18:928391,20:239945,22:266674,22:266673,26:266674,26:266673,32:50843,32:83784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784079.mp4	leg=32:83784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791069.mp4
 O Ritual: Presença Maligna (2022)	dub=18:573680,20:126120,22:161495,22:161494,26:161495,26:161494,32:50848,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784111.mp4
 O Ritual Sinistro (2023)	dub=18:1145817,20:288759
@@ -2623,8 +2705,9 @@ O Segredo das Águas	dub=18:265193
 O Segredo de Alcatraz (2020)	dub=18:681711,20:41991,22:67498,26:67498,32:50892,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783949.mp4
 O Segredo de Brokeback Mountain (2005)	dub=18:142,20:263248,22:185231,26:185231,32:29757,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779354.mp4
 O Segredo de Davi (2018)	dub=20:3020,22:22491,26:22491,32:29761,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779381.mp4
-O Segredo de Jekyll & Hyde (2021)	dub=18:894844,22:159816,22:159808,26:159816,26:159808,32:50882,32:83820	leg=20:158177
-O Segredo de Jekyll & Hyde (2022)	dub=20:125278,32:50882,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783896.mp4	leg=32:83820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791375.mp4
+O Segredo de Jekyll & Hyde	dub=32:50882,32:83820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783896.mp4	leg=32:83820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791375.mp4
+O Segredo de Jekyll & Hyde (2021)	dub=18:894844,22:159816,22:159808,26:159816,26:159808	leg=20:158177
+O Segredo de Jekyll & Hyde (2022)	dub=20:125278
 O Segredo de Lyla (2022)	dub=18:1135223,20:266624,22:334301,22:334300,26:334301,26:334300,32:45425,32:83832,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782869.mp4	leg=32:83832,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791156.mp4
 O Segredo de Marrowbone (2017)	dub=18:399366,20:297410,22:399684,22:148650,26:399684,26:148650,32:29771,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779438.mp4
 O Segredo de Mary Reilly (1996)	dub=18:9095,22:100367,26:100367,32:29766,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779407.mp4
@@ -2678,7 +2761,8 @@ O Senhor dos Mortos	dub=22:365784,22:335700,26:365784,26:335700,32:83912	leg=18:
 O Senhor Doutor	dub=18:41004,22:395085,22:395084,26:395085,26:395084,32:314433,32:314550,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801476.mp4	leg=32:314550,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801572.mp4
 O Sentido da Vida (2022)	dub=18:944024,20:121144,22:159295,22:159294,26:159295,26:159294,32:29803,32:83917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779192.mp4	leg=20:158181,32:83917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791268.mp4
 O Sequestrador de Cleveland (2021)	dub=20:128349,22:168847,22:168846,26:168847,26:168846,32:83920	leg=32:83920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791290.mp4
-O Sequestro	dub=18:1002459,22:380481,22:380480,26:380481,26:380480,32:57709,32:6040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785438.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804244.mp4	leg=18:228611.mp4?lang=leg,32:83924,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791343.mp4
+O Sequestro	dub=32:57709,32:6040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785438.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804244.mp4	leg=18:228611.mp4?lang=leg,32:83924,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791343.mp4
+O Sequestro [1002459]	dub=18:1002459,22:380481,22:380480,26:380481,26:380480,32:6040,32:83924
 O Sequestro (2017)	dub=18:293768,32:300835,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805264.mp4
 O Sequestro (2021)	dub=18:695282
 O Sequestro (2023)	dub=18:1032795,20:99719,20:161610,32:301193	leg=32:301193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797360.mp4
@@ -2740,8 +2824,10 @@ O Sistema (2022)	dub=18:1024627,20:148954,18:87499,22:187860,22:187843,26:187860
 O Sítio	dub=22:383158,26:383158,32:306395	leg=32:306395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799720.mp4
 O Skate Me Levou (2022)	dub=18:1033357,20:145893,22:181400,26:181400
 O Sniper de DC Um Caso de Violência Doméstica	dub=22:384350,22:384349,26:384350,26:384349,32:307354,32:307301,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799815.mp4	leg=32:307301,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799657.mp4
-O Sobrevivente (2021)	dub=18:779057,22:356915,22:356914,26:356915,26:356914,32:929,32:83989	leg=20:158184
-O Sobrevivente (2025)	dub=18:798645,20:280438,20:280457,18:740447,32:57720,32:929,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785528.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804763.mp4	leg=32:83989,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791397.mp4
+O Sobrevivente	dub=18:740447,32:57720,32:929,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785528.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804763.mp4	leg=32:83989,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791397.mp4
+O Sobrevivente [9952]	dub=18:9952,32:929,32:83989
+O Sobrevivente (2021)	dub=18:779057,22:356915,22:356914,26:356915,26:356914	leg=20:158184
+O Sobrevivente (2025)	dub=18:798645,20:280438,20:280457
 O Sol de Amalfi (2022)	dub=18:873127,20:127057,22:167209,22:167206,26:167209,26:167206,32:42500,32:83999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782176.mp4	leg=32:83999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791451.mp4
 O Sol de Cada Manhã	leg=18:6963.mp4?lang=leg
 O Sol de Riccione (2020)	dub=18:694234,20:41993,22:62508,26:62508,32:18034,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776551.mp4	leg=20:158185
@@ -2798,10 +2884,12 @@ O Super Agente Makey (2020)	dub=18:651586,20:154284,22:203321,22:203320,26:20332
 O Super-Herói Está de Volta (2018)	dub=18:557165,20:286756,22:322023,22:322022,26:322023,26:322022,32:18038,32:84076,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776584.mp4	leg=32:84076,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791548.mp4
 O Super Lobista	dub=18:45324
 o Super Sayajin	dub=32:10525,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774725.mp4
-O Suplente (2022)	dub=18:886755,22:186776,22:186756,26:186776,26:186756,32:29901,32:84066	leg=20:158189
-O Suplente (2023)	dub=20:148815,32:29901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779325.mp4	leg=32:84066,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791491.mp4
+O Suplente	dub=32:29901,32:84066,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779325.mp4	leg=32:84066,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791491.mp4
+O Suplente (2022)	dub=18:886755,22:186776,22:186756,26:186776,26:186756	leg=20:158189
+O Suplente (2023)	dub=20:148815
 O Surfista (2025)	dub=20:304447,22:327566,26:327566,32:84086	leg=18:1128655.mp4?lang=leg,20:262814,32:84086,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791581.mp4
-O Suspeito (2007)	dub=18:5125,20:152498.mkv,22:285150,22:285149,26:285150,26:285149,32:45434,32:84071,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782920.mp4	leg=32:84071,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791515.mp4
+O Suspeito	dub=32:45434,32:84071,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782920.mp4	leg=32:84071,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791515.mp4
+O Suspeito (2007)	dub=18:5125,20:152498.mkv,22:285150,22:285149,26:285150,26:285149
 O Suspeito (2024)	dub=20:248604
 O Suspeito da Rua Arlington	dub=18:1073,22:321278,22:321277,26:321278,26:321277,32:21741,32:84081,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777364.mp4	leg=32:84081,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791613.mp4
 O Sussurro	dub=32:45444,32:301395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782978.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797303.mp4	leg=32:84091,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791277.mp4
@@ -2842,7 +2930,8 @@ O Tesouro da Montanha Nebulosa (2023)	dub=18:1002315,20:239493,20:219382,22:2464
 O Tesouro Da Vinci	dub=18:76012
 O Tesouro de Manitou	dub=18:8366
 O Tesouro de Matecumbe	dub=18:63438
-O Tesouro de Natal (2021)	dub=18:866660,18:1325912,22:353764,22:353763,26:353764,26:353763,32:937,32:84154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796054.mp4	leg=32:301197,32:84154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796929.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791599.mp4
+O Tesouro de Natal	dub=18:1325912,32:937,32:84154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796054.mp4	leg=32:84154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791599.mp4
+O Tesouro de Natal (2021)	dub=18:866660,22:353764,22:353763,26:353764,26:353763,32:301197	leg=32:301197,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796929.mp4
 O Tesouro de Natal (2024)	dub=20:279226
 O Tesouro de Sarah (2025)	dub=18:1325678,20:296361,22:376728,22:376727,26:376728,26:376727,32:253759,32:253760,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795633.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795657.mp4	leg=32:253836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795516.mp4
 O Tesouro de Sierra Madre	dub=18:3090,22:108296,26:108296,32:35140,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780818.mp4
@@ -2863,7 +2952,8 @@ O Tio (2020)	dub=18:837392,20:99720,22:148747,26:148747,32:29940,http://encontre
 O Tiro Que Não Saiu Pela Culatra	dub=18:1552,22:319008,26:319008,32:18056,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776322.mp4
 O Touro Ferdinando (2017)	dub=18:364689,20:2840,22:319857,22:319856,26:319857,26:319856,32:10530,32:84159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774793.mp4	leg=32:84159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791628.mp4
 O Tradutor	dub=22:145975,26:145975,32:84164	leg=32:84164,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791658.mp4
-O Traidor (2019)	dub=20:40763,18:575452,18:19621
+O Traidor [19621]	dub=18:19621
+O Traidor (2019)	dub=20:40763,18:575452
 O Trajeto	dub=18:962279,22:214621,22:214620,26:214621,26:214620,32:29949,32:84169,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779338.mp4	leg=32:84169,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791257.mp4
 O Trambique do Século	dub=22:399159,22:399158,26:399159,26:399158,32:310015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800730.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802339.mp4
 O Trampo	dub=22:369432,26:369432,32:99705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794760.mp4
@@ -2892,7 +2982,8 @@ O Troll da Montanha 2 (2025)	dub=18:1180831,20:279797,22:354156,22:354155,26:354
 O Troll da Montanha (2022)	dub=18:736526,20:266972,22:181110,22:181105,26:181110,26:181105,32:34441,32:84208,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780271.mp4	leg=20:158191,32:84208,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791497.mp4
 O Troll da Montanha LEG (2022)	leg=20:145996
 O Trono Dourado (2019)	dub=18:635897,20:253787,22:303591,22:303590,26:303591,26:303590,32:37069,32:84219,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780970.mp4	leg=32:84219,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791553.mp4
-O Trote (2016)	dub=18:337874,22:365128,22:365127,26:365128,26:365127,32:29945,32:96880,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779299.mp4	leg=32:96880,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794371.mp4
+O Trote	dub=32:29945,32:96880,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779299.mp4	leg=32:96880,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794371.mp4
+O Trote (2016)	dub=18:337874,22:365128,22:365127,26:365128,26:365127
 O Trote (2024)	dub=18:934201,20:285469
 O Truque da Galinha (2022)	leg=20:158193
 O Truque do Amor (2025)	dub=18:1397854,20:252988,22:301078,22:301077,26:301078,26:301077,32:18092,32:84225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776535.mp4	leg=20:261268,32:84225,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791616.mp4
@@ -2902,9 +2993,10 @@ O Tubarão Fantasma	dub=18:216539
 O Túmulo dos Vagalumes	dub=32:10538,32:84241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774853.mp4	leg=32:84241,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791337.mp4
 O Túmulo dos Vagalumes (1988)	dub=18:12477,22:309723,22:309722,26:309723,26:309722,32:10538,https://embedplayer2.xyz/cdn/hls/96a439bff616d6dd976a4f18f9a37cdc/master.txt	leg=18:12477.mp4?lang=leg,32:84241
 O Túmulo dos Vagalumes (2005)	dub=20:298957
+O Túnel	dub=18:3577,32:45449,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783009.mp4	leg=32:99078,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794625.mp4
 O Túnel [46221]	dub=18:46221,22:368236,22:368235,26:368236,26:368235,32:45449,32:99078
 O Tunel (2016)	dub=18:390497
-O Túnel (2019)	dub=20:65173,18:3577,32:45449,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783009.mp4	leg=32:99078,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794625.mp4
+O Túnel (2019)	dub=20:65173
 O Túnel de Pombos	leg=18:1155770.mp4?lang=leg
 O Turista (2010)	dub=18:37710,20:268492,22:20166,26:20166,32:6093,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804293.mp4
 O Turista Acidental	dub=18:31052,22:310574,22:310573,26:310574,26:310573,32:18051,32:84220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776272.mp4	leg=32:84220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791586.mp4
@@ -2946,10 +3038,15 @@ O Último Desejo de Sardar (2021)	dub=18:734780,20:28005.mkv,22:107001,26:107001
 O Último Destino	dub=18:614959,18:538715,22:370917,22:370916,26:370917,26:370916,32:50963,32:84383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783988.mp4	leg=32:84383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791426.mp4
 O Último Diamante	dub=18:269714
 O Último dos Moicanos (1992)	dub=18:9361,20:282197,22:76703,26:76703,32:6171,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804447.mp4
-O Último Dragão (1985)	dub=20:966,20:239789,18:13938,22:382424,22:382423,26:382424,26:382423,32:34447,32:84394,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780331.mp4	leg=32:84394,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791490.mp4
+O Último Dragão	dub=18:13938,32:34447,32:84394,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780331.mp4	leg=32:84394,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791490.mp4
+O Último Dragão (1985)	dub=20:966,20:239789,22:382424,22:382423,26:382424,26:382423
 O Último Dragão (2022)	dub=20:127400
-O Último Duelo (2018)	dub=20:153417,20:153414,22:398536,22:398535,26:398536,26:398535,32:6163,32:84401
-O Último Duelo (2021)	dub=20:76026,20:153418,18:617653,18:60539,32:57770,32:6163,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785441.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804383.mp4	leg=32:84401,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791547.mp4
+O Último Duelo	dub=18:617653,20:126623,32:57770,32:6163,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785441.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804383.mp4	leg=32:84401,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791547.mp4
+O Último Duelo [546388]	dub=18:546388
+O Último Duelo [60539]	dub=18:60539
+O Último Duelo [887767]	dub=18:887767,32:6163,32:84401
+O Último Duelo (2018)	dub=20:153417,20:153414,22:398536,22:398535,26:398536,26:398535
+O Último Duelo (2021)	dub=20:76026,20:153418
 O Último Exorcismo (2010)	dub=18:38358,20:840,22:347296,22:347295,26:347296,26:347295,32:50987,32:84398,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784116.mp4	leg=32:84398,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791512.mp4
 O Último Exorcismo Parte II	dub=18:146203,22:355746,22:355745,26:355746,26:355745,32:50977,32:84406,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784054.mp4	leg=32:84406,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791580.mp4
 O Último Filme de Horror	dub=18:57901
@@ -2972,7 +3069,8 @@ O Último Homem	dub=18:547116,32:35149,http://encontreaquix.org:80/movie/3llohwk
 O Último Homem [1431311]	dub=18:1431311,22:34765,26:34765,32:35149
 O Último Homem Negro em San Francisco (2019)	leg=18:522039.mp4?lang=leg,20:28889,20:158196
 O Último Hotel (2016)	dub=18:413727,20:286775,22:20765,26:20765,32:18060,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776351.mp4
-O Último Jogo (2021)	dub=18:800545,18:848067,22:158956,22:158955,26:158956,26:158955,32:18127,32:84419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776337.mp4	leg=20:158197,32:84419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791674.mp4
+O Último Jogo	dub=18:848067,32:18127,32:84419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776337.mp4	leg=32:84419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791674.mp4
+O Último Jogo (2021)	dub=18:800545,22:158956,22:158955,26:158956,26:158955	leg=20:158197
 O Último Jogo (2022)	dub=20:91134
 O Último Lutador (2023)	dub=18:1179269,20:272676,22:343976,22:343975,26:343976,26:343975,32:251438,32:6179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804766.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804012.mp4	leg=32:84429,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791319.mp4
 O Último Matador	dub=18:9333,22:378693,22:378692,26:378693,26:378692,32:6105,32:255461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804394.mp4	leg=32:255461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796415.mp4
@@ -3000,8 +3098,9 @@ O Último Reino: Sete Reis Devem Morrer (2023)	dub=18:948713,20:151716,22:192096
 O Último Resgate	dub=18:683556,22:95981,26:95981,32:6191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804101.mp4
 O Último Respiro (2025)	dub=18:972533,20:262147,22:324558,22:324557,26:324558,26:324557,32:57783,32:30030,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785529.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779388.mp4	leg=32:84465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791556.mp4
 O Ultimo Retrato	dub=18:685949,22:24493,26:24493,32:29950,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779364.mp4
-O Ultimo Ritual (2021)	dub=18:744742,22:407681,22:407680,26:407681,26:407680,32:51020,32:84461
-O Último Ritual (2022)	dub=20:125301,32:51020,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784306.mp4	leg=32:84461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791522.mp4
+O Último Ritual	dub=32:51020,32:84461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784306.mp4	leg=32:84461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791522.mp4
+O Ultimo Ritual (2021)	dub=18:744742,22:407681,22:407680,26:407681,26:407680
+O Último Ritual (2022)	dub=20:125301
 O Último Rodeio (2025)	dub=18:1380682,20:266992,22:335231,22:335230,26:335231,26:335230,32:30035,32:84467,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779415.mp4	leg=32:84467,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791588.mp4
 O Último Ronin (2024)	dub=18:1188064,20:303059
 O Último Sacramento	dub=18:211067,22:380483,22:380482,26:380483,26:380482,32:290816,32:290779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796904.mp4	leg=32:290779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796743.mp4
@@ -3078,7 +3177,8 @@ O Vingador (2003)	dub=18:8409,22:345124,22:345123,26:345124,26:345123,32:6128,32
 O Vingador da Iugoslávia 2 (2024)	dub=18:1215162,20:248747,22:287017,22:287015,26:287017,26:287015,32:57766,32:6133,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785408.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804140.mp4	leg=32:84314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791362.mp4
 O Vingador da Iugoslavia (2017)	dub=18:449503,22:296887,26:296887,32:6124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804075.mp4
 O Vingador da Noite	dub=18:32740
-O Vingador do Futuro (1990)	dub=18:861,20:275838,22:200813,22:102647,26:200813,26:102647,32:6142,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804207.mp4
+O Vingador do Futuro	dub=32:6142,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804207.mp4
+O Vingador do Futuro (1990)	dub=18:861,20:275838,22:200813,22:102647,26:200813,26:102647
 O Vingador do Futuro (2012)	dub=18:64635,20:259997
 O Vingador Invisível	dub=18:4886
 O Vingador Tóxico	leg=18:338969.mp4?lang=leg
@@ -3106,7 +3206,8 @@ O Zelador (2018)	dub=18:463022,22:138923,26:138923,32:50967,http://encontreaquix
 O Zelador Animal (2011)	dub=18:38317,20:2664,22:241248,26:241248,32:18105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776596.mp4
 O Zoológico de Varsóvia (2017)	dub=18:289222,22:21102,26:21102,32:29997,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779218.mp4
 Oak	dub=22:383137,22:383136,26:383137,26:383136,32:301361,32:301397,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797071.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797354.mp4	leg=32:301201,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797021.mp4
-Oasis	leg=18:26955.mp4?lang=leg,18:733912.mp4?lang=leg
+Oasis	leg=18:26955.mp4?lang=leg
+Oasis [733912]	leg=18:733912.mp4?lang=leg
 Oasis Don't Look Back In Anger	dub=18:1447853,22:400175,26:400175	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802178.mp4
 Obcecada (2020)	dub=18:761190,20:238852,22:264478,22:264477,26:264478,26:264477,32:21755,32:84502,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777439.mp4	leg=32:84502,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791415.mp4
 OBCECADA EM UM AMOR TARDIO	dub=32:302718	leg=32:302718,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798712.mp4
@@ -3126,12 +3227,18 @@ Observador (2022)	dub=18:807356,20:291306,22:187151,22:187149,26:187151,26:18714
 Observador 4K	dub=22:187150,26:187150,32:57788
 Observadores (2021)	dub=18:645710,20:65550,22:127447,22:127422,26:127447,26:127422,32:57798,32:6203,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785625.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804195.mp4	leg=20:158202,32:84529,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791505.mp4
 Observadores 4K	dub=22:317071,26:317071,32:57798
-Obsessão (2019)	dub=20:40764,18:1107551,18:82390,22:385512,22:385511,26:385512,26:385511,32:307692,32:308089,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799853.mp4	leg=18:1339713.mp4?lang=leg,32:307695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799929.mp4
+Obsessao	dub=18:1107551,32:307692,32:308089,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799853.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800001.mp4	leg=32:307695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799929.mp4
+Obsessão [1339713]	dub=18:1339713	leg=18:1339713.mp4?lang=leg
+Obsessão [332672]	dub=18:332672
+Obsessão [479490]	dub=18:479490
+Obsessão [82390]	dub=18:82390,32:45478,32:307695
+Obsessão (2019)	dub=20:40764,22:385512,22:385511,26:385512,26:385511
 Obsessão (2026)	dub=20:301150
 Obsessão 4K	dub=22:385707,22:385654,26:385707,26:385654,32:307692,32:308089
 Obsessão Fatal	dub=18:17494
 Obsessão Não-Escrita	dub=18:473258
-Obsessão Perigosa	dub=18:214140,18:415311
+Obsessão Perigosa	dub=18:214140
+Obsessão Perigosa [415311]	dub=18:415311
 Obsessão Secreta (2019)	dub=18:612152,20:40765,22:26391,26:26391,32:57802,32:30073,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785652.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779323.mp4
 Obsessão Secreta 4K	dub=22:189926,26:189926,32:57802
 OBSESSAO SECRETA DO MEU CHEFE	dub=32:301766	leg=32:301766,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797864.mp4
@@ -3167,8 +3274,9 @@ Off the Air	dub=22:384551,26:384551,32:307411	leg=32:307411,http://encontreaquix
 Off the Grid	dub=18:1371151,22:384740,22:384738,26:384740,26:384738,32:307579,32:307585,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799697.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805090.mp4	leg=32:84577,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791411.mp4
 Off the Record	dub=22:351903,26:351903,32:84579	leg=32:84579,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791440.mp4
 Offshoot	dub=22:292892,26:292892,32:84573	leg=18:1306599.mp4?lang=leg,32:84573,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791378.mp4
-Oficina do Diabo (2022)	dub=18:1023086,20:145431,22:304594,22:178831,26:304594,26:178831,32:38937,32:84589	leg=20:158203
-Oficina do Diabo (2025)	dub=18:1159596,20:254111,32:57812,32:38937,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785703.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781331.mp4	leg=32:84589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791481.mp4
+Oficina do Diabo	dub=32:57812,32:38937,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785703.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781331.mp4	leg=32:84589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791481.mp4
+Oficina do Diabo (2022)	dub=18:1023086,20:145431,22:304594,22:178831,26:304594,26:178831	leg=20:158203
+Oficina do Diabo (2025)	dub=18:1159596,20:254111
 Oficina do Diabo 4K	dub=22:305219,26:305219,32:57812
 Oficina do Diabo LEG (2022)	leg=20:145930
 Ogiva: O Mundo Não é Mais Nosso (2025)	dub=18:1210292,22:401073,22:401072,26:401073,26:401072,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802336.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802419.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802720.mp4
@@ -3465,7 +3573,8 @@ Os Aldeões	dub=22:379121,22:379120,26:379121,26:379120,32:256166,32:256223,http
 Os Alegres Vigaristas	dub=18:714947
 Os Aloprados (2008)	dub=18:13260,20:286781,22:127435,26:127435,32:18195,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776405.mp4
 Os Altos e Baixos do Amor (2025)	dub=18:1214481,20:255261,22:311102,22:311101,26:311102,26:311101,32:18199,32:85051,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776436.mp4	leg=20:261315,32:85051,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791419.mp4
-Os Amantes	dub=18:2574,18:426253,22:74760,26:74760,32:18204,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776457.mp4
+Os Amantes	dub=18:2574,32:18204,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776457.mp4
+Os Amantes [426253]	dub=18:426253,22:74760,26:74760,32:18204
 Os Amantes (2017)	dub=20:286745
 Os Animais Somos Nós	dub=18:490000,22:29641,26:29641,32:30189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779376.mp4
 Os Aniquiladores	dub=18:129302
@@ -3573,7 +3682,8 @@ Os Dois Super-Tiras em Miami (1985)	dub=20:218849,22:120655,26:120655,32:6360,ht
 Os Domésticos	dub=18:426814,22:317243,22:317242,26:317243,26:317242,32:45516,32:85134,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782670.mp4	leg=32:85134,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791513.mp4
 Os Domingos (2025)	dub=20:308469
 Os Donos da Casa	dub=18:845188,22:196763,26:196763
-Os Donos da Noite	dub=18:9085,18:2001,22:394572,22:310606,26:394572,26:310606,32:18265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776485.mp4
+Os Donos da Noite	dub=18:9085,32:18265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776485.mp4
+Os Donos da Noite [2001]	dub=18:2001,22:394572,22:310606,26:394572,26:310606,32:18265
 Os Donos da Rua	dub=18:650,22:105261,26:105261,32:30214,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779586.mp4
 Os Donos da Verdade	dub=18:1028231
 Os Donos do Pedaço	dub=18:14137
@@ -3587,7 +3697,8 @@ Os Emigrantes (2021)	dub=20:258950,18:744733,22:378696,22:378695,26:378696,26:37
 Os Encantados (2023)	dub=18:1022725,20:299834,22:382873,22:382872,26:382873,26:382872,32:301400,32:306352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797429.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799292.mp4	leg=32:301210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797253.mp4
 Os Enforcados (2025)	dub=18:1115187,20:274157,22:347348,26:347348,32:38951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781440.mp4
 Os Enigmas da Bíblia	dub=18:504273
-Os Escolhidos (2013)	dub=20:282376,22:380528,22:380527,26:380528,26:380527,32:36300,32:290742,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780883.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796921.mp4	leg=32:290782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796808.mp4
+Os Escolhidos	dub=32:290742,32:290782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796921.mp4	leg=32:290782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796808.mp4
+Os Escolhidos (2013)	dub=20:282376,22:380528,22:380527,26:380528,26:380527,32:36300,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780883.mp4
 Os Escolhidos (2017)	dub=18:406104,32:34498,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780651.mp4
 Os Escravos de Satanas	dub=22:21809,26:21809,32:51112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784102.mp4
 Os Escritos Secretos	dub=18:283591,22:300825,26:300825,32:42538,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782040.mp4
@@ -3596,7 +3707,9 @@ Os Especialistas De Emprego	dub=18:419772,22:348123,26:348123,32:18257,http://en
 Os Espetaculares (2020)	dub=18:735838,20:41997,22:75046,26:75046,32:18261,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776455.mp4
 Os Espinhos do Mal (2015)	dub=18:333653,20:254941,22:311139,22:311138,26:311139,26:311138,32:45521,32:85144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782699.mp4	leg=32:85144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791576.mp4
 Os Espíritos	dub=22:310575,26:310575,32:51107,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784065.mp4
-Os Esquecidos (2004)	dub=18:10145,18:462593,22:399690,22:399689,26:399690,26:399689,32:30232,32:85155,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779697.mp4	leg=32:301209,32:85155,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797230.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791640.mp4
+Os Esquecidos	dub=18:462593,32:30232,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779697.mp4	leg=32:85155,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791640.mp4
+Os Esquecidos [957023]	dub=18:957023,32:30232,32:85155
+Os Esquecidos (2004)	dub=18:10145,22:399690,22:399689,26:399690,26:399689,32:301209	leg=32:301209,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797230.mp4
 Os Esquecidos (2015)	dub=18:362046
 Os Esquecidos (2019)	dub=18:736137,20:254490
 Os Esquecidos: Cicatrizes (2023)	dub=18:974927,20:295328,22:375959,22:375958,26:375959,26:375958,32:253394,32:254808,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795680.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796310.mp4	leg=32:253687,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795446.mp4
@@ -3726,8 +3839,10 @@ Os Mercenários 3 (2014)	dub=18:138103,20:292480,22:20181,26:20181,32:6396,http:
 Os Mercenários 4 (2023)	dub=18:299054,20:159450,20:163895,22:224991,22:224989,26:224991,26:224989,32:57887,32:6399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785838.mp4	leg=32:85279,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791820.mp4
 Os Meteoritos (2019)	dub=18:546549	leg=18:546549.mp4?lang=leg
 Os Milagres de Jesus	dub=18:69304
-Os Miseráveis (1998)	dub=18:4415,22:122900,22:21113,26:122900,26:21113,32:30259
-Os Miseráveis (2012)	dub=20:278433,18:82695,18:586863,32:30259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779374.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779398.mp4
+Os Miseraveis	dub=18:82695,32:30259,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779374.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779398.mp4
+Os Miseráveis [586863]	dub=18:586863,32:30259
+Os Miseráveis (1998)	dub=18:4415,22:122900,22:21113,26:122900,26:21113
+Os Miseráveis (2012)	dub=20:278433
 Os Mistérios dos Guerreiros de Terracota (2024)	dub=18:1255028,20:238946,22:265318,22:265317,26:265318,26:265317,32:85285	leg=32:85285,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791883.mp4
 Os Monstros (2022)	leg=20:158221
 Os Monstros de Babaloo	dub=22:397930,26:397930,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802196.mp4
@@ -3823,13 +3938,15 @@ Os Reis da Rua Mulberry: Que Reine o Amor (2023)	dub=18:1108258,20:151611,22:191
 Os Reis de Dogtown	dub=18:9787,22:144074,26:144074,32:30302,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779344.mp4
 Os Reis de Queenstown (2023)	dub=18:1193708,20:173066,22:228038,22:228036,26:228038,26:228036,32:30308,32:85416,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779391.mp4	leg=32:85416,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791744.mp4
 Os Reis do Mambo	dub=18:40082,22:395706,22:395705,26:395706,26:395705,32:314459,32:314553,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801346.mp4	leg=32:314553,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801662.mp4
-Os Reis do Mundo (2022)	dub=18:848112,22:184035,22:184030,26:184035,26:184030,32:30304,32:85432	leg=20:158227
-Os Reis do Mundo (2023)	dub=20:147094,32:30304,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779365.mp4	leg=32:85432,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791868.mp4
+Os Reis do Mundo	dub=32:30304,32:85432,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779365.mp4	leg=32:85432,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791868.mp4
+Os Reis do Mundo (2022)	dub=18:848112,22:184035,22:184030,26:184035,26:184030	leg=20:158227
+Os Reis do Mundo (2023)	dub=20:147094
 Os Reis do Verão	dub=18:156700
 Os Rejeitados (2023)	dub=18:840430,20:239592,20:226700,22:257908,22:252911,26:257908,26:252911,32:57937,32:18397,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785689.mp4	leg=32:40513
-Os Renegados (1985)	dub=18:581644,22:120702,22:120701,26:120702,26:120701,32:6429,32:85427	leg=20:158230
+Os Renegados	dub=18:134693,32:6429,32:85427,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804390.mp4	leg=32:85427,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791838.mp4
+Os Renegados (1985)	dub=18:581644,22:120702,22:120701,26:120702,26:120701	leg=20:158230
 Os Renegados (2012)	dub=20:63970,20:153427
-Os Renegados (2021)	dub=20:49639.mkv,18:134693,32:6429,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804390.mp4	leg=32:85427,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791838.mp4
+Os Renegados (2021)	dub=20:49639.mkv
 Os Rifles da Desforra	dub=18:38680,22:352933,22:352932,26:352933,26:352932,32:35198,32:85422,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780788.mp4	leg=32:85422,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791809.mp4
 Os Rivais de Amziah King (2026)	dub=20:310616,18:1124142
 Os Roses: Até Que a Morte Os Separe (2025)	dub=18:1267905,20:278854,22:353503,22:353502,26:353503,26:353502,32:977,32:85437,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795869.mp4	leg=32:85437,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791928.mp4
@@ -3889,7 +4006,8 @@ Os Suburbanos: O Filme (2022)	dub=18:1029042,20:146039,22:182285,26:182285,32:18
 Os Super Zeróis (2019)	dub=18:551762,20:286779,22:196735,22:196734,26:196735,26:196734,32:18411,32:85483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776637.mp4	leg=32:85483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791738.mp4
 Os Supremos 2: Descubra o Poder da Pantera	dub=18:14611
 Os Supremos - O Filme (2006)	dub=20:2849,18:14609
-Os Suspeitos (1995)	dub=18:629,20:273274,22:286869,22:47422,26:286869,26:47422,32:30338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779583.mp4
+Os Suspeitos	dub=32:30338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779583.mp4
+Os Suspeitos (1995)	dub=18:629,20:273274,22:286869,22:47422,26:286869,26:47422
 Os Suspeitos (2013)	dub=18:146233,20:294986
 Os Tênis Encantados (2022)	dub=18:756187,20:125298,22:159941,22:159933,26:159941,26:159933,32:18430,32:85495,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776746.mp4	leg=32:85495,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791840.mp4
 Os Tomates Assassinos Atacam a França	dub=18:36896
@@ -3909,8 +4027,9 @@ Os Três Desejos da Cinderela (2021)	dub=18:660262,20:303946,22:189321,22:189320
 OS TRES FILHOS MIMAM A MAMAE	dub=32:302730	leg=32:302730,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798608.mp4
 Os Três Guerreiros - A Ressurreição do Dragão (2008)	dub=18:14538,22:76710,26:76710,32:6434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804462.mp4
 Os Três Males (2023)	dub=22:251183,26:251183,32:85490	leg=18:1046090.mp4?lang=leg,32:85490,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791810.mp4
-Os Tres Mosqueteiros (1993)	dub=18:10057,22:395269,22:395268,26:395269,26:395268,32:6442,32:314554
-Os Três Mosqueteiros (2011)	dub=18:52451,20:2055,32:6442,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804021.mp4	leg=32:314554,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801832.mp4
+Os Três Mosqueteiros	dub=32:6442,32:314554,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804021.mp4	leg=32:314554,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801832.mp4
+Os Tres Mosqueteiros (1993)	dub=18:10057,22:395269,22:395268,26:395269,26:395268
+Os Três Mosqueteiros (2011)	dub=18:52451,20:2055
 Os Três Mosqueteiros: D’Artagnan (2023)	dub=18:796185,20:154717,22:205922,22:205921,26:205922,26:205921,32:57922,32:6443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785572.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804053.mp4	leg=32:85501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791872.mp4
 Os Três Mosqueteiros: Milady (2023)	dub=18:845111,20:239638,20:232926,22:256622,22:256621,26:256622,26:256621,32:6446,32:85504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804084.mp4	leg=32:85504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791901.mp4
 Os Três Mosqueteiros Trapalhões (1980)	dub=18:172501,20:62673,22:326996,22:64413,26:326996,26:64413,32:39034,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781577.mp4
@@ -3939,8 +4058,9 @@ Os Violentos Vão para o Inferno	dub=18:48169
 Os Vizinhos Green: O Filme – Ferispaço (2024)	dub=20:249450,18:929563,22:292106,26:292106,32:10713,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774542.mp4
 Os Vourdalak (2023)	dub=18:1047223,20:279803,22:354970,22:354969,26:354970,26:354969,32:985,32:85518,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795895.mp4	leg=32:85518,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791563.mp4
 Os X-Mercenários	dub=18:272251
+Oscar	dub=18:878059
 Oscar (2021)	dub=20:286776,22:189338,22:103996,26:189338,26:103996,32:18439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776346.mp4
-Oscar (2022)	dub=18:1601243,18:878059,22:156696,26:156696
+Oscar (2022)	dub=18:1601243,22:156696,26:156696
 Oscar - Minha Filha quer Casar (1991)	dub=20:286778,22:20777,26:20777,32:18443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776371.mp4
 Oscar's Handmade Halloween	dub=18:1193978
 Oscar Shaw	dub=22:406220,22:406215,26:406220,26:406215,32:249883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084987.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085037.mp4	leg=32:249883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794937.mp4
@@ -3976,12 +4096,15 @@ Our Towns - Uma Viagem ao Coração dos EUA	dub=22:208207,22:208205,26:208207,26
 Our Uniform	dub=22:381798,26:381798,32:301213	leg=32:301213,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796973.mp4
 Ouro Branco	dub=18:13098,22:393703,26:393703,32:313332,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805144.mp4
 Ouro e Cobiça (2016)	dub=18:334524,20:308861,22:390159,22:390158,26:390159,26:390158,32:30356,32:310689,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779699.mp4	leg=32:310689,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800380.mp4
-Ouro Negro (2009)	dub=20:65182,18:26339,18:342911,22:397837,22:32246,26:397837,26:32246,32:30360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779368.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801608.mp4
+Ouro Negro	dub=18:26339,32:30360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779368.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801608.mp4
+Ouro Negro [342911]	dub=18:342911,32:30360
+Ouro Negro (2009)	dub=20:65182,22:397837,22:32246,26:397837,26:32246
 Ouro Negro (2018)	dub=18:522530
 Ouro, Suor e Lagrimas (2015)	dub=18:354313
 Out Come the Wolves	dub=18:1216103,22:286612,26:286612,32:85562	leg=32:85562,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791885.mp4
 Out of Death	dub=22:133985,26:133985,32:85550	leg=32:85550,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791790.mp4
-Outback (2019)	dub=18:614626,20:159605,22:216984,22:216983,26:216984,26:216983,32:35206,32:85567,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780417.mp4	leg=32:85567,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791916.mp4
+Outback	dub=32:35206,32:85567,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780417.mp4	leg=32:85567,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791916.mp4
+Outback (2019)	dub=18:614626,20:159605,22:216984,22:216983,26:216984,26:216983
 Outback (2020)	dub=20:308742
 Outland Comando Titânio	dub=18:10540,22:393920,22:393919,26:393920,26:393919,32:36318,32:85557,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780999.mp4	leg=32:85557,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791853.mp4
 Outlander: Guerreiro vs Predador (2008)	dub=18:10529,20:270713,22:385798,22:385797,26:385798,26:385797,32:6458,32:308128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804216.mp4	leg=32:308128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799993.mp4

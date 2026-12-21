@@ -12,7 +12,7 @@ Faca Afiada - Keskin Bıçak		0	8
 Faça Chuva ou Faça Sol		0	16
 Face Oculta		0	55
 Failure Frame: I Became the Strongest and Annihilated Everything With Low-Level Spells		0	12
-Failure Frame I Became the Strongest and Annihilated Everything with LowLevel Spells		0	9
+Failure Frame I Became the Strongest and Annihilated Everything with LowLevel Spells		0	11
 Fair Trade: Jogo Sujo		0	8
 Fairfax	2021	0	16
 Fairy Gone		0	12
@@ -84,11 +84,13 @@ Fate: A Saga Winx		0	13
 Fate/Apocrypha		0	17
 Fate/EXTRA Last Encore		0	10
 Fate/Grand Order Absolute Demonic Front: Babylonia		0	19
+Fate/kaleid liner Prisma☆Illya		0	30
 Fate/stay night [Unlimited Blade Works]		0	36
 Fate/stay night	2006	0	25
 Fate/strange Fake		0	13
 Fate/Zero		0	25
 Fated to Love You		0	20
+Fatekaleid liner Prisma Illya		0	30
 Fatih		0	5
 Fatih Terim: Lenda do Futebol	2022	0	4
 Fatma		0	6
@@ -96,8 +98,8 @@ Fatmagül: A Força do Amor		0	258
 Fauda	2015	0	59
 Favela Gay- Periferias LGBTQI+		0	10
 Faz-me Rir		0	6
-Fazendas e Sonhos		0	6
-Fazendas Historicas		0	10
+Fazendas e Sonhos		1	6
+Fazendas Historicas		1	10
 Fazendo História		1	7
 FBI	2018	1	158
 FBI: Casos Reais		1	30
@@ -127,6 +129,7 @@ Feel What You Feel	2026	1	8
 Feia - Cirkin		1	8
 Feiticos em Silencio		1	1
 Feito com Amor	2026	1	8
+Felicidade [88070]		1	203
 Felicidade	1991	1	306
 Felicidade em Família - Aile Saadeti		1	13
 Felicity		1	84
@@ -195,9 +198,9 @@ Firefighter Daigo: Rescuer in Orange		1	23
 Fireflies	2025	1	8
 Firefly Wedding (2026)		1	9
 First Love		1	9
-First love Again		1	6
-First Love Monster		1	12
-First Note of Love		1	12
+First love Again		2	6
+First Love Monster		2	12
+First Note of Love		2	12
 Fishbowl Wives	2022	2	8
 Física o química		2	77
 Fist of the North Star: Hokuto no Ken	2026	2	5
@@ -295,9 +298,9 @@ Franjinha e Milena Em Busca da Ciencia		2	16
 Frankenstein Jr.	1966	2	18
 Frankenstein Jr. e Os Impossíveis	1966	2	18
 Franklin		2	8
-Franquias		2	7
-Frasier	1993	2	72
-Fraturas de um Passado		2	8
+Franquias		3	7
+Frasier	1993	3	72
+Fraturas de um Passado		3	8
 Fraude em Hollywood Brilho Glamour e Golpe		3	3
 Freakazoid: Alto Forte e Maluco	1995	3	24
 Free!		3	33

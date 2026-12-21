@@ -1479,15 +1479,15 @@
 3	12	dub	19:60654/3/12
 3	12	leg	19:60654/3/12.mp4?lang=leg
 @Magi: As Aventuras de Sinbad
-1	1	dub	19:67340/1/1,https://nsrv.classotaku.app/file/classgg/6790/1.mp4
+1	1	dub	https://nsrv.classotaku.app/file/classgg/6790/1.mp4
 1	1	leg	https://nsrv.classotaku.app/file/classgg/6791/1.mp4
-1	2	dub	19:67340/1/2,https://nsrv.classotaku.app/file/classgg/6790/2.mp4
+1	2	dub	https://nsrv.classotaku.app/file/classgg/6790/2.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/6791/2.mp4
-1	3	dub	19:67340/1/3,https://nsrv.classotaku.app/file/classgg/6790/3.mp4
+1	3	dub	https://nsrv.classotaku.app/file/classgg/6790/3.mp4
 1	3	leg	https://nsrv.classotaku.app/file/classgg/6791/3.mp4
 1	4	dub	https://nsrv.classotaku.app/file/classgg/6790/4.mp4
 1	4	leg	https://nsrv.classotaku.app/file/classgg/6791/4.mp4
-1	5	dub	19:67340/1/5,https://nsrv.classotaku.app/file/classgg/6790/5.mp4
+1	5	dub	https://nsrv.classotaku.app/file/classgg/6790/5.mp4
 1	5	leg	https://nsrv.classotaku.app/file/classgg/6791/5.mp4
 1	6	dub	https://nsrv.classotaku.app/file/classgg/6790/6.mp4
 1	6	leg	https://nsrv.classotaku.app/file/classgg/6791/6.mp4
@@ -1505,6 +1505,11 @@
 1	12	leg	https://nsrv.classotaku.app/file/classgg/6791/12.mp4
 1	13	dub	https://nsrv.classotaku.app/file/classgg/6790/13.mp4
 1	13	leg	https://nsrv.classotaku.app/file/classgg/6791/13.mp4
+@Magi: As Aventuras de Sinbad [67340]
+1	1	dub	19:67340/1/1
+1	2	dub	19:67340/1/2
+1	3	dub	19:67340/1/3
+1	5	dub	19:67340/1/5
 @Magia Record Mahou Shoujo Madoka☆Magica Gaiden
 1	1	dub	23:160042,27:160042,33:93112,33:93129
 1	2	dub	23:160043,27:160043,33:93113,33:93130
@@ -2371,13 +2376,3 @@
 1	9	leg	19:77260/1/9.mp4?lang=leg
 1	10	leg	19:77260/1/10.mp4?lang=leg
 1	12	leg	19:77260/1/12.mp4?lang=leg
-@Makanai: Cozinhando para A Casa Maiko
-1	1	dub	19:154916/1/1,23:184801,27:184801,33:84420,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2894463.mp4
-1	2	dub	19:154916/1/2,23:184802,27:184802,33:84421,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2894464.mp4
-1	3	dub	19:154916/1/3,23:184803,27:184803,33:84422,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2894465.mp4
-1	4	dub	19:154916/1/4,23:184804,27:184804,33:84423,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2894466.mp4
-1	5	dub	19:154916/1/5,23:184805,27:184805,33:84425,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2894467.mp4
-1	6	dub	19:154916/1/6,23:184806,27:184806,33:84426,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2894468.mp4
-1	7	dub	19:154916/1/7,23:184807,27:184807,33:84427,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2894469.mp4
-1	8	dub	19:154916/1/8,23:184808,27:184808,33:84428,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2894470.mp4
-1	9	dub	19:154916/1/9,23:184809,27:184809,33:84430,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2894471.mp4

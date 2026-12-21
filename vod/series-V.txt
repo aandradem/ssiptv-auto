@@ -25,6 +25,7 @@ Val x Love		0	9
 Vale dos Esquecidos		0	10
 Vale dos Reis: Tesouros do Egito	2019	0	30
 Vale o Escrito - A Guerra do Jogo do Bicho	2023	0	7
+Vale Tudo [46161]		0	204
 Vale Tudo	2025	0	307
 Vale Tudo com Tim Maia	2022	0	3
 Valendo Ouro		0	8
@@ -97,7 +98,7 @@ Verdades Secretas		0	115
 Verdades Secretas 2		0	51
 Vereda Tropical	1984	0	115
 Vergonha		0	9
-Verified Stand Up		0	2
+Verified Stand Up		1	2
 Vermeil in Gold		1	12
 Vermelho Brasil		1	1
 Vermelho Sangue	2025	1	20
@@ -197,7 +198,7 @@ Virgens		1	6
 Virgin River	2019	1	74
 Vis a Vis	2015	1	40
 Vis a Vis: El Oasis		1	8
-Vis a Vis: Oásis		1	8
+Vis a Vis: Oásis		2	8
 Visage and Soul	2026	2	24
 VisionQuest	2026	2	8
 Visitors		2	8

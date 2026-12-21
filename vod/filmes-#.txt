@@ -38,7 +38,8 @@
 버티고	dub=22:408177,22:407879,26:408177,26:407879,32:36756,32:53441	leg=18:598075.mp4?lang=leg
 000 A.C	dub=22:157949,26:157949,32:1409
 000 Espécies de Abelhas	dub=32:59493	leg=18:1053600.mp4?lang=leg,32:59493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785850.mp4
-20.000 Léguas Submarinas	dub=18:173,18:30266,22:48161,26:48161,32:33353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780039.mp4
+20.000 Léguas Submarinas	dub=18:173,32:33353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780039.mp4
+20.000 Léguas Submarinas [30266]	dub=18:30266,22:48161,26:48161,32:33353
 23.000 Vidas (2026)	dub=18:1656220,20:303057,22:387495,22:387494,26:387495,26:387494,32:309169,32:309175,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800163.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800219.mp4	leg=32:309176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800495.mp4
 000 Vidas 4K	dub=22:387532,26:387532,32:309169
 007: A Servico Secreto de Sua Majestade (1969)	dub=18:668,22:382260,22:382259,26:382260,26:382259,32:1354,32:300951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803044.mp4	leg=32:300951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797108.mp4
@@ -113,8 +114,9 @@
 1000% Eu: Crescendo Juntos e Misturados	leg=18:1104004.mp4?lang=leg
 10000 Anos Depois	dub=18:337302
 1001 Historias do Pernalonga (1982)	dub=18:26730
-101 Dálmatas (1961)	dub=20:20997,32:8303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773956.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773957.mp4	leg=32:59561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785836.mp4
-101 Dalmatas (1996)	dub=18:11674,22:349837,22:316293,26:349837,26:316293,32:8303,32:59561
+101 Dalmatas	dub=32:8303,32:59561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773956.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773957.mp4	leg=32:59561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785836.mp4
+101 Dálmatas (1961)	dub=20:20997
+101 Dalmatas (1996)	dub=18:11674,22:349837,22:316293,26:349837,26:316293
 101 Dálmatas 2 - A Aventura de Patch em Londres (2003)	dub=18:13654,20:20998
 102 Dalmatas (2000)	dub=18:10481
 103 Gol	dub=18:949811
@@ -492,7 +494,7 @@ A Última Missão 4K	dub=22:338546,26:338546,32:54338
 A Última Refeição 4K	dub=22:405258,26:405258
 A Última Semana de Jesus 4K	dub=22:406114,26:406114
 A Última Sessão de Freud 4K	dub=22:265887,26:265887,32:54343
-#Alive (2020)	dub=18:614696,20:64997,32:47592
+#Alive (2020)	dub=18:614696,20:64997
 #Alto Realidade (2017)	dub=18:455656,20:284258
 #AMFAD All My Friends Are Dead	dub=18:1090323,22:363454,22:363453,26:363454,26:363453,32:53550,32:59440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784792.mp4	leg=18:1090323.mp4?lang=leg,32:59440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785973.mp4
 #Captured (2017)	dub=20:152829,18:476424
