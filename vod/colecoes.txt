@@ -126,10 +126,6 @@ filtro	cachorros	Temas	Cachorros e animais
 filtro	princesas	Temas	Princesas e contos de fadas
 filtro	lgbt	Temas	LGBTQIA+
 filtro	anos80	Temas	Nostalgia anos 80
-f	#AMFAD All My Friends Are Dead	serialkiller,escola
-f	#Alive (2020)	zumbis,sobrevivencia
-f	#Alto Realidade (2017)	escola
-f	#REALITYHIGH	escola
 f	+Velozes +Furiosos (2003)	velozes,universal,esportes
 f	...E Frankenstein Criou a Mulher	halloweentema
 f	...E o Bravo Ficou Só (1967)	paramount,cachorros
@@ -159,7 +155,6 @@ f	007: Sem Tempo para Morrer (2021)	bond,livros,espionagem
 f	007: Somente para Seus Olhos (1981)	bond
 f	007: Um Novo Dia para Morrer (2002)	bond,espionagem
 f	1 - Harry Potter E A Pedra Filosofal	harrypotter,warner,livros,bruxaria
-f	10	velozes,universal,esportes
 f	10 000 A C (2008)	warner
 f	10 Coisas Que Eu Odeio em Você (1999)	escola
 f	10 Regras Para Um Relacionamento Aberto	lgbt
@@ -360,6 +355,7 @@ f	A Bela Adormecida (1959)	disney,bruxaria,princesas
 f	A Bela Adormecida - No Reino da Magia	princesas
 f	A Bela e a Fera	disney,remakes,bruxaria,musicais,princesas
 f	A Bela e a Fera (1991)	disney,musicais,princesas
+f	A Bela e a Fera (2007)	princesas
 f	A Bela e a Fera (2009)	disney,remakes,bruxaria,musicais,princesas
 f	A Bela e a Fera (2010)	disney,musicais,princesas
 f	A Bela e a Fera (2014)	livros,bruxaria,princesas
@@ -419,6 +415,7 @@ f	A Casa de Vidro (2001)	sony
 f	A Casa do Espanto 2	zumbis,viagemtempo
 f	A Casa do Espanto 3	serialkiller
 f	A Casa do Lago (2006)	remakes,medicos,cachorros
+f	A Casa do Medo	serialkiller,policiais
 f	A Casa do Medo (2018)	serialkiller,policiais
 f	A Casa do Terror (2019)	halloweentema
 f	A Casa dos 1000 Corpos (2003)	halloweentema
@@ -429,7 +426,6 @@ f	A Casa que Pingava Sangue	vampiros,bruxaria
 f	A Catástrofe do Biscoito de Natal (2022)	natal
 f	A Caverna	viagemtempo,policiais
 f	A Caçada	universal,blumhouse,sobrevivencia
-f	A Caçada (1996)	mafia
 f	A Caçada ao Outubro Vermelho	paramount,livros,anos80
 f	A Cela	serialkiller,policiais,cachorros
 f	A Cela 2	serialkiller
@@ -670,7 +666,6 @@ f	A Garota de Rosa Shocking (1986)	paramount,escola,anos80
 f	A Garota do Calendário (1993)	sony,escola
 f	A Garota no Trem (2013)	dreamworks,livros
 f	A Garota que Conquistou o Tempo	viagemtempo,escola
-f	A Gente	paramount,livros
 f	A Gente Se Vê Ontem (2019)	assalto,viagemtempo
 f	A Geração do Mal (2022)	serialkiller
 f	A Good Person (2023)	esportes
@@ -782,6 +777,7 @@ f	A Incrivel Jornada 2: Perdidos em São Francisco (1996)	disney,cachorros
 f	A Incrível História da Ilha das Rosas (2020)	fatosreais
 f	A Incrível História de Henry Sugar (2023)	livros
 f	A Incrível História de Mario Capecchi (2022)	fatosreais
+f	A Incrível Jornada (1963)	disney,cachorros
 f	A Incrível Mulher Que Encolheu	universal
 f	A Indestrutível Tatiana Suarez	fatosreais,esportes
 f	A Infancia de um Lider (2016)	livros
@@ -1248,6 +1244,7 @@ f	A Vingança é Minha (2012)	artesmarciais
 f	A Virada Errada	medicos
 f	A Virgem Vermelha (2024)	prime,fatosreais,truecrime
 f	A Virgem da Pedreira (2026)	escola
+f	A Visita	blumhouse
 f	A Visita (2015)	blumhouse
 f	A Vizinha Perfeita (2025)	truecrime
 f	A Vizinhança Assombrada	lobisomem,policiais
@@ -1289,6 +1286,7 @@ f	A Última Galáxia (2021)	espaco
 f	A Última Loja de Consertos	lgbt
 f	A Última Luta	artesmarciais
 f	A Última Missão	prime,assalto,mafia
+f	A Última Missão (1973)	livros
 f	A Última Missão (2018)	fatosreais
 f	A Última Missão (2025)	prime,assalto,mafia
 f	A Última Noite (2021)	livros
@@ -2289,7 +2287,6 @@ f	Batman: O Cavaleiro das Trevas (2008)	dc,warner,superherois,quadrinhos,mafia
 f	Batman: O Cavaleiro das Trevas Ressurge (2012)	dc,warner,superherois,quadrinhos
 f	Batman: O Misterio da Mulher Morcego (2003)	dc,warner,superherois,quadrinhos
 f	Batman: O Retorno (1992)	dc,warner,superherois,quadrinhos,natal
-f	Batman: O Retorno do Cavaleiro das Trevas	dc,warner,superherois,quadrinhos,distopia
 f	Batman: Sangue Ruim (2016)	dc,warner,superherois,quadrinhos
 f	Battleship: A Batalha dos Mares (2012)	universal
 f	Bau, Um Artista Na Guerra (2025)	fatosreais,guerra2
@@ -2585,7 +2582,6 @@ f	Byzantium: Uma Vida Eterna (2013)	vampiros
 f	C.I.C. - Central de Inteligência Cearense (2025)	globoplay,espionagem
 f	C.R.A.Z.Y.: Loucos de Amor	escola,lgbt
 f	CB4 - Uma História Sem Rap End	universal
-f	CHORUS	musicais,lgbt
 f	CHiPs: O Filme (2017)	warner,policiais
 f	CJ7 - O Brinquedo Mágico	sony,alienigenas
 f	CTRL	robos
@@ -2826,21 +2822,11 @@ f	Chaos Walking	livros,distopia
 f	Chaplin (1992)	fatosreais
 f	Chappie (2015)	sony,robos,distopia
 f	Charada	universal,espionagem
-f	Charlie Brown (1969)	superherois,quadrinhos
-f	Charlie Brown (1971)	superherois,quadrinhos
-f	Charlie Brown (1972)	natal
 f	Charlie Brown (1973)	natal
-f	Charlie Brown (1974)	natal
 f	Charlie Brown (1975)	natal
-f	Charlie Brown (1980)	natal
 f	Charlie Brown (1981)	esportes
-f	Charlie Brown (1983)	esportes
 f	Charlie Brown (1984)	musicais
 f	Charlie Brown (1992)	natal
-f	Charlie Brown (1996)	natal
-f	Charlie Brown (2003)	natal,cachorros
-f	Charlie Brown (2022)	natal,halloweentema
-f	Charlie Brown! (1978)	paramount,escola,cachorros
 f	Charlie Brown's All-Stars!	esportes
 f	Charlie em Ação	livros
 f	Charlie, Um Grande Garoto (2008)	escola
@@ -3076,7 +3062,6 @@ f	Compramos um Zoológico (2011)	fatosreais
 f	Con Air,A Rota da Fuga (1997)	serialkiller
 f	Conan (1997)	livros,bruxaria
 f	Conan, O Destruidor (1984)	bruxaria
-f	Conan, o Bárbaro	livros,bruxaria
 f	Conan, o Bárbaro (1982)	livros,bruxaria
 f	Conan, o Bárbaro (2011)	livros,bruxaria
 f	Condado Macabro	policiais
@@ -3093,7 +3078,6 @@ f	Confiar (2010)	escola
 f	Confidencial	fatosreais
 f	Confidências à Meia-Noite (1959)	universal
 f	Confinado (2025)	remakes
-f	Confissao (1946)	sony
 f	Confissoes de Adolescente (2014)	globoplay,escola
 f	Confissoes de uma Adolescente em Crise (2004)	disney,escola
 f	Confissões de Natal	natal
@@ -3215,7 +3199,6 @@ f	Corrective Measures – Fuga da Prisão (2022)	superherois,quadrinhos
 f	Correndo Atrás	globoplay
 f	Correndo Atrás de um Pai (2017)	warner
 f	Correndo Contra o Tempo (2019)	blumhouse,viagemtempo
-f	Correntes	lgbt
 f	Corrida Contra o Destino	policiais
 f	Corrida Contra o Tempo (2026)	prime
 f	Corrida Maluca (2023)	esportes
@@ -3393,7 +3376,6 @@ f	DC Liga dos Superpets (2022)	superherois,quadrinhos,cachorros
 f	DC Showcase The Phantom Stranger	warner,superherois
 f	DNA: Caçada ao Predador (1997)	alienigenas,medicos
 f	DOA Vivo ou Morto	games,artesmarciais
-f	DOIS DESTINOS	warner,tribunal
 f	Da Colina Kokuriko	disney,ghibli,quadrinhos,escola
 f	Da Magia à Sedução (1998)	warner,livros,halloweentema,bruxaria,demonios
 f	Da Magia à Sedução: Feitiço de Amor (2026)	warner,livros,halloweentema,bruxaria
@@ -3478,7 +3460,6 @@ f	Dead Reckoning	missao,paramount,espionagem
 f	Dead Rising: Watchtower - O Filme	games,zumbis
 f	Dead Trigger - Tiroteio Zumbi (2017)	games,zumbis
 f	Dead Zone Operação Resgate	zumbis
-f	Dead Zone Operação Resgate (2022)	zumbis
 f	Deadpool & Wolverine (2024)	marvel,superherois
 f	Deadpool (2016)	marvel,superherois,quadrinhos
 f	Deadpool 2 (2018)	marvel,superherois,quadrinhos
@@ -3900,6 +3881,7 @@ f	Dublê de Anjo (2006)	remakes,medicos
 f	Dublê de Corpo	sony,serialkiller,policiais
 f	Dublê de Risco (2018)	fatosreais
 f	Duck Butter (2018)	lgbt
+f	Duck and Cover (1952)	sobrevivencia
 f	DuckTales: O Filme - O Tesouro da Lâmpada Perdida (1990)	disney
 f	Dude - A Vida É Assim (2018)	escola
 f	Dudu e Edu - Chorando de Medo	halloweentema
@@ -3950,7 +3932,6 @@ f	E Então Nós Dançamos	lgbt
 f	E Estrelando Pancho Villa	hbo,fatosreais
 f	E Se Fosse Verdade (2005)	dreamworks,livros,medicos
 f	E.T. O Extraterrestre	universal,halloweentema,alienigenas
-f	ES O MEU UNICO (2007)	livros,escola
 f	EXmas	natal,lgbt
 f	Echo	alienigenas
 f	Echo Boomers: A Geração Esquecida (2020)	assalto
@@ -3990,7 +3971,6 @@ f	Ela é o Cara (2006)	dreamworks,esportes,escola,lgbt
 f	Elas Contra o Serial Killer (2021)	serialkiller,policiais
 f	Ele Acredita em Papai Noel! (2022)	natal
 f	Ele Disse	globoplay
-f	Ele Disse, Ela Disse	globoplay
 f	Ele Está de Volta	livros
 f	Ele Nunca Morre (2015)	vampiros
 f	Ele Não Está Tão a Fim de Você (2009)	livros
@@ -4139,7 +4119,6 @@ f	Entre Montanhas (2025)	appletv
 f	Entre Mulheres (2022)	livros
 f	Entre Nesta Dança Hip Hop no Pedaço	musicais
 f	Entre Piadas e Cigarros (2023)	fatosreais,livros
-f	Entre Segredos e Mentiras (2010)	fatosreais,anos80
 f	Entre Sombras (2018)	policiais
 f	Entre as Sombras (2019)	lobisomem
 f	Entre o Estádio e a Cozinha	disney,esportes,escola
@@ -4204,6 +4183,7 @@ f	Escritores da Liberdade	fatosreais,livros,guerra2,escola
 f	Esculturas da Vida (2022)	a24
 f	Escuridão Mortal	zumbis,vampiros
 f	Espanglês (2004)	sony,fatosreais
+f	Espantalho (1973)	warner
 f	Espantosa e Horrorosa	disney,livros,remakes
 f	Espelho Espelho Meu (2012)	princesas
 f	Espelho Meu	princesas
@@ -4271,7 +4251,6 @@ f	Estranhos Visitantes (1989)	livros,natal,halloweentema,alienigenas
 f	Estrelas Além do Tempo (2016)	fatosreais
 f	Estrelas de Cinema Nunca Morrem	fatosreais
 f	Estrondo na Escuridão (2023)	livros
-f	Está Chegando	fatosreais
 f	Está Tudo Bem Comigo (2024)	lgbt
 f	Estão Todos Bem	medicos
 f	Estômago 2: O Poderoso Chef (2024)	warner
@@ -4473,9 +4452,9 @@ f	Festa da Salsicha (2016)	sony,lgbt
 f	Festa no Ceu (2014)	musicais
 f	Festival Sangrento (2018)	halloweentema
 f	Festival of the Living Dead (2024)	zumbis
+f	Fica Comigo (1999)	escola
 f	Ficção Americana (2023)	lgbt
 f	Filadélfia (1993)	tribunal,lgbt,anos80
-f	Filha Perdida - Lost Daughter (2021)	livros
 f	Filha da Luz	paramount,demonios
 f	Filha do Mal (2012)	demonios
 f	Filhas Roubadas: Sequestro pelo Boko Haram (2018)	hbo
@@ -4927,6 +4906,7 @@ f	Guerra ao Terror (2008)	desastres
 f	Guerra contra Aliens (2019)	alienigenas
 f	Guerra de Likes (2021)	prime
 f	Guerra dos Monstros (2015)	sony,zumbis,vampiros,alienigenas
+f	Guerra dos Mundos (1953)	paramount,livros,alienigenas,distopia
 f	Guerra dos Mundos (2005)	dreamworks,paramount,livros,alienigenas,distopia,desastres,sobrevivencia
 f	Guerra nas Estrelas (1977)	starwars,lucasfilm,superherois,bruxaria,espaco,robos
 f	Guerra nas Estrelas O Império Contra-Ataca	starwars,lucasfilm,espaco,robos
@@ -5419,7 +5399,6 @@ f	Isto Não é Berlin	lgbt
 f	Isto Não é um Teste (2026)	livros,zumbis,distopia,sobrevivencia,escola
 f	Isto é Pelé (1974)	globoplay
 f	It	livros,halloweentema,escola,anos80
-f	It Capítulo 2	livros,halloweentema,lgbt,anos80
 f	It Ends	escola
 f	It's a Mystery, Charlie Brown	policiais,cachorros
 f	It's an Adventure, Charlie Brown	superherois,quadrinhos
@@ -6735,7 +6714,6 @@ f	Mortos Vivos	zumbis,desastres
 f	Mortos de Fome	sobrevivencia
 f	Moscou Contra 007 (1963)	bond,livros,espionagem
 f	Motel Destino (2024)	globoplay
-f	Mother	paramount
 f	Mother Mary (2026)	a24
 f	Motoqueiro Fantasma (2007)	marvel,sony,superherois,quadrinhos,demonios
 f	Motoqueiro Fantasma 2 (2011)	marvel,sony,superherois,quadrinhos,demonios
@@ -6931,7 +6909,6 @@ f	Natal Fora do Tempo (2020)	natal
 f	Natal Negro	remakes,natal,serialkiller
 f	Natal Outra Vez (2022)	remakes,natal
 f	Natal Para Sempre	livros,natal
-f	Natal Sangrento (2012)	remakes,natal,serialkiller
 f	Natal Sangrento (2019)	universal,blumhouse,remakes,natal,serialkiller
 f	Natal Sangrento 2: Retorno Macabro	natal,serialkiller
 f	Natal Sempre e Para Sempre	natal
@@ -7196,6 +7173,7 @@ f	O 3º Andar: Terror na Rua Malasana (2020)	warner,fatosreais
 f	O 6º Dia (2000)	sony,distopia
 f	O Abutre (2014)	serialkiller
 f	O Acampamento de Natal	natal
+f	O Acordo	fatosreais
 f	O Acordo (2021)	fatosreais
 f	O Advogado (2020)	lgbt
 f	O Advogado dos 5 Crimes (1999)	serialkiller,tribunal,policiais
@@ -7377,7 +7355,6 @@ f	O Chamado do Mal (2018)	demonios
 f	O Chapeleiro Louco (2021)	princesas
 f	O Charlatão (2020)	fatosreais,lgbt
 f	O Chef (2021)	natal
-f	O Chefe da Mafia - The Mafia Boss	mafia
 f	O Chefinho: Bônus de Natal (2022)	dreamworks,natal
 f	O Cinema Mal-Assombrado (2023)	policiais
 f	O Cisne	appletv
@@ -7801,6 +7778,7 @@ f	O Imbatível III: Redenção (2010)	artesmarciais
 f	O Imperador de Paris	fatosreais
 f	O Implacavel (2000)	remakes
 f	O Impossível (2012)	fatosreais,desastres
+f	O Impostor (2014)	mafia
 f	O Impostor Mascarado (2022)	truecrime
 f	O Império dos Sentidos (1976)	fatosreais
 f	O Incrível Homem que Derreteu	espaco
@@ -8003,7 +7981,6 @@ f	O Mundo Perdido: Jurassic Park (1997)	jurassic,universal,dinossauros
 f	O Mundo Vai Tremer (2025)	fatosreais,guerra2
 f	O Mundo de Andy	universal,fatosreais
 f	O Mundo dos Pequeninos	disney,ghibli,livros,cachorros
-f	O My Darling	livros
 f	O Mágico Inesquecível	bruxaria,musicais,cachorros
 f	O Mágico de Oz (1939)	livros,bruxaria,desastres,musicais
 f	O Máskara (1994)	superherois,quadrinhos,cachorros
@@ -8912,7 +8889,6 @@ f	P.S. Ainda Te Amo (2007)	livros
 f	P.S. Eu Te Amo (2007)	warner
 f	P2 - Sem Saída (2007)	natal
 f	PG: Psycho Goreman (2020)	alienigenas
-f	PS Ainda te amo (2007)	livros
 f	Pacarrete (2019)	fatosreais
 f	Paciente Zero (2020)	zumbis
 f	Paciente Zero: A Origem Do Vírus (2018)	zumbis,distopia
@@ -8949,6 +8925,7 @@ f	Palm Springs (2020)	viagemtempo,desastres
 f	Palm Trees and Power Lines (2023)	escola
 f	Palmeiras na Neve	warner,livros
 f	Palo Alto	livros,esportes,escola
+f	Paloma	lgbt
 f	Paloma (2022)	lgbt
 f	Palooza: Pura Curtição (2013)	distopia
 f	Pamela Anderson - Uma História de Amor (2023)	fatosreais
@@ -8969,7 +8946,6 @@ f	Papillon (2017)	fatosreais,livros,remakes
 f	Paprika (2006)	sony,livros
 f	Par ou Ímpar	mafia
 f	Para Sempre	shrek,dreamworks,bruxaria
-f	Para Sempre (2023)	marvel,superherois,quadrinhos
 f	Para Sempre Alice (2014)	livros
 f	Para Sempre Cinderela (1998)	princesas
 f	Para Todos os Garotos que Já Amei (2018)	livros,escola
@@ -8993,7 +8969,6 @@ f	Parque do Inferno (2018)	halloweentema,serialkiller
 f	Parte 1	dc,warner,superherois,quadrinhos
 f	Parte 2	warner,bruxaria
 f	Partes Ignoradas	escola
-f	Partido	livros
 f	Parto Forcado (2020)	blumhouse,natal
 f	Party Monster	livros,policiais
 f	Passado Violento (2022)	mafia
@@ -9421,7 +9396,6 @@ f	Prometheus (2012)	espaco,alienigenas,robos
 f	Prometheus 2 - Alien Covenant	espaco,alienigenas,robos
 f	Promising Young Woman	lgbt
 f	Pronto pra Corrida	esportes
-f	Propeller One Way Night Coach (2026)	livros
 f	Proposta Indecente (1993)	paramount
 f	Propriedades Estigmatizadas Possessão	demonios
 f	Prospect	sobrevivencia
@@ -9531,7 +9505,6 @@ f	Quanto Vale (2021)	fatosreais
 f	Quarentena (2008)	remakes,zumbis
 f	Quarentena 2 (2011)	zumbis
 f	Quarteto Fantastico 2	marvel,superherois,quadrinhos,espaco
-f	Quarteto Fantástico	marvel,superherois,quadrinhos,distopia
 f	Quarteto Fantástico (2005)	marvel,superherois,quadrinhos,espaco
 f	Quarteto Fantástico (2015)	marvel,superherois,quadrinhos,espaco
 f	Quarteto Fantástico e o Surfista Prateado (2007)	marvel,superherois,quadrinhos,espaco
@@ -9688,7 +9661,6 @@ f	Rede de Mentiras	warner,livros,espionagem
 f	Redemoinho	globoplay
 f	Redentor	globoplay,warner
 f	Redenção	netflix
-f	Redenção (2011)	artesmarciais
 f	Redes do Crime	assalto
 f	Reds	paramount,fatosreais
 f	Reefa: O Artista (2021)	fatosreais,escola
@@ -9701,7 +9673,9 @@ f	Refugio do Medo (2014)	livros,medicos
 f	Refém Por um Fio (2026)	fatosreais,tribunal
 f	Refém da Paixão (2013)	paramount,livros
 f	Refém do Silêncio (2001)	assalto
+f	Reféns	assalto
 f	Reféns (2011)	assalto
+f	Reféns (2020)	natal,demonios
 f	Reféns da Noite (2022)	assalto
 f	Reféns em Saratov	fatosreais
 f	Refúgio (2021)	espaco,distopia
@@ -10084,7 +10058,6 @@ f	Segredos de um Escândalo (2023)	fatosreais
 f	Segredos de uma Novela	paramount
 f	Segredos do Passado (2021)	livros,policiais
 f	Segredos na Noite	livros,medicos
-f	Segunda Chance	universal,livros
 f	Segunda Chance para o Primeiro Amor (2020)	livros,natal
 f	Segundas Intenções (1999)	livros
 f	Seguranca de Shopping 2	sony,assalto
@@ -10745,6 +10718,7 @@ f	Terra dos Mortos	universal,halloweentema,zumbis,distopia
 f	Terra e Luz	distopia
 f	Terra à Deriva	livros
 f	Terras Perigosas	fatosreais
+f	Terremoto (2014)	desastres
 f	Terremoto (2018)	universal,desastres
 f	Terremoto: A Falha de San Andreas (2015)	desastres
 f	Terrifier 3 (2024)	natal,serialkiller
@@ -12330,7 +12304,6 @@ s	72 Animais Perigosos: Ásia	netflix
 s	7Seeds	netflix,quadrinhos
 s	7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!	viagemtempo
 s	8 em Istambul	netflix
-s	8 em Istambul - Bir Baskadir	netflix
 s	86 EIGHTY-SIX	livros,robos
 s	9-1-1	policiais
 s	90 Minutos	esportes
@@ -12413,7 +12386,6 @@ s	A Costa do Mosquito	livros
 s	A Couple of Cuckoos	quadrinhos
 s	A Cozinha de Fermat	quadrinhos
 s	A Criatura	netflix,livros
-s	A Criatura - Yaratilan	netflix,livros
 s	A Criatura de Gyeongseong	netflix,sobrevivencia,medicos
 s	A Crise dos Caras	netflix
 s	A Dama	fatosreais,truecrime
@@ -12431,7 +12403,6 @@ s	A Dona da Bola	netflix,warner,esportes
 s	A Elite: Rangers do Exército Americano	paramountplus
 s	A Emissária Divina	viagemtempo
 s	A Enciclopédia de Istambul	netflix
-s	A Enciclopédia de Istambul - Istanbul Ansiklopedisi	netflix
 s	A Era de Miyu	livros
 s	A Era do Gelo: Histórias do Scrat	disneyplus
 s	A Era dos Dados	netflix
@@ -12483,7 +12454,6 @@ s	A Garota do Blog	warner,livros,escola
 s	A Garota do Cigarro	netflix,livros
 s	A Garota do Remo	netflix,escola
 s	A Garota na Fita	netflix,livros
-s	A Gata	globoplay
 s	A Gata Comeu	globoplay
 s	A Gata e o Rato	policiais
 s	A Geração Golpista	hulu
@@ -12626,7 +12596,6 @@ s	A Primeira-dama	showtime
 s	A Princesa Espanhola	starz,princesas
 s	A Princesa Guerreira	artesmarciais
 s	A Princesa Oferenda e o Rei das Feras	quadrinhos,demonios,escola
-s	A Prisioneira da Beleza	livros
 s	A Produtora	hbo
 s	A Promessa	netflix
 s	A Promessa - La Promesa	netflix
@@ -12758,7 +12727,6 @@ s	Acampamento de Magia para Jovens Bruxos	globoplay
 s	Acampamento de Verão	hbo,cartoon,bruxaria
 s	Acapulco	anos80
 s	Ace Attorney	games,tribunal
-s	Ace of the Diamond	quadrinhos,esportes,escola
 s	Aceleradas	netflix
 s	Acesso Total: Palmeiras	globoplay
 s	Acima de Qualquer Suspeita	warner,livros,remakes,tribunal
@@ -12871,7 +12839,6 @@ s	Alma	netflix
 s	Alma Gêmea	netflix,lgbt
 s	Alma-chan Wants to Be a Family!	quadrinhos,robos
 s	Alphonse	prime
-s	Alquimia Das Almas Dublado	bruxaria,artesmarciais
 s	Alquimia das Almas	bruxaria,artesmarciais
 s	Alta Fidelidade	hulu,remakes
 s	Altered Carbon	netflix,policiais
@@ -13038,11 +13005,8 @@ s	Apenas um Show: As Fitas Perdidas	cartoon
 s	Apesar de Tudo, Amor	quadrinhos
 s	Apocalipse V	netflix,superherois,quadrinhos,vampiros
 s	Apocalypse Hotel	robos,distopia
-s	Apollos Song	quadrinhos
 s	Aposta de Outro Mundo	netflix
-s	Aposta de Outro Mundo - Bir Ihtimal Daha Var	netflix
 s	Apostando Alto	robos
-s	Apple My Love	livros,lgbt
 s	Aprendendo a Lição	netflix,quadrinhos
 s	Aqua Teen: Esquadrão Força Total	cartoon
 s	Aquaman King of Atlantis	dc,hbo,warner,superherois,quadrinhos
@@ -13180,7 +13144,6 @@ s	As aventuras de Zhan Zhao	livros
 s	As Épicas Aventuras do Capitão Cueca	netflix,dreamworks,superherois
 s	As Últimas Horas do Titanic	bbc
 s	Asaf	netflix,mafia
-s	Asas da Ambicao - Kus Ucusu	netflix
 s	Asas da Ambição	netflix
 s	Ascendance of a Bookworm	quadrinhos,bruxaria
 s	Ascensão: Império Otomano	netflix
@@ -13209,7 +13172,6 @@ s	Assassinos Indianos: O Monstro de Bangalore	netflix,truecrime
 s	Assassímio da Marvel	marvel,hulu,superherois,quadrinhos
 s	Assim Como a Gente	globoplay
 s	Assim Falava Kishibe Rohan	quadrinhos
-s	Assumindo as Redeas	livros
 s	Assustadoramente Apaixonados	remakes,policiais
 s	Assédio	globoplay
 s	Asterix e Obelix: O Combate dos Chefes	netflix,superherois,quadrinhos
@@ -13220,7 +13182,6 @@ s	Asura	netflix,remakes
 s	Asura Cryin	livros,demonios,escola
 s	Ataque dos Titas	superherois,quadrinhos,distopia,sobrevivencia
 s	Ataque em Londres: Os Atentados de 7 de Julho	netflix
-s	Ate a Lua	livros
 s	Atelier Ryza: Ever Darkness & the Secret Hideout The Animation	games,bruxaria
 s	Atlanta	fx
 s	Atlanta's Missing and Murdered: The Lost Children	hbo
@@ -13413,7 +13374,6 @@ s	Ben 10: Omniverse	cartoon,viagemtempo,alienigenas
 s	Ben 10: Supremacia Alienígena	cartoon,alienigenas
 s	Ben-To	artesmarciais
 s	Benjaman Kyle: O Homem Sem Identidade	hbo
-s	Berco de Ouro - Enfes Bir Aksam	netflix
 s	Bergerac	bbc,policiais
 s	Berlim	netflix
 s	Berlim e a Dama com Arminho	netflix,assalto
@@ -13761,7 +13721,6 @@ s	Celebridades à Prova de Tudo	sobrevivencia
 s	Cells at Work!	quadrinhos
 s	Celtics City	hbo
 s	Cem Anos de Solidão	netflix,livros
-s	Cemiterio - Mezarlik	netflix
 s	Cemitério	netflix
 s	Cemitério de Animais: Assassinatos e Assombração	hbo,truecrime
 s	Cena do Crime – Assassinatos na Alemanha	netflix,truecrime
@@ -14057,7 +14016,6 @@ s	Crime de uma Dinastia: O Caso Murdaugh	hulu,truecrime
 s	Crime em Tempo Real	truecrime,policiais
 s	Crimes Graves	warner,policiais
 s	Crimes na Cabana	blumhouse,truecrime
-s	Criminal	paramountplus,policiais
 s	Criminal - Alemanha	netflix
 s	Criminal - Espanha	netflix,policiais
 s	Criminal - França	netflix
@@ -14171,7 +14129,6 @@ s	De Ferias com Travis Japan	disneyplus
 s	De Férias com o Ex Diretoria	paramountplus
 s	De Férias com o Ex: A Ressaca	paramountplus
 s	De Férias com o Ex: América Latina	paramountplus
-s	De Geracao Em Geracao	livros,artesmarciais
 s	De Mal a Pior	a24,lgbt
 s	De Memphis as Montanhas	hulu
 s	De Quem Estamos Fugindo?	netflix,livros
@@ -14197,7 +14154,6 @@ s	Dear My Secretary	livros
 s	Death & Robots	netflix,livros,robos,distopia,sobrevivencia
 s	Death Inc	netflix
 s	Death Note	quadrinhos,serialkiller,policiais
-s	Death Note Dublado	quadrinhos,serialkiller,policiais
 s	Death of the Pastor's Wife	netflix,truecrime
 s	Debaixo da Ponte: A Verdadeira História do Assassinato de Reena Virk	hulu,livros,truecrime,policiais,lgbt
 s	Decameron	netflix,livros
@@ -14255,7 +14211,6 @@ s	Desjuntados	prime
 s	Deslocados: A Série	netflix
 s	Desmascarado	disneyplus
 s	Desmascarando um Monstro: Aileen Wuornos	hbo,warner,serialkiller,truecrime,anos80
-s	Desnatural	policiais
 s	Desobedientes	netflix,lgbt
 s	Desordem Pública	netflix,livros,policiais
 s	Despachos de Outro Lugar	amc
@@ -14299,7 +14254,6 @@ s	Dexter: New Blood	showtime,livros,serialkiller,policiais
 s	Dexter: Pecado Original	livros,serialkiller
 s	Dexter: Ressurreição	livros,serialkiller,policiais
 s	Dexter: Sangue Novo	showtime,livros,serialkiller,policiais
-s	Dez Anos Amando em Silencio	livros
 s	Dia Zero	netflix,policiais
 s	Diablero	netflix,demonios
 s	Diabolik Lovers	vampiros
@@ -14405,7 +14359,6 @@ s	Dororo	quadrinhos,remakes,demonios
 s	Doubt	tribunal
 s	Doug	disney,nickelodeon,escola,cachorros
 s	Doug - O Robô Curioso	dreamworks
-s	Douluo Continent	livros
 s	Doutor Advogado	tribunal
 s	Doutor Castor	globoplay
 s	Doutor Clímax	netflix
@@ -14428,7 +14381,6 @@ s	Dragon Ball Classico	dragonball,superherois,quadrinhos,artesmarciais
 s	Dragon Ball DAIMA	dragonball,superherois,quadrinhos,bruxaria,demonios,artesmarciais
 s	Dragon Ball GT	dragonball,superherois,artesmarciais
 s	Dragon Ball Super	dragonball,viagemtempo,espaco,artesmarciais
-s	Dragon Ball Super Beerus Legendado	dragonball,superherois,quadrinhos,remakes,artesmarciais
 s	Dragon Ball Super: Beerus	dragonball,superherois,quadrinhos,remakes,artesmarciais
 s	Dragon Ball Z	dragonball,superherois,quadrinhos,robos,artesmarciais
 s	Dragon Ball Z Kai	dragonball,superherois,quadrinhos,robos,artesmarciais
@@ -14464,7 +14416,6 @@ s	Dungeon Meshi	quadrinhos
 s	Dungeon People	quadrinhos,bruxaria
 s	Dupla Identidade	globoplay,serialkiller
 s	Dupla do Barulho	warner
-s	Duran	disney,livros,alienigenas
 s	Durians Affair	viagemtempo
 s	Duster	hbo,warner,mafia
 s	Dá Cá	globoplay
@@ -14525,8 +14476,6 @@ s	Em Coma	netflix
 s	Em Defesa de Jacob	livros,escola,tribunal,policiais
 s	Em Dezembro Chegavam as brisas	netflix,livros
 s	Em Família	globoplay
-s	Em Meio a Uma Nevasca de Amor	esportes
-s	Em Meio à Tempestade	quadrinhos
 s	Em Movimento	disneyplus,superherois,quadrinhos,escola
 s	Em Nome da Fé: Uma Traição Sagrada	netflix
 s	Em Nome de Deus	globoplay,truecrime
@@ -14564,7 +14513,6 @@ s	Entre Laços	disneyplus,viagemtempo
 s	Entre Pai e Filho	netflix
 s	Entre Paredes	disneyplus
 s	Entre a Amizade e o Amor	quadrinhos,lgbt
-s	Entre a Lei e a Justica	quadrinhos,tribunal
 s	Entre a Vida e a Morte	disneyplus,quadrinhos
 s	Entrelinhas Pontilhadas	netflix,superherois,quadrinhos
 s	Entrevista com o Vampiro	amc,livros,vampiros,lgbt
@@ -14610,7 +14558,6 @@ s	Esquadrão de Heróis	marvel,cartoon,superherois,quadrinhos
 s	Esquemas da FIFA	netflix
 s	Esquiando para o Amor	livros,esportes
 s	Esquilo Sem Grilo	espionagem
-s	Esse Amor e Para Voce	remakes
 s	Estab Life: Great Escape	robos
 s	Estado Crítico: Vida ou Morte	netflix,medicos
 s	Estado de Furia	hbo
@@ -14656,7 +14603,6 @@ s	Eu Vou Te Encontrar	netflix,livros
 s	Eu e Mickey	disney
 s	Eu e o Universo	netflix
 s	Eu e o Ursinho Pooh	disney
-s	Eu sou o Conde Mais Bonito	quadrinhos
 s	Eu, Gordon Ramsay	netflix
 s	Eu, Tu e Ela	fatosreais,lgbt
 s	Eu, a Vó e a Boi	globoplay
@@ -15563,10 +15509,8 @@ s	Joe Pickett	paramountplus,livros,cachorros
 s	Jogada de Risco	globoplay
 s	Jogando Bem	livros
 s	Jogando com o Amor	disneyplus
-s	Jogando com o Amor - Dunyayla Benim Aramda	disneyplus
 s	Jogo Comprado	netflix,truecrime
 s	Jogo Cruzado	disneyplus
-s	Jogo Mortal	sobrevivencia
 s	Jogo da Lava	netflix
 s	Jogo de Amor e Fantasia	livros
 s	Jogo de Espiões	warner,espionagem
@@ -15618,7 +15562,6 @@ s	Just Because!	escola
 s	Just Beyond / A Escola do Além	disneyplus,livros
 s	Just a Little Game- Os Bastidores da LOUD	globoplay
 s	Justica 2	globoplay
-s	Justica Tardia	tribunal,policiais
 s	Justica Verdadeira	policiais
 s	Justificado	fx
 s	Justified	fx
@@ -15697,7 +15640,6 @@ s	Kengan Ashura	netflix,quadrinhos,artesmarciais
 s	Kenichi: O Discípulo Mais Forte	quadrinhos,artesmarciais
 s	Kenka Banchou Otome: Girl Beats Boys	artesmarciais
 s	Kentaro Hiyama: O Homem que Engravidou	netflix,quadrinhos
-s	Kenzo Kitakata SUIKODEN	livros
 s	Kevin	prime,cachorros
 s	Kevin Spacey: A História Não Contada	truecrime
 s	Kick Buttowski: Um Projeto de Dublê	disney
@@ -15753,7 +15695,6 @@ s	Komi Can't Communicate	quadrinhos
 s	Komi San Wa Comyushou Desu	quadrinhos
 s	Komori-san Wa Kotowarenai!	quadrinhos
 s	Kono Minikuku Mo Utsukushii Sekai	superherois
-s	Konosuba As Bencaos De Deus Neste Mundo Maravilhoso Dublado	bruxaria
 s	Konosuba As Bencaos de Deus Neste Mundo Maravilhoso	bruxaria
 s	Konosuba Uma Explosao Neste Mundo Maravilhoso	bruxaria
 s	Kore wa Zombie Desu ka?	zumbis,vampiros,bruxaria
@@ -15886,7 +15827,6 @@ s	Leonardo Da Vinci	fatosreais
 s	Les Miserables	livros
 s	Let Love	globoplay
 s	Let This Grieving Soul Retire	superherois,bruxaria,demonios,escola
-s	Let's End Our Friendship Now	quadrinhos
 s	Let's Go Karaoke!	quadrinhos,escola
 s	Leve-me para Onde as Nuvens Nascem	livros
 s	Level E	quadrinhos,espaco,alienigenas
@@ -15911,7 +15851,6 @@ s	Light & Magic	disneyplus,lucasfilm
 s	Light On Me	escola,lgbt
 s	Light Shop: Entre a Vida e a Morte	disneyplus,quadrinhos
 s	Like a Dragon: Yakuza	prime,games,mafia
-s	Like a Palette	livros
 s	Lilo e Stitch: A Série	disney,alienigenas
 s	Lincoln Rhyme: A Caçada pelo Colecionador de Ossos	policiais
 s	Linda Mentira	livros,medicos
@@ -16007,7 +15946,6 @@ s	Lupin III	quadrinhos,policiais
 s	Lupin da Politica	assalto
 s	Lupin the 3rd Part 6	quadrinhos,policiais
 s	Lupin the Third: The Woman Called Fujiko Mine	quadrinhos,policiais
-s	Luta pelo Amor	livros
 s	Lutadores	netflix
 s	Luther	bbc,serialkiller,policiais
 s	Luva De Pedreiro - O Rei da Jogada	hbo
@@ -16041,7 +15979,6 @@ s	Made in Abyss	quadrinhos,robos,distopia,sobrevivencia
 s	Made in Korea	disneyplus
 s	Madison	paramountplus
 s	Mafia Spies	paramountplus,livros
-s	Magarsus	hbo
 s	Magatsu Wahrheit: Zuerst	games,bruxaria
 s	Maggie: A Vidente	hulu
 s	Magi	quadrinhos,bruxaria
@@ -16121,7 +16058,6 @@ s	Mar do Sertão	globoplay
 s	Maradona: Conquista de um Sonho	prime,fatosreais,esportes
 s	Maravilhosa Sra. Maisel	prime
 s	Marbella	mafia
-s	Marcas do Amor	livros
 s	Marcella	policiais
 s	March comes in like a lion	quadrinhos,esportes,escola
 s	Marco Polo	netflix
@@ -16224,7 +16160,6 @@ s	Megaman	games,robos
 s	Megamente Domina!	dreamworks
 s	Megas XLR	cartoon,viagemtempo
 s	Meia-Noite no Hotel Pera Palace	netflix
-s	Meia-Noite no Hotel Pera Palace - Pera Palas'ta Gece Yarisi	netflix
 s	Meiji Gekken: 1874	crunchyroll,fatosreais,espionagem
 s	Meikyuu Black Company	quadrinhos,sobrevivencia
 s	Meio-heróis	superherois
@@ -16275,14 +16210,12 @@ s	Meu Casamento Feliz	escola
 s	Meu Chefe Malvado	livros
 s	Meu Demônio Favorito	demonios
 s	Meu Dente, Seu Amor	lgbt
-s	Meu Destino	globoplay
 s	Meu Dublê	livros
 s	Meu Encontro com o Mal	netflix,demonios
 s	Meu Estranho Perfeito	viagemtempo,policiais,anos80
 s	Meu Gato Endiabrado	cachorros
 s	Meu Homem é um Cupido	prime
 s	Meu Idol é Meu Chefe	quadrinhos
-s	Meu Idolo	tribunal
 s	Meu Marido	globoplay
 s	Meu Meteorologista Pessoal	quadrinhos,lgbt
 s	Meu Namorado Astronauta	netflix,espaco
@@ -16292,7 +16225,6 @@ s	Meu Pai e Outros Vexames	netflix
 s	Meu Papai Ainda é Noel	disneyplus,natal
 s	Meu Papai é Noel	disneyplus,natal
 s	Meu Pedacinho de Chão	globoplay
-s	Meu Porto Seguro	livros,lgbt
 s	Meu Primeiro Amigo é um Tapado	sony,quadrinhos
 s	Meu Querido Guardião	mafia,medicos
 s	Meu Querido Nêmesis	quadrinhos
@@ -16337,7 +16269,6 @@ s	Minha Amiga Nokotan é um Cervo	quadrinhos
 s	Minha Babá é Uma Vampira	vampiros
 s	Minha Carreira Brilhante	netflix,livros,remakes
 s	Minha Casa Repaginada	netflix
-s	Minha Confusao de Amor	quadrinhos,escola,lgbt
 s	Minha Crush Esqueceu os Óculos	quadrinhos
 s	Minha Habilidade Única Me Deixa Invencível no Nível 1	superherois,bruxaria
 s	Minha História de Amor com Yamada-kun Nível 999	quadrinhos
@@ -16354,7 +16285,6 @@ s	Minha Vênus	tribunal
 s	Minhas Aventuras com o Superman	dc,warner,cartoon,superherois,quadrinhos,alienigenas
 s	Minnie Toons	disney
 s	Minx: Uma Para Elas	hbo,starz
-s	Mira A Vida Depois do Divorcio - Mira Her Sey Yolundaymis Gibi	hbo
 s	Mira, a Detetive do Reino	disney,policiais
 s	Mira: A Vida Depois do Divórcio	hbo
 s	Miraculous Brothers	serialkiller
@@ -16389,7 +16319,6 @@ s	Mob Psycho 100	warner,superherois,quadrinhos,escola
 s	Mobile Suit Gundam- The Witch from Mercury	escola
 s	Mobile Suit Gundam: Iron-Blooded Orphans	mafia,espaco,distopia,sobrevivencia,escola,lgbt
 s	Mobile Suit Gundam: Requiem for Vengeance	netflix,sobrevivencia
-s	Mobius	livros,viagemtempo
 s	Modernos de Meia Idade	hulu,lgbt
 s	Molly McGee e o Fantasma	disney,bruxaria,musicais
 s	Mom	warner
@@ -16446,7 +16375,6 @@ s	Mou Ippon!	quadrinhos,artesmarciais,esportes
 s	Mouse	quadrinhos
 s	Mr Inbetween	fx
 s	Mr McMahon	netflix
-s	Mr Mikamis Classroom	escola
 s	Mr Unlucky Has No Choice but to Kiss	quadrinhos,lgbt
 s	Mr. Corman	a24
 s	Mr. Iglesias	netflix
@@ -16487,7 +16415,6 @@ s	Murder in a Small Town	livros,policiais
 s	Murderville	netflix
 s	Musafir Cafe	netflix,livros,tribunal
 s	Mushikago no Cagaster	netflix,quadrinhos
-s	Mushoku Tensei Jobless Reincarnation Dublado	bruxaria
 s	Mushoku Tensei: Jobless Reincarnation	bruxaria
 s	Mutante Rex	cartoon
 s	Muteking the Dancing Hero	espaco
@@ -16568,7 +16495,6 @@ s	Nada Oculto	livros,policiais
 s	Nada Ortodoxa	netflix,livros
 s	Nada Suspeitos	netflix
 s	Nada de Bandeja	netflix,esportes
-s	Nada descoberto	livros,policiais
 s	Nada para Ver Aqui	netflix
 s	Nada é o que Parece Ser	netflix,alienigenas
 s	Nagatoro-san	quadrinhos
@@ -16593,11 +16519,9 @@ s	Narcos	netflix,fatosreais,mafia,anos80
 s	Narcos: México	netflix,fatosreais,mafia,anos80
 s	Narcosatânica	hbo
 s	Narcoworld: Histórias do Tráfico	netflix
-s	Narenare -Cheer for you!	escola
 s	Narrativas Negras Não Contadas	hbo,warner
 s	Narue No Sekai	quadrinhos
 s	Naruto	naruto,superherois,quadrinhos,artesmarciais
-s	Naruto Clássico	naruto,superherois,quadrinhos,artesmarciais
 s	Naruto Shippuden	naruto,quadrinhos
 s	Nas Brechas da Lei	netflix,tribunal
 s	Nascar Racers: Os Super Pilotos	esportes
@@ -16623,6 +16547,7 @@ s	Newtopia	livros,zumbis
 s	Next in Fashion	netflix
 s	Neymar: O Caos Perfeito	netflix,esportes
 s	Nichijou - My Ordinary Life	quadrinhos,escola
+s	Nick Cannon: Pai de 12	netflix
 s	Nicky, Ricky, Dicky e Dawn	nickelodeon
 s	NieR:Automata Ver1.1a	games,alienigenas,robos,distopia
 s	Night Stalker: Tortura e Terror	netflix,serialkiller,truecrime,anos80
@@ -16674,17 +16599,14 @@ s	Nodame Cantabile	quadrinhos,escola
 s	Noite Adentro	netflix,distopia,sobrevivencia
 s	Noite de Paz	hbo,fatosreais,natal
 s	Noite de Verão	netflix
-s	Noivado Real	livros
 s	Non Non Biyori	quadrinhos
 s	Noragami	superherois,quadrinhos
 s	Normal People	bbc,livros,escola
-s	Norte Sul - Kuzey Guney	warner
 s	Noruega: O Retorno Que Promete	netflix,esportes
 s	Nos Seus Sonhos	prime
 s	Nos Tempos do Imperador	globoplay
 s	Nossa Bandeira é a Morte	hbo
 s	Nossa Cidade	netflix
-s	Nossa Cidade - Kasaba	netflix
 s	Nosso Destino	tribunal
 s	Nosso Eterno Verão	escola
 s	Nosso Hakone Ekiden	livros
@@ -17002,7 +16924,6 @@ s	O Poder	prime,superherois,livros,lgbt
 s	O Poder e a Lei	netflix,livros,tribunal
 s	O Polígamo	netflix,livros
 s	O Portal do Ollie	nickelodeon
-s	O Preco da Paixao - Siyah Beyaz Ask	medicos
 s	O Predador de Sevilha	netflix,fatosreais,truecrime
 s	O Presidente da Minha Escola	livros
 s	O Preço da Confissão	netflix
@@ -17094,7 +17015,6 @@ s	O Taxista	quadrinhos,policiais
 s	O Tempo Que Te Dou	netflix
 s	O Tempo Traz Você pra Mim	netflix,remakes,viagemtempo
 s	O Tempo ao Seu Lado	hbo
-s	O Tempo ao Seu Lado - Ilk ve Son	hbo
 s	O Tempo das Moscas	netflix
 s	O Tempo e o Vento	globoplay,livros
 s	O Terremoto do Everest	netflix,desastres
@@ -17109,7 +17029,6 @@ s	O Truque de Black	warner,bruxaria
 s	O Turista	bbc
 s	O Ultimato: Ou Casa ou Vaza	netflix
 s	O Ultimato: Queer Love	netflix
-s	O Ultimo Guardiao - The Protector - Hakan Muhafiz	netflix,superherois
 s	O Universo	hbo,warner
 s	O Universo de Stranger Things	netflix
 s	O Urso	hulu
@@ -17168,7 +17087,6 @@ s	Oi Tonbo	quadrinhos,esportes,escola
 s	Ojamajo Doremi	bruxaria
 s	Ok KO Vamos Ser Herois	cartoon,superherois
 s	Ok, K.O.! Vamos Ser Heróis	cartoon,superherois
-s	Ola Meus 20 Anos	escola
 s	Olhar Indiscreto	netflix
 s	Olhe nos Meus Olhos	medicos,policiais
 s	Olhos da Lei	warner
@@ -17180,7 +17098,6 @@ s	Olá, Amanhã!	espaco
 s	Olá? Sou Eu!	livros,viagemtempo,escola
 s	Omae wa Mada Gunma wo Shiranai	quadrinhos
 s	Omamori Himari	superherois,quadrinhos,demonios,escola
-s	Omar - Omer	fatosreais
 s	On My Block	netflix,escola
 s	Once Upon a Witch's Death	bruxaria
 s	Onda Boa com Ivete	hbo
@@ -17281,7 +17198,6 @@ s	Os Caçadores de Peles	hbo,warner,truecrime
 s	Os Contatinhos de Lauren	paramountplus
 s	Os Corretores de Beverly Hills	netflix
 s	Os Crimes da Nossa Mãe	netflix,truecrime
-s	Os Defeituosos	quadrinhos
 s	Os Desafios de Hailey	disney
 s	Os Desajustados de Seul	disneyplus,policiais
 s	Os Desaparecidos	bbc,policiais
@@ -17424,7 +17340,6 @@ s	Pai Solo	netflix
 s	Paint with Love	livros,lgbt
 s	Pais Por Acidente	disneyplus
 s	Pais em Campo	netflix,esportes
-s	Paixao - Pasion	globoplay
 s	Paixão Secreta por Você	livros,lgbt
 s	Paixão Sem Idade	netflix
 s	Palm Royale	appletv,livros
@@ -17603,7 +17518,6 @@ s	Policial ou Bandido: O Enigma de Eirik Jensen	netflix
 s	Polos Opostos	netflix
 s	Polvo	prime
 s	Ponto Cego	warner
-s	Ponto Cego - Kör Nokta	warner
 s	Ponto Final	netflix
 s	Ponto de Virada: 11/9 e a Guerra contra o Terror	netflix
 s	Ponto de Virada: A Bomba e a Guerra Fria	netflix
@@ -17705,13 +17619,11 @@ s	Projeto Livro Azul	fatosreais
 s	Projeto Lázaro	viagemtempo
 s	Projeto OVNI	netflix
 s	Projeto Zeta	warner,robos
-s	Promessa do Paraíso - Arayis	disneyplus
 s	Promise of Wizard	games,bruxaria
 s	Pronto-Socorro	netflix
 s	Protocol: Rain	esportes
 s	Provas Suspeitas	netflix,truecrime
 s	Proximo	netflix
-s	Proximo - Kimler Geldi Kimler Gecti	netflix
 s	Pseudo Harem	quadrinhos,escola
 s	Pssica	netflix,livros
 s	Psych: Agentes Especiais	policiais
@@ -17740,7 +17652,6 @@ s	Quando As Luzes Se Apagam	truecrime,policiais
 s	Quando Chama o Coração	livros
 s	Quando Ninguem Ve	netflix
 s	Quando Toca o Sino	disney
-s	Quando Voce For Eu	escola
 s	Quando Voo em Sua Direção	livros,escola
 s	Quando os Tubarões Atacam 360°	tubaroes
 s	Quanto Mais Vida, Melhor!	globoplay
@@ -17761,7 +17672,6 @@ s	Que História é Essa, Porchat?	globoplay
 s	Que Legal, Scooby-Doo!	warner,cartoon
 s	Que Mundo e Esse	globoplay
 s	Que Rei Sou Eu?	globoplay
-s	Que a Deusa te Abençoe da Morte	livros,policiais
 s	Que a Justiça Seja Feita	netflix
 s	Quebra-Cabeça Mortal	paramountplus
 s	Quebra-cabeça Criminal	truecrime,policiais
@@ -17812,7 +17722,6 @@ s	Ragna Crimson	quadrinhos,bruxaria
 s	Rain Dogs	hbo,lgbt
 s	Rainbow High	netflix
 s	Rainbow: Nisha Rokubou No Shichinin	quadrinhos,sobrevivencia
-s	Rainha - Kraliçe	prime
 s	Rainha Charlotte: Uma História Bridgerton	netflix,livros
 s	Rainha Cleópatra	netflix
 s	Rainha Vermelha	prime
@@ -17876,6 +17785,7 @@ s	Reformas Inacreditáveis	netflix
 s	Reformas de Luxo em Miami	netflix
 s	Refém	netflix
 s	Refúgio	prime,livros,lgbt
+s	Registro de Criaturas Fantasticas	livros,vampiros,lobisomem,bruxaria,demonios,espaco,alienigenas,robos
 s	Rei Demônio Daimao	bruxaria,demonios,escola
 s	Rei Lobo	netflix,livros,lobisomem
 s	Rei dos Stonks	netflix
@@ -17890,7 +17800,6 @@ s	Release that Witch	bruxaria,demonios
 s	Release the Spyce	espionagem
 s	Relembre	netflix
 s	Remedy	medicos
-s	Ren Yu	livros
 s	Renascendo Como Novato	esportes
 s	Renascendo Rico	livros
 s	Renascer	globoplay
@@ -18029,7 +17938,6 @@ s	SEAL Team	paramountplus
 s	SEAL Team: Soldados de Elite	paramountplus
 s	SEC: Sábados de Futebol Americano Universitário	netflix
 s	SERVAMP	superherois,quadrinhos,vampiros,cachorros
-s	SEVENTEEN OUR CHAPTER	disneyplus
 s	SHIBOYUGI: Jogos Mortais para Colocar Comida na Mesa	sobrevivencia
 s	SHIROHIYO - Reincarnated as a Neglected Noble: Raising My Baby Brother With Memories From My Past Life	bruxaria
 s	SHOSHIMIN: How to Become Ordinary	escola
@@ -18059,7 +17967,6 @@ s	Saiki Kusuo no Psi-nan: Reativado	netflix,superherois,quadrinhos
 s	Sailor Moon	quadrinhos,bruxaria
 s	Sailor Moon Crystal	quadrinhos,remakes,bruxaria,demonios
 s	Saindo do Armário com Colton Underwood	netflix,lgbt
-s	Saint Love Survivors	quadrinhos
 s	Saint X	hulu,livros
 s	Sakugan	livros,robos,distopia
 s	Sakuna: Of Rice and Ruin	games,bruxaria,escola
@@ -18078,7 +17985,6 @@ s	Salve-se Quem Puder	globoplay
 s	Salário Mínimo	netflix,escola
 s	Sam e Cat	nickelodeon
 s	Sam e Colby: Investigadores Paranormais	netflix
-s	Sammys Childrens Day	livros,mafia,anos80
 s	Sampa	globoplay
 s	Samurai Jack	cartoon,viagemtempo,robos
 s	Samurai Warriors	superherois
@@ -18191,7 +18097,6 @@ s	Seleção Argentina: A Série - Rumo a Catar	prime,esportes
 s	Seleção Artificial	netflix
 s	Selling Tampa	netflix
 s	Selva de Pedra	globoplay
-s	Sem Dor Sem Ganho	livros,viagemtempo
 s	Sem Escapatória	paramountplus,livros
 s	Sem Filtro	netflix
 s	Sem Limites com Chris Hemsworth	disneyplus
@@ -18281,7 +18186,6 @@ s	Shikkakumon no Saikyou Kenja	bruxaria
 s	Shin Ikki Tousen	quadrinhos,artesmarciais,escola
 s	Shin Sakura Taisen the Animation	games
 s	Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita	bruxaria
-s	Shine	nickelodeon
 s	Shining Vale	warner,starz
 s	Shinji: Double Shuffle	livros
 s	Shinobi no Ittoki	artesmarciais,escola
@@ -18709,7 +18613,6 @@ s	The A List	netflix,bbc,escola
 s	The Acolyte	disneyplus,lucasfilm,bruxaria,policiais,lgbt
 s	The Act	hulu,fatosreais,truecrime
 s	The Affair: Infidelidade	showtime
-s	The Air	appletv,guerra2
 s	The Americans	dreamworks,fx,espionagem,anos80
 s	The Ancient Magus' Bride	quadrinhos,bruxaria,escola
 s	The Apartment Job	policiais
@@ -18728,7 +18631,6 @@ s	The Blacklist	policiais
 s	The Boondocks	cartoon,superherois,quadrinhos
 s	The Boroughs	netflix
 s	The Boy Behind Me Has A Crush On Me	livros,escola
-s	The Boy and I Who Will Break Up in 100 Days	livros
 s	The Boys	prime,superherois,quadrinhos
 s	The Boys Apresenta: Diabólicos	prime,superherois,quadrinhos
 s	The Brilliant Healer's New Life in the Shadows	bruxaria,medicos
@@ -18794,7 +18696,6 @@ s	The File of Young Kindaichi Returns	quadrinhos,policiais
 s	The Finder	policiais
 s	The Fire	sobrevivencia
 s	The Fire Hunter	sobrevivencia
-s	The First Sight of Nanyang Overseas Chinese	viagemtempo
 s	The Fix	tribunal
 s	The Fixers	netflix
 s	The Flash - O Último Vingador	warner,superherois,quadrinhos
@@ -18858,13 +18759,11 @@ s	The L Word	showtime,lgbt
 s	The L Word: Geração Q	showtime,lgbt
 s	The Lady and the Dale	hbo
 s	The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life	quadrinhos,bruxaria,mafia
-s	The Land Of Warriors	livros
 s	The Last Kingdom	netflix,bbc,livros
 s	The Last Oath	zumbis,distopia,sobrevivencia
 s	The Last Summoner	bruxaria,demonios
 s	The Last of Us	hbo,games,distopia,sobrevivencia
 s	The Leftovers	hbo,warner,livros
-s	The Legend of Rosy Clouds	livros
 s	The Liberator	netflix,guerra2
 s	The Lie We Lived In	policiais
 s	The Little Drummer Girl	bbc,livros,remakes,espionagem
@@ -18935,7 +18834,6 @@ s	The Sacred Blacksmith	bruxaria
 s	The Saint's Magic Power is Omnipotent	bruxaria
 s	The Sandman	dc,netflix,warner,superherois,quadrinhos,bruxaria
 s	The Secret of Us	livros,lgbt
-s	The Servant Prince	quadrinhos
 s	The Seven Deadly Sins: Os Quatro Cavaleiros do Apocalipse	quadrinhos
 s	The Sheikh	prime
 s	The Shield: Acima da Lei	fx,assalto
@@ -18990,7 +18888,6 @@ s	The World Is Dancing	quadrinhos,escola
 s	The World&#039;s Finest Assassin Gets Reincarnated in Another World as an Aristocrat	bruxaria
 s	The World's Strongest Witch	bruxaria
 s	The Wrong Way to Use Healing Magic	bruxaria
-s	The Yakuza Boss’s Beloved	quadrinhos
 s	The Yakuza's Guide to Babysitting	quadrinhos
 s	The Yuzuki Family's Four Sons	quadrinhos,escola
 s	Theodosia	hbo,globoplay,bbc,livros,bruxaria
@@ -19027,8 +18924,6 @@ s	Tis Time for Torture Princess	quadrinhos,bruxaria
 s	Titio Avô	cartoon
 s	Titã Simbiônico	cartoon,alienigenas,robos
 s	Titãs	dc,hbo,warner,superherois,quadrinhos
-s	To Lose - Ayrilik da Sevdaya Dahil	netflix
-s	To Love & Cherish	livros
 s	To My Star	lgbt
 s	To Nessa	globoplay
 s	To Your Eternity	quadrinhos,sobrevivencia
@@ -19055,7 +18950,6 @@ s	Tokyo Magnitude 8.0	desastres,sobrevivencia,escola
 s	Tokyo Override	netflix
 s	Tokyo Ravens	bruxaria
 s	Tokyo Revengers	quadrinhos,viagemtempo,escola
-s	Tokyo Salad Bowl	quadrinhos
 s	Tokyo Underground	superherois,quadrinhos,escola
 s	Tokyo Vice	hbo,livros,mafia,policiais
 s	Tom Tem Dez Anos	hbo
@@ -19074,7 +18968,6 @@ s	Top Model	globoplay
 s	Top of the Lake	bbc
 s	Topi	mafia
 s	Toque Seu Coração	livros,tribunal
-s	Toquio PD Relacoes Publicas 2	policiais
 s	Toradora!	escola
 s	Tore	netflix,lgbt
 s	Toriko	quadrinhos
@@ -19178,12 +19071,10 @@ s	Twin Peaks	showtime,demonios,serialkiller,escola,policiais,anos80
 s	Twin Star Exorcists	quadrinhos,bruxaria,demonios
 s	Twisted Metal	games,distopia
 s	Twisted Tie (2026)	lgbt
-s	Twogether	netflix
 s	Tying the Knot with an Amagami Sister	quadrinhos
 s	Tyler Perry's Zatima	paramountplus
 s	Tyrant	fx
 s	Tá Tudo Certo	disneyplus
-s	Tóquio em Abril É…	quadrinhos,lgbt
 s	Tô de Graça	globoplay
 s	Túnel do Amor	globoplay
 s	UFO	espaco,alienigenas
@@ -19210,7 +19101,6 @@ s	Um Artista Polêmico	netflix
 s	Um Assassino Entre Amigos	truecrime
 s	Um Assunto Privado	prime,serialkiller,policiais
 s	Um Beijo do Gordo	globoplay
-s	Um Belo Dia	quadrinhos,viagemtempo
 s	Um Belo Dia para morrer	quadrinhos,viagemtempo
 s	Um Bom Dia para Ser um Cachorro	quadrinhos,escola,cachorros
 s	Um Bom Garoto	policiais
@@ -19421,7 +19311,6 @@ s	Vincenzo	mafia,tribunal
 s	Vingança Sabor Cereja	netflix,livros,bruxaria
 s	Vinte e Cinco, Vinte e Um	escola
 s	Vinte e Poucos Anos: Em Austin	netflix
-s	Vinte e Um	escola
 s	Vinyl	hbo
 s	Violetta	disney,musicais
 s	Violetta Momentos Favoritos	disneyplus
@@ -19538,7 +19427,6 @@ s	Woman of 9.9 Billion	policiais
 s	WondLa - A Trilogia	livros,alienigenas,robos,escola
 s	Wonderful Precure!	superherois,bruxaria,cachorros
 s	Wonka: O Bilhete Dourado	netflix
-s	Work Later Drink Now	quadrinhos
 s	World Dice Tour	natal
 s	World Trigger	quadrinhos,alienigenas
 s	Wotakoi: O Amor é Difícil para Otaku	quadrinhos
@@ -19554,7 +19442,6 @@ s	X-Men '97	marvel,disneyplus,superherois,quadrinhos
 s	X-Men Serie Animada	marvel,superherois,quadrinhos
 s	X-Men: Evolution	marvel,superherois,quadrinhos,escola
 s	Xena: A Princesa Guerreira	artesmarciais
-s	Xiao Fang	livros
 s	Xuxa, o documentário	globoplay
 s	Xógum: A Gloriosa Saga do Japão	fx,hulu,livros
 s	Y: O Último Homem	hulu,superherois,quadrinhos,distopia
@@ -19649,7 +19536,6 @@ s	com Papa Francisco	netflix
 s	da Marvel	marvel,superherois,quadrinhos
 s	de Ricky Gervais	netflix,cachorros
 s	dr4g0n	globoplay
-s	e o Bebê!	globoplay
 s	elDLIVE	quadrinhos,alienigenas
 s	exception	netflix
 s	iCarly	nickelodeon

@@ -1,3 +1,6 @@
+A Herança		0	120
+A Historia de Joana - La Historia De Juana		0	65
+A Horda Dourada		0	16
 H2O: Meninas Sereias	2006	0	78
 H2O: Meninas Sereias: Aventuras no Fundo do Mar		0	26
 Habeas Corpus	2026	0	8
@@ -23,7 +26,7 @@ Hakozume: Kouban Joshi no Gyakushuu		0	13
 Hakumei to Mikochi		0	12
 Hakuoki Reimeiroku S4		0	40
 Hal and Harper		0	8
-Halef		0	33
+Halef		0	25
 Halloween of Car City		0	19
 Halo	2022	0	17
 HALSTON		0	5
@@ -95,9 +98,9 @@ Heart Hunt		0	1
 Heart Pairing		0	2
 Heartbeat		0	16
 Heartbreak High: Onde Tudo Acontece [12998]		0	16
-Heartbreak High: Onde Tudo Acontece	2022	0	24
-Heartland		0	278
-Heartstopper		0	24
+Heartbreak High: Onde Tudo Acontece	2022	1	24
+Heartland		1	278
+Heartstopper		1	24
 Heated Rivalry		1	6
 Heaven		1	6
 Heaven Official’s Blessing		1	24
@@ -134,7 +137,7 @@ Henry Danger	2014	1	122
 Henry Monstrinho	2013	1	49
 Hensuki - Are you willing to fall in love with a pervert, as long as she’s a cutie?		1	12
 Herança em Jogo	2026	1	10
-Hercai	2019	1	315
+Hercai	2019	1	12
 Hercai: Amor e Vingança		1	609
 Hércules: A Lendária Jornada	1995	1	111
 Herdeiro O chamado das Raizes - Sucessor- Halef Koklerin Cagrisi		1	33
@@ -195,13 +198,13 @@ Hilda Furacão		1	32
 Hillsong: O Escândalo por Trás da Megaigreja	2022	1	4
 Himegoto		1	13
 Himouto! Umaru-chan		1	17
-Hina Logi: From Luck & Logic		1	12
-Hinomaru Sumo		1	24
-Hinomaruzumou		1	22
+Hina Logi: From Luck & Logic		2	12
+Hinomaru Sumo		2	24
+Hinomaruzumou		2	22
 Hip Hop Uncovered	2021	2	6
 Hipertensão		2	167
 His Dark Materials		2	23
-His Dark Materials - Fronteiras do Universo		2	23
+His Dark Materials - Fronteiras do Universo		2	8
 História de Amor	1995	2	318
 História de Amor: John F. Kennedy Jr. e Carolyn Bessette	2026	2	9
 História de Amor: John F. Kennedy Jr. e Caronlyn Bessette		2	9
@@ -280,7 +283,7 @@ Homens com Missão	2015	2	44
 Homens da Lei: Bass Reeves	2023	2	8
 Homens da Montanha	2012	2	8
 Homens da Montanha: Franco Atirador		2	8
-Homens de Terno	2025	2	134
+Homens de Terno	2025	2	133
 Homens de Terno LA		2	13
 Homens de uma Certa Idade		2	10
 Homens de Verdade	2025	2	16
@@ -295,9 +298,9 @@ Homicídio	2024	2	15
 Homicídio nos EUA: Gabby Petito	2025	2	3
 Homicídio nos EUA: Laci Peterson	2024	2	3
 Honey Lemon Soda		2	12
-Honey Trap (2026)		2	5
-Hong, A Infiltrada	2026	2	16
-Honor Thy Mother		2	14
+Honey Trap (2026)		3	5
+Hong, A Infiltrada	2026	3	16
+Honor Thy Mother		3	14
 Honra dos Reis		3	8
 Honra e Amor		3	77
 Hooligan	2025	3	5
@@ -372,9 +375,10 @@ Humanidade: A História de Todos Nós		3	12
 Humanos Extraordinarios		3	20
 Humor Negro- A Série		3	10
 Hundred		3	8
+Hungry Heart		3	1
 Hunter x Hunter [45952]		3	220
 Hunter x Hunter	2011	3	266
-Hush	2020	3	15
+Hush (2020)		3	15
 Hyakusho Kizoku Aristocracia Rural		3	12
 Hyouka		3	22
 Hyperdrive		3	10
@@ -382,6 +386,8 @@ HYPNOSISMIC -Division Rap Battle- Rhyme Anima		3	26
 Hysteria!	2024	3	8
 O Hacker Adolescente Mais Procurado		3	4
 O Herdeiro: A Dinastia do Freestyle		3	4
+O Herdeiro - Veliaht		3	26
+O Homem Certo - O Cara Real - Esas Oglan		3	8
 O Homem de Lugar Nenhum		3	6
 O Homem Mais Procurado da Índia (2023)		3	4
 O Homem na Arena: Tom Brady		3	10

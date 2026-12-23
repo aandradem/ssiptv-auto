@@ -5,6 +5,8 @@ A Revolução	dub=22:96836,26:96836,32:22085
 a Rinoceronte 4K	dub=32:250901
 A Rocha Encantada - Um Presente Especial 4K	dub=22:407550,26:407550
 A Rosa Negra	dub=22:406397,26:406397
+O RAMO EXTRA - QUE NOS TEUS DIAS FUTUROS EU JA NAO ESTEJA MAIS	dub=32:303016
+O RECOMECO AGORA SOU TITIA DO PRINCIPE ARREPENDIDO	dub=32:301753
 O Reflexo do Lago	dub=22:291324,26:291324
 O Reformatório Nickel 4K	dub=22:313299,26:313299,32:57654
 O Refúgio 4K	dub=22:367833,22:367828,26:367833,26:367828,32:98559,32:98564
@@ -22,15 +24,14 @@ O Rito da Dança 4K	dub=22:367696,22:267100,26:367696,26:267100,32:57704,32:9857
 O Roubo de 88 4K	dub=22:277880,26:277880,32:57699
 Os Radley 4K	dub=22:364798,26:364798,32:57917
 Os Rejeitados 4K	dub=22:253594,26:253594,32:57937
-R.I.P.D. 2: Rise of the Damned (2022)	dub=18:1013860,20:152101,22:196702,22:196701,26:196702,26:196701,32:6729,32:87602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804340.mp4	leg=20:158301,32:87602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792168.mp4
-R.I.P.D. 2: Rise of the Damned LEG (2022)	leg=20:145969
+R.I.P.D. 2: Rise of the Damned (2022)	dub=18:1013860,20:152101,22:196702,22:196701,26:196702,26:196701,32:6729,32:87602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804340.mp4	leg=20:158301,20:145969,32:87602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792168.mp4
 R.I.P.D. - Agentes do Além (2013)	dub=18:49524,20:2089,22:395712,22:395711,26:395712,26:395711,32:34645,32:34650,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780367.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780396.mp4	leg=32:314565,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801577.mp4
 R.M.N (2022)	leg=18:919570.mp4?lang=leg,20:158302
 Raat Akeli Hai	dub=22:64463,26:64463,32:87591	leg=32:87591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792077.mp4
 Rabbids: A Invasão - Missão Para Marte (2021)	dub=18:879097,20:113127,22:151944,22:151941,26:151944,26:151941,32:11007,32:87601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774864.mp4	leg=32:87601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792137.mp4
 Rabbit Trap (2025)	dub=18:1193824,22:370007,22:370006,26:370007,26:370006,32:99920,32:87607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794748.mp4	leg=32:87607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792200.mp4
-Rabid	dub=18:894206,22:167506,22:167505,26:167506,26:167505,32:36424,32:87613,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780815.mp4	leg=32:87613,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792255.mp4
-Rabid Legendado	leg=22:30567,26:30567,32:87611,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792227.mp4
+Rabid	dub=22:167506,22:167505,26:167506,26:167505,32:36424,32:87613,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780815.mp4	leg=32:87613,32:87611,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792255.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792227.mp4
+Rabid Legendado	leg=22:30567,26:30567,32:87611
 Raça (2016)	dub=18:323677,22:354269,22:354268,26:354269,26:354268,32:31070,32:87715,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779657.mp4	leg=32:87715,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792118.mp4
 Raça da Ganância	dub=22:362581,26:362581,32:87717	leg=32:87717,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792149.mp4
 Raça das Trevas	dub=18:20481,22:309555,22:309554,26:309555,26:309554,32:51616,32:87722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784303.mp4	leg=32:87722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792181.mp4
@@ -39,7 +40,7 @@ Raça Negra - Ao Vivo	dub=18:561041
 Racetime - Hora da Corrida (2018)	dub=20:2861,22:35968,26:35968,32:11019,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774952.mp4
 Racionais: Das Ruas de São Paulo Pro Mundo (2022)	dub=18:1033303,20:145749,22:180354,26:180354
 RADAR: As Aventuras do Cão Biônico (2023)	dub=18:1116410,20:248744,22:289621,22:289620,26:289621,26:289620,32:19113,32:87619,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776691.mp4	leg=32:87619,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792285.mp4
-Radical	dub=22:359261,22:359260,26:359261,26:359260,32:1064,32:87630,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795994.mp4	leg=18:756762.mp4?lang=leg,32:87630,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792351.mp4
+Radical	dub=22:359261,22:359260,26:359261,26:359260,32:1064,32:87630,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795994.mp4	leg=32:87630,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792351.mp4
 Radical: Ensinamentos de Um Professor (2023)	dub=20:281917
 Radical Move	dub=18:1115986
 Radio Flyer (1992)	dub=18:20763,20:249865,22:134110,26:134110,32:31029,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779871.mp4
@@ -50,11 +51,11 @@ Rafa Márquez: O Capitão (2024)	dub=18:1290627,20:238846,22:264356,22:264355,26
 Rafinha Bastos: Ultimato (2018)	dub=18:549443,22:22589,26:22589
 Rage of the Yeti	dub=18:78509
 Raging Grace (2023)	dub=18:879689,22:246454,26:246454,32:87627	leg=32:87627,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792378.mp4
-Ragnarok (2013)	dub=18:140818,18:983366,22:34750,26:34750,32:6740,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804404.mp4
+Ragnarok (2013)	dub=18:140818,22:34750,26:34750,32:6740,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804404.mp4
 Rags O Poder da Música	dub=22:403832,22:403831,26:403832,26:403831,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805913.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805928.mp4
 Raia 4	dub=18:544479,22:134066,26:134066,32:31037,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779380.mp4
 Rain Man	dub=18:380,22:170839,26:170839,32:31039,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779404.mp4
-Rainbow	dub=18:960170,32:34654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780424.mp4	leg=32:87637,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792432.mp4
+Rainbow	dub=32:34654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780424.mp4	leg=32:87637,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792432.mp4
 Rainbow [201054]	dub=18:201054,22:175622,22:175617,26:175622,26:175617,32:34654,32:87637
 Rainbow (2022)	dub=20:143434
 RAINHA ALFA TRAIDA RESSURGE CINZAS	dub=32:302270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798414.mp4
@@ -72,11 +73,11 @@ Rainha do Carvão (2025)	dub=18:1321656,20:281022,22:358065,22:358064,26:358065,
 Rainha do Everest: No Topo com Lhakpa Sherpa (2024)	dub=18:1156649,20:245874,22:278123,22:278122,26:278123,26:278122,32:87654	leg=32:87654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792173.mp4
 Rainha do Natal (2021)	dub=18:826451,20:146038,22:227019,26:227019,32:40251,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781988.mp4
 Rainha do Ring (2025)	dub=22:329643,26:329643,32:87659	leg=20:264571,32:87659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792204.mp4
-Rainha Lycan retorna Lycan Queen Fights Back	dub=32:303168	leg=32:303168,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799083.mp4
-RAINHA, NAO AMANTE	dub=32:302198	leg=32:302198,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798031.mp4
+Rainha Lycan retorna Lycan Queen Fights Back	dub=32:303168
+RAINHA, NAO AMANTE	dub=32:302198
 Rainhas do Crime (2019)	dub=18:487680,20:2350,22:398545,22:30438,26:398545,26:30438,32:6744,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804435.mp4
 Rainhas em Fuga (2023)	dub=18:1101799,20:151717,22:192107,22:192105,26:192107,26:192105,32:19108,32:87661,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776662.mp4	leg=32:87661,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792231.mp4
-Raio-X Banco Master	dub=18:1641789,22:367701,26:367701,32:98705,32:99794,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794401.mp4
+Raio-X Banco Master	dub=18:1641789,22:367701,26:367701,32:99794
 Raio-X Banco Master 4K	dub=22:367819,26:367819,32:98705
 Raio-X Lula 3	dub=18:1794652,22:400252,26:400252,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802138.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802167.mp4
 Raio-X Lula 3 4K	dub=22:400251,26:400251
@@ -105,7 +106,7 @@ Rambo Last Blood Legendado	leg=22:31431,26:31431,32:87662,http://encontreaquix.o
 Rambo: Programado Para Matar (1982)	dub=18:1368,20:2091,20:2096
 Ramona!	dub=32:19122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776739.mp4
 Rampage 2 (2014)	dub=18:250388,20:2097,22:401527,22:401526,26:401527,26:401526,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805127.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802449.mp4
-Rampage: Destruição Total (2018)	dub=18:427641,20:3187,20:676,22:336678,22:20208,26:336678,26:20208,32:256154,32:306268,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796391.mp4
+Rampage: Destruição Total (2018)	dub=18:427641,20:3187,20:676,22:336678,22:20208,26:336678,26:20208,32:306268,32:6765,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799672.mp4
 Rampage - Destruicao Total 4K	dub=22:381207,22:21500,26:381207,26:21500,32:256154,32:306268
 Rampage: President Down	leg=18:395925.mp4?lang=leg
 Ran	dub=22:352239,22:352238,26:352239,26:352238,32:6774,32:87667,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804234.mp4	leg=32:87667,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792287.mp4
@@ -134,7 +135,7 @@ Rastos de Sangue (2022)	dub=18:1081055,20:151983,22:194455,22:194448,26:194455,2
 Rastro de Maldade (2015)	dub=18:294963,20:63974,22:21828,26:21828,32:51605,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784208.mp4
 Rastro de Violência (2019)	dub=18:526964,20:287567,22:203325,22:203324,26:203325,26:203324,32:21837,32:87688,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777541.mp4	leg=32:87688,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792437.mp4
 Rastro do Ouro (2026)	dub=18:1669929,20:296397,22:377110,22:377109,26:377110,26:377109,32:254219,32:254823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795589.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796311.mp4	leg=32:254236,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795575.mp4
-Rastro Mortal (2019)	dub=18:565214,20:252964,18:1202816,22:300841,22:300840,26:300841,26:300840,32:6782,32:87696,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804303.mp4	leg=32:87696,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792526.mp4
+Rastro Mortal (2019)	dub=18:565214,20:252964,22:300841,22:300840,26:300841,26:300840,32:6782,32:87696,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804303.mp4	leg=32:87696,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792526.mp4
 Rastro Perdido	dub=18:275631
 Rastros da Violência (2013)	dub=18:100544,20:248606,22:378062,22:378061,26:378062,26:378061,32:255369,32:255393,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796275.mp4	leg=32:255393,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796133.mp4
 Rastros de Ódio (1956)	dub=18:3114,20:222527,22:371941,22:365278,26:371941,26:365278,32:96740,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794048.mp4
@@ -142,7 +143,7 @@ Rastros de um Crime	dub=32:21832,http://encontreaquix.org:80/movie/3llohwk4g9/kw
 Rastros de um Crime (2021)	dub=18:876024,22:160626,22:160625,26:160626,26:160625
 Rastros de um Crime (2022)	dub=20:125363
 Rastros de um Sequestro (2017)	dub=18:488623,22:303671,26:303671,32:45828,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782887.mp4
-Rastros de Vingança (2008)	dub=18:35381,20:296011,18:13200,22:365280,22:365279,26:365280,26:365279,32:96721,32:96868,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794349.mp4	leg=32:96868,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794086.mp4
+Rastros de Vingança (2008)	dub=18:35381,20:296011,22:365280,22:365279,26:365280,26:365279,32:96721,32:96868,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794349.mp4	leg=32:96868,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794086.mp4
 Rastros do Além (2018)	dub=20:287593,18:448095,22:355760,22:355759,26:355760,26:355759,32:45837,32:87691,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782937.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782967.mp4	leg=32:87691,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792463.mp4
 Ratatouille (2007)	dub=18:2062,20:253222,22:20441,26:20441,32:11033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774599.mp4
 Ratos	dub=18:29556
@@ -170,9 +171,10 @@ Razão e Sensibilidade 4K	dub=22:405283,22:405282,26:405283,26:405282
 Re-Animator: A Hora dos Mortos-Vivos (1985)	dub=18:1694,20:282373,22:311150,26:311150,32:36433,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780871.mp4
 Re-Animator: Fase Terminal (2003)	dub=18:11429,22:64464,26:64464,32:34659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780448.mp4
 Re:Born	leg=18:408866.mp4?lang=leg
-Re/Member (2022)	dub=18:991814,20:148937,18:1146475	leg=20:158308
+Re/Member (2022)	dub=18:991814,20:148937	leg=20:158308
+RE:MEMBER (2023)	dub=18:1146475
 Re Member The Last Night	dub=22:369374,26:369374,32:99642	leg=32:99642,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794994.mp4
-Reação em Cadeia (2021)	dub=18:12123,20:126388,18:872150,22:392621,22:392620,26:392621,26:392620,32:6786,32:312025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804338.mp4	leg=32:312025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801075.mp4
+Reação em Cadeia (2021)	dub=18:12123,20:126388,22:392621,22:392620,26:392621,26:392620,32:6786,32:312025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804338.mp4	leg=32:312025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801075.mp4
 Reading Lolita in Tehran	dub=22:347353,22:347352,26:347353,26:347352,32:31082,32:87732,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779748.mp4	leg=32:87732,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792239.mp4
 Ready or Not Legendado	leg=22:31432,26:31432,32:87728,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792212.mp4
 Reagan (2024)	dub=18:647245,20:254434,22:308403,22:308402,26:308403,26:308402,32:31088,32:87740,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779406.mp4	leg=20:261291,32:87740,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792300.mp4
@@ -203,24 +205,23 @@ Rebeldes [18555]	dub=18:18555,22:324837,22:324836,26:324837,26:324836,32:6799,32
 Rebeldes aos 16 (2021)	dub=18:923857,20:227969,22:255014,22:255013,26:255014,26:255013,32:19128,32:87802,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776797.mp4	leg=32:87802,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792271.mp4
 Rebeldes e Heróis	dub=18:10750,22:138915,26:138915,32:6804,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804479.mp4
 Rebeldia Indomável	dub=22:386824,22:386823,26:386824,26:386823,32:308625,32:308655,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799909.mp4	leg=32:308655,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799933.mp4
-Rebeliao (2015)	dub=18:360055,18:27031,22:398980,22:398979,26:398980,26:398979,32:6803,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804461.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801787.mp4
+Rebeliao (2015)	dub=18:360055,22:398980,22:398979,26:398980,26:398979,32:6803,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804461.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801787.mp4
 Rebelião em Alto Mar	dub=18:2669,22:106841,26:106841,32:6807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804492.mp4
 Rebelião Silenciosa	dub=22:384469,26:384469,32:307305	leg=32:307305,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799782.mp4
 Rebelles	dub=22:48209,26:48209,32:87787	leg=32:87787,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792186.mp4
 Rebellious	dub=18:1275261,22:313167,26:313167,32:87797	leg=32:87797,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792244.mp4
 Rebento	dub=18:496050,22:146806,26:146806,32:39179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781372.mp4
-Rebirth (2016)	dub=20:287548,18:369033,22:319862,26:319862,32:45848,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783024.mp4
+Rebirth (2016)	dub=20:287548,22:319862,26:319862,32:45848,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783024.mp4
 Rebobine, Por Favor	dub=18:4953
 Reboot Camp	dub=18:750600	leg=18:750600.mp4?lang=leg
 Reboot Seleção	dub=18:1708104
-REC	dub=18:1267173,18:1061422
 Recairei Baroes da Pisadinha	dub=20:102135
 RECASAMENTO COM O AMIGO DO MEU EX-MARIDO	dub=32:302715	leg=32:302715,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798609.mp4
 Receba! (2024)	dub=18:900587,20:292952,22:371678,26:371678,32:250510,32:254824,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794827.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796335.mp4
 Receita para Amar (2022)	dub=18:635887,20:121110,22:158004,26:158004,32:42766,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782185.mp4
 RECEITA PARA FINGIR UM CASAMENTO	dub=32:302883	leg=32:302883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798866.mp4
 Receita Para o Amor (2019)	dub=20:40795
-Receita Secreta (2020)	dub=18:706226,20:42496,20:158591,22:255109,22:255108,26:255109,26:255108,32:300940,32:19127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796654.mp4	leg=32:87807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792303.mp4
+Receita Secreta (2020)	dub=18:706226,20:42496,20:158591,22:255109,22:255108,26:255109,26:255108,32:19127,32:87807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776764.mp4	leg=32:87807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792303.mp4
 Receita: Violência	dub=18:72449
 Recém-Casado	dub=18:68941
 Recém-Casados	dub=18:12090,22:44186,22:20804,26:44186,26:20804,32:19132,32:19136,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776820.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776848.mp4
@@ -232,7 +233,7 @@ Reconhecidos (2025)	dub=18:1449001,20:295330
 RECONQUISTANDO MINHA EX BILIONARIA ESPOSA	dub=32:302727	leg=32:302727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798503.mp4
 Recontagem	dub=22:386826,22:386825,26:386826,26:386825,32:308624,32:308656,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799878.mp4	leg=32:308656,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799955.mp4
 Recreo (2018)	dub=18:503445,20:265983,22:330037,26:330037,32:31093,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779430.mp4
-Recrutas da Pesada (1981)	dub=18:10890,18:10583,22:398547,22:398546,26:398547,26:398546,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805093.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801627.mp4
+Recrutas da Pesada (1981)	dub=18:10890,22:398547,22:398546,26:398547,26:398546,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805093.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801627.mp4
 Recuerda	dub=18:1082360
 Recuerdos del mal	dub=22:396030,26:396030,32:315424	leg=32:315424,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801377.mp4
 Recuperando a Esperança (2013)	dub=18:176124,20:284622,22:21144,26:21144,32:31097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779459.mp4
@@ -249,7 +250,7 @@ Red Rocket	dub=18:763329,22:168543,22:168518,26:168543,26:168518,32:19139,32:878
 Red Rooms	dub=22:309930,22:309929,26:309930,26:309929,32:31109,32:87818,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779536.mp4	leg=32:87818,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792376.mp4
 Red Rooms: Obsessão Doentia (2023)	dub=20:254951
 Red Shoes And The Seven Dwarfs	dub=22:62472,26:62472,32:87834	leg=32:87834,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792457.mp4
-Red Sonja (2025)	dub=18:9626,22:341305,26:341305,32:87837	leg=18:13494.mp4?lang=leg,32:87837,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792022.mp4
+Red Sonja (2025)	dub=18:9626,22:341305,26:341305,32:87837	leg=32:87837,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792022.mp4
 Red Static Rising (2025)	dub=18:1455243
 Red Stone: Caçada Mortal (2021)	dub=18:823216,22:173297,22:173290,26:173297,26:173290,32:45853,32:87840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783051.mp4	leg=32:87840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792052.mp4
 RedBad: A Invasão dos Francos (2018)	dub=18:485296,22:408355,22:408354,26:408355,26:408354,32:6820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804171.mp4
@@ -264,9 +265,8 @@ Rédeas da Redenção (2019)	leg=20:158333
 Rédeas da Vida	dub=18:783080,22:341995,22:341994,26:341995,26:341994,32:31352,32:88654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779629.mp4	leg=32:88654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792553.mp4
 Redemoinho	dub=18:417579
 Redemption Day	dub=22:92586,26:92586,32:87845	leg=32:87845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792080.mp4
-Redenção	dub=18:45610,32:6824,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804205.mp4
+Redenção	dub=32:6824,32:300840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804205.mp4
 Redenção [554744]	dub=18:554744,22:133766,22:93741,26:133766,26:93741,32:6824
-Redenção (2011)	dub=32:300840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805098.mp4
 Redenção (2016)	dub=18:136418,20:2351.mkv
 Redencao Destinada	dub=32:303217	leg=32:303217,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799191.mp4
 Redenção - Lutando Pela Fé	leg=18:804673.mp4?lang=leg
@@ -289,7 +289,7 @@ Reencontrando O Amor Nesta Vida	dub=32:303377	leg=32:303377,http://encontreaquix
 Reencontro Ancestral	dub=18:1413553
 Reencontro com uma Paixao	dub=32:303196	leg=32:303196,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799050.mp4
 Reencontro de Natal	dub=18:479614,22:144034,26:144034,32:40246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781938.mp4
-REENCONTRO DO AMOR (2016)	dub=32:302907,32:301785,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798907.mp4	leg=32:301785,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797503.mp4
+REENCONTRO DO AMOR (2016)	dub=32:302907,32:301785,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798907.mp4
 Reencontro Mortal	dub=18:555249
 Refavela 40 (2019)	dub=18:669317,20:42768,22:397931,22:31932,26:397931,26:31932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801546.mp4
 Refazendo Laços (2023)	dub=18:964913,20:272165,22:343957,22:343956,26:343957,26:343956,32:31121,32:87878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779618.mp4	leg=32:87878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792288.mp4
@@ -297,15 +297,16 @@ Refém [797842]	dub=32:6836,32:87883	leg=18:797842.mp4?lang=leg
 Refém (2015)	dub=20:144927,18:954848,22:341804,22:341803,26:341804,26:341803,32:6836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804345.mp4	leg=32:87883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792321.mp4
 Refém da Paixão (2013)	dub=18:130150,20:284615,20:285021,22:357597,22:357596,26:357597,26:357596,32:31132,32:87894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779708.mp4	leg=32:87894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792386.mp4
 Refém de Uma Mentira (2023)	dub=18:977074,20:263715,22:328514,22:328513,26:328514,26:328513,32:31127,32:87901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779677.mp4	leg=32:87901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792444.mp4
-REFEM DO AMOR, RENASCIDO DO DOR	dub=32:301579,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797476.mp4
+REFEM DO AMOR, RENASCIDO DO DOR	dub=32:301579
 Refém do Espírito (2008)	dub=18:14098,22:97208,26:97208
 Refém do Jogo (2018)	dub=18:421658,20:2101
 Refem do Medo (2016)	dub=18:329981,22:25191,26:25191,32:31123,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779646.mp4
 Refém do Silêncio (2001)	dub=18:12103,20:287582,22:390286,22:390285,26:390286,26:390285,32:45858,32:310695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783077.mp4	leg=32:310695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800553.mp4
 Refém Por um Fio (2026)	dub=18:1263012,20:309647,22:399309,22:393788,26:399309,26:393788,32:313383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801860.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801962.mp4	leg=32:313383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801055.mp4
 Refém Rebelde (2021)	dub=20:64815.mkv,22:382669,22:382668,26:382669,26:382668,32:6845,32:87906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804411.mp4	leg=20:158310,32:87906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792036.mp4
-Reféns [744750]	dub=18:744750,22:378064,22:378063,26:378064,26:378063,32:255394,32:255417
-Reféns (2011)	dub=18:70578,18:738370,32:255417,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796142.mp4	leg=18:738370.mp4?lang=leg,32:255394,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796163.mp4
+Reféns	dub=22:378064,22:378063,26:378064,26:378063,32:255417,32:255394,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796142.mp4	leg=32:255394,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796163.mp4
+Reféns (2011)	dub=18:70578
+Reféns (2020)	dub=18:738370	leg=18:738370.mp4?lang=leg
 Reféns da Guerra	dub=18:820682,22:186758,22:186752,26:186758,26:186752,32:31135,32:87911,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779737.mp4	leg=32:87911,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792068.mp4
 Reféns da Noite (2022)	dub=18:960705,20:239900,22:266022,22:266021,26:266022,26:266021,32:21842,32:87917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777570.mp4	leg=32:87917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792100.mp4
 Reféns da Terra (2023)	dub=18:1178065,20:278840,22:352688,22:352687,26:352688,26:352687,32:1079,32:87922,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796189.mp4	leg=32:87922,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792131.mp4
@@ -322,7 +323,7 @@ Reforma com Romance (2024)	dub=18:1380983,20:278283,22:352977,22:352976,26:35297
 Reforma e Amor	dub=32:40254,32:87898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782016.mp4	leg=32:87898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792414.mp4
 Refugiado	dub=18:603651
 Refugiado Americano (2021)	dub=18:827315,22:155746,22:155745,26:155746,26:155745,32:51627,32:87889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784390.mp4	leg=20:158311,32:87889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792361.mp4
-Refúgio	dub=18:1098537,18:1581924,32:36462,32:87938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781048.mp4	leg=32:87938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792242.mp4
+Refúgio	dub=32:36462,32:87938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781048.mp4	leg=32:87938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792242.mp4
 Refugio (2020)	dub=20:99724,22:147460,22:147451,26:147460,26:147451
 Refúgio (2021)	dub=18:760873,20:282372
 Refúgio de Inverno (2026)	dub=18:1125701,20:302019
@@ -359,7 +360,7 @@ Rei do Ringue: A História de Jem Belcher (2022)	dub=18:943822,22:186810,22:1868
 Rei do Ringue: A História de Jem Belcher (2023)	dub=20:148826
 Rei do Rio	dub=18:186100,22:309887,26:309887,32:31142,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779410.mp4
 Rei dos Ladrões (2018)	dub=18:520360,20:65203,22:401531,22:401530,26:401531,26:401530,32:31147,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779436.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802506.mp4
-REI DOS PUNHOS	dub=32:301779	leg=32:301779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797813.mp4
+REI DOS PUNHOS	dub=32:301779
 REI DOS TRUQUES A VINGANCA COMECA	dub=32:303077	leg=32:303077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798986.mp4
 REI NOTURNO DE VOLTA AO SETIMO CEU	dub=32:302606	leg=32:302606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798330.mp4
 Reine Sobre Mim (2007)	dub=20:266088,22:394796,22:394795,26:394796,26:394795,32:31152,32:87981,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779464.mp4	leg=32:87981,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792026.mp4
@@ -388,10 +389,10 @@ Relatos de Guerra	dub=18:316042,22:296888,26:296888,32:37150,http://encontreaqui
 Relatos de um Assassino	dub=32:313708,32:313745,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800974.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801197.mp4	leg=32:313724,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801242.mp4
 Relatos de um Assassino (2025)	dub=18:1151766,22:394243,22:394241,26:394243,26:394241
 Relatos de um Assassino (2026)	dub=20:305235
-Relatos do Mundo (2020)	dub=18:581032,20:42497,22:94736,26:94736,32:256168,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805228.mp4
+Relatos do Mundo (2020)	dub=18:581032,20:42497,22:94736,26:94736,32:256168
 Relatos Selvagens (2014)	dub=18:265195,20:273552,22:375936,22:21146,26:375936,26:21146,32:31168,32:253383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779604.mp4	leg=32:253383,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795496.mp4
 Relaxe, Eu Sou Do Futuro (2023)	dub=18:994133,20:239439,20:218810,22:241572,22:241571,26:241572,26:241571
-Relay	dub=18:1575009,22:343977,26:343977,32:87999	leg=32:87999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792182.mp4
+Relay	dub=22:343977,26:343977,32:87999	leg=32:87999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792182.mp4
 Relay: Contrato Perigoso (2025)	dub=18:1088166,20:276636,22:350382,22:350381,26:350382,26:350381,32:45868,32:88004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782734.mp4	leg=32:88004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792213.mp4
 Relic	dub=22:62576,26:62576,32:88030	leg=32:88030,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792371.mp4
 Relíquia Macabra (2020)	dub=18:539181,20:21475.mkv,22:399693,22:112406,26:399693,26:112406,32:45872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782764.mp4	leg=20:158312
@@ -405,16 +406,15 @@ Remember [600138]	dub=18:600138,32:51633,32:88025
 Remember (2022)	dub=20:148945,22:187578,22:187563,26:187578,26:187563,32:51633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784450.mp4	leg=32:88025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792341.mp4
 Remember Me (2019)	leg=20:158315
 Remp-It 2	dub=18:1051056
-RENASCE, FILHO E NORA SURTAM	dub=32:301797,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797904.mp4
+RENASCE, FILHO E NORA SURTAM	dub=32:301797
 RENASCENDO DAS CINZAS	dub=32:301788	leg=32:301788,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797604.mp4
 ReNascer (2023)	dub=18:1058638
 Renascer da Terra	dub=22:381785,26:381785,32:301234	leg=32:301234,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797153.mp4
-Renascer para Terminar os Três Casamentos	dub=32:98114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794405.mp4
-Renascer para Terminar os Três Casamentos Dublado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802234.mp4
+Renascer para Terminar os Três Casamentos	dub=32:98114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794405.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802234.mp4
 RENASCEU COMO A QUERIDINHA DO CEO	dub=32:302326	leg=32:302326,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798181.mp4
 RENASCI AOS 8 ANOS PARA FAZER MEU PAI RICO E FELIZ	dub=32:301789	leg=32:301789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797638.mp4
 Renasci Como O Amor Perdido Do Magnata	dub=32:303227	leg=32:303227,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799011.mp4
-RENASCIDA DA HERDEIRA	dub=22:389638,26:389638,32:302129,32:302144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798177.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798182.mp4	leg=32:302722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798844.mp4
+RENASCIDA DA HERDEIRA	dub=22:389638,26:389638,32:302129,32:302144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798177.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798182.mp4
 Renascida das Trevas (2018)	dub=18:554636
 Renascida do Inferno	dub=18:243940,22:33407,26:33407,32:51659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784218.mp4
 Renascida Domando O Lorde Libertino	dub=22:389639,26:389639
@@ -437,7 +437,6 @@ RENDER-SE AO MEU PROFESSOR	dub=32:302155,32:302225,http://encontreaquix.org:80/m
 Render-se Jamais	dub=18:12721,32:6884,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804238.mp4
 Renegades	dub=18:335788,22:266024,22:266023,26:266024,26:266023,32:6879,32:88039,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804203.mp4	leg=32:88039,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792423.mp4
 Renegado Imortal: Descida Divina (2025)	dub=22:343564,26:343564,32:88044	leg=18:1483614.mp4?lang=leg,32:88044,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792453.mp4
-Renegados	dub=18:288269
 Renegados [913604]	dub=18:913604
 Renegados (2012)	dub=18:44018
 Renegados (2022)	dub=20:239902
@@ -463,7 +462,7 @@ Réquiem para um Sonho	dub=18:641,22:197448,26:197448,32:31357,http://encontreaq
 Resgatados dos Tubarões (2023)	dub=18:1126536,20:154846,22:207373,26:207373
 Resgatados Pela Graça (2013)	dub=20:6097,22:110747,26:110747
 Resgatando o Espírito de Natal	dub=22:386935,26:386935,32:308761	leg=32:308761,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800148.mp4
-Resgate	dub=18:616819,32:58302,32:31165,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786136.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779578.mp4
+Resgate	dub=32:58302,32:31165,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786136.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779578.mp4
 Resgate 2 (2023)	dub=18:697843,20:239281,20:292482,22:198701,22:198700,26:198701,26:198700,32:58298,32:6892,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786103.mp4	leg=20:158316,32:88077,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792214.mp4
 Resgate 2 4K	dub=22:199047,26:199047,32:58298
 Resgate (2019)	dub=18:545609,20:239280,22:44239,26:44239
@@ -476,7 +475,7 @@ Resgate do Coração (2019)	dub=20:71662,22:31933,26:31933,32:42790,http://encon
 Resgate em 12 Horas (2022)	dub=18:1048300,20:160126,22:221932,22:221931,26:221932,26:221931,32:6904,32:88081,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804409.mp4	leg=32:88081,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792243.mp4
 Resgate em Alta Velocidade	dub=32:6908,32:88089,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804439.mp4	leg=32:88089,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792305.mp4
 Resgate em Alta Velocidade (2013)	dub=18:146227,22:148754,22:148753,26:148754,26:148753
-Resgate em Alta Velocidade (2020)	dub=18:809267,32:300841,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805112.mp4
+Resgate em Alta Velocidade (2020)	dub=18:809267,32:300841
 Resgate Em Alto Risco (2019)	dub=20:239292,20:157938
 Resgate em Amsterdã (2023)	dub=18:996154,20:239645,20:236532,22:257907,22:257906,26:257907,26:257906,32:6913,32:88083,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804465.mp4	leg=32:88083,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792272.mp4
 Resgate em Grande Altitude (2025)	dub=18:1125899,20:295638,22:376094,22:376093,26:376094,26:376093,32:253696,32:254828,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796460.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805003.mp4	leg=32:253403,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795692.mp4
@@ -519,27 +518,27 @@ Residente	dub=18:433413
 Resiliência (2020)	dub=18:715257,20:983.mkv,20:42769,22:41208,26:41208
 RESISTA AO SR. LLOYD ROMANCE DIFERENCA DE IDADE	dub=32:302720	leg=32:302720,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798779.mp4
 Resistance	dub=22:63086,26:63086,32:88112	leg=32:88112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792023.mp4
-Resistência	dub=18:727589,18:96944,32:58323,32:6937,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785654.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799748.mp4	leg=32:88130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792146.mp4
+Resistência	dub=32:58323,32:6937,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785654.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799748.mp4	leg=32:88130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792146.mp4
 Resistência (2020)	dub=18:670292,22:383276,22:383275,26:383276,26:383275	leg=20:158317
 Resistência (2023)	dub=20:239461,20:216773
 Resistência 4K	dub=22:233798,26:233798,32:58323
-Resistentes (2024)	dub=20:254364,18:1233394,22:307316,26:307316
+Resistentes (2024)	dub=20:254364,22:307316,26:307316
 Resistindo às Tentações (2003)	dub=18:22309,20:287122,22:246984,26:246984,32:19157,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776599.mp4
 Resistir Ao Sr Lloyd Romance Idade Gap	dub=22:389643,26:389643
 Respect: A História de Aretha Franklin (2021)	dub=18:592863,20:169613,22:227421,22:162573,26:227421,26:162573,32:31180,32:88117,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779686.mp4	leg=32:88117,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792055.mp4
 RESPIRAR	dub=32:301480,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797239.mp4
-Respire (2024)	dub=18:720321,20:254191,18:1276279,22:305273,22:305272,26:305273,26:305272,32:58328,32:36466,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785709.mp4	leg=32:88125,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792116.mp4
+Respire (2024)	dub=18:720321,20:254191,22:305273,22:305272,26:305273,26:305272,32:58328,32:36466,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785709.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781077.mp4	leg=32:88125,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792116.mp4
 Respire 4K	dub=22:305584,26:305584,32:58328
 Respire Fundo (2021)	dub=18:714195,20:125257,22:159806,22:159805,26:159806,26:159805,32:31176,32:88131,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779656.mp4	leg=20:158318,32:88131,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792175.mp4
 Resplendor	dub=18:608289,22:300630,26:300630
 Resposta Armada (2017)	dub=18:450932
 Ressaca de Amor	dub=18:9870
 Ressignificar (2023)	dub=18:1187745,20:264038,22:345481,26:345481
-Ressurreição	dub=18:377452,32:31182,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779716.mp4	leg=32:88136,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792205.mp4
+Ressurreição	dub=32:31182,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779716.mp4	leg=32:88136,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792205.mp4
 Ressurreição [695562]	dub=18:695562,22:311239,22:311238,26:311239,26:311238,32:31182,32:88136
 Ressurreicao (2016)	dub=18:335778
 Ressurreição (2019)	dub=20:277908
-Ressurreição do Mal (2023)	dub=18:584004,20:160307,22:223888,22:223887,26:223888,26:223887,32:51670,32:88146,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784301.mp4	leg=32:88146,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792259.mp4
+Ressurreição do Mal (2023)	dub=18:584004,20:160307,22:223888,22:223887,26:223888,26:223887,32:51670,32:88146,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784301.mp4
 Ressurreição - Retalhos de Um Crime (1999)	dub=18:10359,20:287575,22:329694,26:329694,32:21846,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777188.mp4
 Ressuscitada e Casada com o Tio do Meu Ex!	dub=32:303356	leg=32:303356,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799396.mp4
 RESTAM TRES MESES OS ASSUNTOS MALUCOS DA SRA. GUSMAO	dub=32:302721	leg=32:302721,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798814.mp4
@@ -547,8 +546,7 @@ Resurgence	dub=18:850554	leg=18:850554.mp4?lang=leg
 Resurrection	dub=32:31191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779766.mp4	leg=32:88141,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792232.mp4
 Resurrection [447177]	dub=18:447177,32:31191,32:88141
 Resurrection (2017)	dub=22:180643,22:180622,26:180643,26:180622	leg=20:158320
-Resurrection (2022)	dub=20:130011
-Resurrection LEG (2022)	leg=20:145989
+Resurrection (2022)	dub=20:130011	leg=20:145989
 Retaliação (2022)	dub=20:265987,22:335997,22:335996,26:335997,26:335996,32:51673,32:88151,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784330.mp4	leg=32:88151,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792286.mp4
 Retiro do Amor (2023)	dub=18:1158693,20:258161,22:316310,22:316309,26:316310,26:316309,32:42795,32:88153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782337.mp4	leg=32:88153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792318.mp4
 Retiro Mortal	dub=18:605121,22:204472,22:204471,26:204472,26:204471,32:45896,32:88160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782900.mp4	leg=32:88160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792375.mp4
@@ -567,7 +565,7 @@ Retrato de um Certo Oriente	dub=22:388532,26:388532,32:309865,32:309869,http://e
 Retrato de uma Bêbada	leg=18:106219.mp4?lang=leg
 Retrato de uma Jovem em Chamas (2019)	dub=22:289527,26:289527,32:88182	leg=18:531428.mp4?lang=leg,20:158321,32:88182,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792101.mp4
 Retrato do Mal (2022)	dub=18:821669,20:307163,22:399695,22:399694,26:399695,26:399694,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801959.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802060.mp4
-Retratos de Guerra (2019)	dub=18:390874,20:263961,18:590306,22:329626,22:329625,26:329626,26:329625,32:31196,32:88193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779396.mp4	leg=32:88193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792163.mp4
+Retratos de Guerra (2019)	dub=18:390874,20:263961,22:329626,22:329625,26:329626,26:329625,32:31196,32:88193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779396.mp4	leg=32:88193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792163.mp4
 Retratos de uma Guerra (2018)	dub=20:42691,22:113018,26:113018,32:31200,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779424.mp4
 Retratos de Uma Obsessão	dub=18:9357,22:386283,22:386282,26:386283,26:386282,32:308346,32:308384,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799977.mp4	leg=32:308384,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799835.mp4
 Retratos Fantasmas (2023)	dub=18:1112548,20:159717,22:219677,26:219677
@@ -589,7 +587,7 @@ Revelação	dub=22:314679,22:314678,26:314679,26:314678,32:31205,32:88201,http:/
 Revelação Fatal (2023)	dub=20:238626,22:263718,22:263717,26:263718,26:263717,32:45906,32:88210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782953.mp4	leg=32:88210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792275.mp4
 Revelações	dub=32:58334,32:31215,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785772.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779518.mp4	leg=32:88216,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792307.mp4
 Revelações (2003)	dub=18:10922,22:316242,22:316241,26:316242,26:316241
-Revelações (2022)	dub=18:854323,20:238394,32:301236	leg=32:301236,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797203.mp4
+Revelações (2022)	dub=18:854323,20:238394,32:301236
 Revelações (2025)	dub=18:1210938,20:258149	leg=20:261369
 Revelações 4K	dub=22:317475,26:317475,32:58334
 Revelações Perigosas (2019)	dub=18:706005,20:153575,22:203323,22:203322,26:203323,26:203322,32:45910,32:88220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782980.mp4	leg=32:88220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792340.mp4
@@ -600,7 +598,7 @@ REVIRAVOLTA DO DESTINO	dub=32:301799	leg=32:301799,http://encontreaquix.org:80/m
 Revivendo o Natal (2011)	dub=18:81393,22:406743,22:406742,26:406743,26:406742
 Reviver	dub=22:383013,26:383013,32:301326,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797301.mp4
 Revolt	dub=18:110719
-Revolta (2017)	dub=20:282361,18:979772,22:128530,26:128530,32:36471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781100.mp4
+Revolta (2017)	dub=20:282361,22:128530,26:128530,32:36471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781100.mp4
 Revolta dos Malês	dub=22:378701,26:378701,32:255477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796486.mp4
 Revolução (1985)	dub=18:12701,22:144028,26:144028,32:31210,32:88231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779486.mp4	leg=32:88231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792419.mp4
 Revolução Contra a Morte	leg=18:1645880.mp4?lang=leg
@@ -623,7 +621,7 @@ Rick and Morty Summer Meets God	dub=32:11054,http://encontreaquix.org:80/movie/3
 Rick and Morty Summer Meets God (Rick Meets Evil)	dub=22:218871,22:208890,26:218871,26:208890,32:11054,32:88236
 Rick and Morty The Great Yokai Battle of Akihabara	dub=22:218883,22:218882,26:218883,26:218882,32:11064,32:88248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774866.mp4	leg=32:88248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792072.mp4
 Rick and Morty vs. Genocider	dub=22:218888,22:218887,26:218888,26:218887,32:11075,32:88263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774956.mp4	leg=32:88263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792179.mp4
-Ricki and the Flash De Volta pra Casa (2015)	dub=18:275601,20:287118,22:378703,22:378702,26:378703,26:378702,32:300938,32:19161,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796986.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776622.mp4	leg=32:255464,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796510.mp4
+Ricki and the Flash De Volta pra Casa (2015)	dub=18:275601,20:287118,22:378703,22:378702,26:378703,26:378702,32:19161,32:255464,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776622.mp4	leg=32:255464,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796510.mp4
 Ricky Bobby: A Toda Velocidade (2006)	dub=18:9718,20:287120,22:144117,26:144117,32:19166,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776648.mp4
 Ricky Stanicky (2024)	dub=18:1022690,20:239580,20:223018,22:252071,22:252070,26:252071,26:252070,32:58339,32:19170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785803.mp4	leg=32:88266,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792211.mp4
 Ricky Stanicky 4K	dub=22:265874,26:265874,32:58339
@@ -665,7 +663,7 @@ Rip in Time (2022)	leg=20:158325
 Rip Tide: A Garota da Hora	dub=18:457262
 Riphagen (2016)	dub=18:400387,22:21148,26:21148,32:31224,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779572.mp4
 Riqueza Perdida	dub=18:44853
-Riquinho (1994)	dub=18:11011,20:287128,22:370923,22:370922,26:370923,26:370922,32:300939,32:19175,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796620.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776707.mp4	leg=32:249884,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794959.mp4
+Riquinho (1994)	dub=18:11011,20:287128,22:370923,22:370922,26:370923,26:370922,32:19175,32:249884,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776707.mp4	leg=32:249884,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794959.mp4
 Riquinho de Papai (2024)	dub=18:1285660,20:277504,22:351912,22:351911,26:351912,26:351911,32:19183,32:88305,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776757.mp4	leg=32:88305,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792442.mp4
 Rir ou Morrer	dub=18:487635,22:231358,22:231356,26:231358,26:231356,32:31219,32:88289,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779545.mp4	leg=32:88289,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792362.mp4
 Rir Para Não Chorar	dub=18:1034334,22:404804,26:404804,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806782.mp4
@@ -679,7 +677,7 @@ Risco Máximo (1996)	dub=18:10861
 Risco Máximo (2016)	dub=20:2105
 Risco Maximo (2017)	dub=18:421313,22:383362,22:383361,26:383362,26:383361
 Risco Total (1993)	dub=18:9350,22:309890,22:257367,26:309890,26:257367,32:6950,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804306.mp4
-Rise (2022)	dub=20:126377,18:759054,22:163288,22:163286,26:163288,26:163286,32:58350,32:31233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785901.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779786.mp4	leg=32:88300,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792418.mp4
+Rise (2022)	dub=20:126377,22:163288,22:163286,26:163288,26:163286,32:58350,32:31233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785901.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779786.mp4	leg=32:88300,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792418.mp4
 Rise 4K	dub=22:167511,26:167511,32:58350
 Rise - A Ressurreição	dub=18:1872
 Risen	dub=22:213965,26:213965,32:88309	leg=32:88309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792470.mp4
@@ -703,7 +701,7 @@ Ritual Maldito (2020)	dub=18:696070,20:179985,22:229482,22:229461,26:229482,26:2
 Rivais (2024)	dub=18:937287,20:239730,20:238484,22:263165,22:263157,26:263165,26:263157,32:58355,32:42814,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785967.mp4	leg=32:88335,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792254.mp4
 Rivais 4K	dub=22:263164,26:263164,32:58355
 River (2021)	dub=18:322,22:115490,26:115490,32:88352	leg=20:158324,32:88352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792398.mp4
-River Wild (2023)	dub=18:8987,20:155841,18:1000475,22:209522,26:209522,32:45925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783064.mp4
+River Wild (2023)	dub=18:8987,20:155841,22:209522,26:209522,32:45925,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783064.mp4
 Riverdance: Uma Aventura Dançante (2021)	dub=18:756403,20:91144,22:146828,22:146827,26:146828,26:146827,32:11080,32:88350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774531.mp4	leg=32:88350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792347.mp4
 Rize	dub=22:357601,22:357600,26:357601,26:357600,32:88359	leg=32:88359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792450.mp4
 Road to Damascus	dub=18:803906	leg=18:803906.mp4?lang=leg
@@ -764,8 +762,8 @@ Rock of Ages	dub=18:783907
 Rock of Ages O Filme	dub=18:80585,22:378705,22:378704,26:378705,26:378704,32:31260,32:255465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779397.mp4	leg=32:255465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796125.mp4
 Rock Star	dub=18:12508,22:128876,26:128876,32:31262,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779425.mp4
 Rocketeer	dub=18:10249,22:348076,22:348075,26:348076,26:348075,32:6974,32:88402,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804484.mp4	leg=32:88402,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792304.mp4
-Rocketman (2019)	dub=18:504608,20:2353,22:368251,22:368250,26:368251,26:368250,32:31266,32:99114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779454.mp4	leg=20:158326,32:99114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794432.mp4
-Rocketman Legendado	leg=22:26886,26:26886,32:88403,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792336.mp4
+Rocketman (2019)	dub=18:504608,20:2353,22:368251,22:368250,26:368251,26:368250,32:31266,32:99114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779454.mp4	leg=20:158326,32:99114,32:88403,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794432.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792336.mp4
+Rocketman Legendado	leg=22:26886,26:26886,32:88403
 RocknRolla A Grande Roubada	dub=22:91421,26:91421,32:6983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804516.mp4
 Rockstar DUKI desde el fin del mundo	dub=18:1546933,22:346843,26:346843,32:88419	leg=32:88419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792452.mp4
 Rocky 3: O Desafio Supremo (1982)	dub=20:63876
@@ -803,7 +801,7 @@ Rolling Loud Um Festival de Problemas	dub=18:1336166,22:405081,26:405081	leg=htt
 Roma (2018)	leg=18:426426.mp4?lang=leg,20:158327
 Roma, Cidade Aberta	dub=18:307
 Roman J. Israel (2017)	dub=18:413362,20:301887,22:214178,26:214178,32:31303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779681.mp4
-Romance	dub=18:917440,22:366523,26:366523,32:97316,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794132.mp4
+Romance	dub=22:366523,26:366523,32:97316,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794132.mp4
 Romance à la Carte (2020)	dub=18:728204,20:284645,22:345130,22:345129,26:345130,26:345129,32:42833,32:88450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782200.mp4	leg=32:88450,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792170.mp4
 Romance com a Ex Exposa	dub=32:303158	leg=32:303158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799249.mp4
 Romance Com O Gangster	dub=32:303361	leg=32:303361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799063.mp4
@@ -815,7 +813,7 @@ Romance na Ficção (2023)	dub=18:1085648,20:289030,22:368114,26:368114,32:98802
 Romance nas Alturas (2022)	dub=18:723266,20:121115,22:157981,26:157981,32:42823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782165.mp4
 Romance no Ar: Uma Garota Apaixonada (2024)	dub=20:249787,22:294263,22:294262,26:294263,26:294262,32:42828,32:88445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782181.mp4	leg=32:88445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792579.mp4
 Romance Real na Estrada (2022)	dub=18:944946,20:283167,22:366911,22:366910,26:366911,26:366910,32:97662,32:97644,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794149.mp4	leg=32:97644,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794398.mp4
-Romeu e Julieta	dub=18:989957,32:39212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781532.mp4	leg=32:314567,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801636.mp4
+Romeu e Julieta	dub=32:39212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781532.mp4	leg=32:314567,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801636.mp4
 Romeu e Julieta [69057]	dub=18:69057,22:395273,22:395272,26:395273,26:395272,32:39212,32:314567
 Romeu + Julieta (1996)	dub=18:454,20:71664,22:341068,22:33555,26:341068,26:33555,32:31318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779784.mp4
 Romeu: O Vira Lata Atrapalhado	dub=18:20653
@@ -848,11 +846,11 @@ Rosa la Rose, Garota de Programa	leg=18:63153.mp4?lang=leg
 Rosa Magnética - Memórias (1995)	dub=20:2865
 Rosa Negra	dub=18:272610
 ROSA & PINHEIRO AMOR NO PODER	dub=32:302781	leg=32:302781,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798864.mp4
-Rosalina (2022)	dub=18:826769,20:145243,18:550037,22:177210,22:177204,26:177210,26:177204,32:58385,32:19189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785688.mp4	leg=32:88472,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792284.mp4
+Rosalina (2022)	dub=18:826769,20:145243,22:177210,22:177204,26:177210,26:177204,32:58385,32:19189,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785688.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776829.mp4	leg=32:88472,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792284.mp4
 Rosalina 4K	dub=22:179733,26:179733,32:58385
 Rosario (2025)	dub=18:1297028,20:275127,22:348318,22:348317,26:348318,26:348317,32:51709,32:88499,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784185.mp4	leg=32:88499,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792429.mp4
 Rosario Tijeras	dub=18:10810,22:264153,26:264153,32:21855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777246.mp4
-Rose	dub=22:346823,22:346822,26:346823,26:346822,32:31323,32:88477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779432.mp4	leg=18:901251.mp4?lang=leg,32:88477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792316.mp4
+Rose	dub=22:346823,22:346822,26:346823,26:346822,32:31323,32:88477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779432.mp4	leg=32:88477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792316.mp4
 Rose Matafeo Sem Parar	dub=18:1390010,22:300637,26:300637,32:88482	leg=32:88482,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792348.mp4
 Rose Red (1994)	dub=18:377037,22:21838,26:21838,32:51706,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784161.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806579.mp4
 Rosebush Pruning	dub=22:393575,26:393575,32:313384	leg=32:313384,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801084.mp4
@@ -872,7 +870,7 @@ Rota Suicida	dub=18:17689
 Roteiro de Casamento	dub=18:389995,22:329628,22:329627,26:329628,26:329627,32:42847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782427.mp4
 Rotting in the Sun	dub=22:246456,26:246456,32:88504	leg=32:88504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792456.mp4
 Roubada entre Sonhos	dub=22:407671,22:407670,26:407671,26:407670
-ROUBANDO A BELEZA (1996)	dub=32:302726	leg=32:302726,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798470.mp4
+ROUBANDO A BELEZA (1996)	dub=32:302726
 Roubando Carros	dub=18:345874
 Roubando Mussolini (2022)	dub=18:873125,20:145344,22:178559,22:178539,26:178559,26:178539,32:7027,32:88515,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804476.mp4	leg=32:88515,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792483.mp4
 Roubando Vidas (2004)	dub=18:11081,20:2118,22:129543,26:129543,32:7031,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804490.mp4
@@ -922,13 +920,13 @@ Rudy	dub=18:14534,22:127410,26:127410,32:31336,http://encontreaquix.org:80/movie
 Rufus 2 (2017)	dub=18:435737
 Rufus (2016)	dub=18:378221
 Rugrats em Paris: O Filme	dub=18:16340
-Ruido	dub=18:122702,32:42842,32:88581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782399.mp4	leg=32:88581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792515.mp4
+Ruido	dub=32:42842,32:88581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782399.mp4	leg=32:88581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792515.mp4
 Ruido (2022)	dub=18:960519,22:185181,22:185171,26:185181,26:185171
 Ruído (2023)	dub=20:148569
 Ruído Branco (2022)	dub=20:146984,22:183742,22:183741,26:183742,26:183741,32:58428,32:19208,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785971.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776585.mp4	leg=20:158331,32:88623,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792413.mp4
 Ruído Branco 4K	dub=22:184044,26:184044,32:58428
 Ruído da Morte	dub=22:370473,22:370472,26:370473,26:370472,32:249174,32:249235,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804637.mp4	leg=32:249235,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794904.mp4
-Ruídos (2025)	dub=18:1194963,20:289871,18:1500337,22:369163,22:369162,26:369163,26:369162,32:99754,32:99648,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794624.mp4	leg=32:99648,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794468.mp4
+Ruídos (2025)	dub=18:1194963,20:289871,22:369163,22:369162,26:369163,26:369162,32:99754,32:99648,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794624.mp4	leg=32:99648,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794468.mp4
 Ruim pra Cachorro (2023)	dub=18:912908,20:163900,22:255111,22:255110,26:255111,26:255110,32:58426,32:19199,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785938.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776921.mp4	leg=32:88574,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792469.mp4
 Ruim pra Cachorro 4K	dub=22:225526,26:225526,32:58426
 Rumba Love	leg=18:876435.mp4?lang=leg
@@ -940,9 +938,9 @@ RUMO A RUINA PAGAR AS SUAS ACOES	dub=32:303342,32:302063,http://encontreaquix.or
 Rumo ao Paraíso	dub=18:206,22:309894,22:309893,26:309894,26:309893,32:31333,32:88569,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779489.mp4	leg=32:88569,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792443.mp4
 Rumo ao Vento (2025)	dub=18:1318917,22:311813,26:311813,32:88579	leg=20:255818,20:261319,32:88579,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792492.mp4
 Rumspringa: Um Amish em Berlim (2022)	dub=18:956862,20:125190,22:159313,22:159305,26:159313,26:159305,32:19202,32:88586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776955.mp4	leg=20:158329,32:88586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792538.mp4
-Run	dub=18:787816,22:91426,26:91426,32:88601	leg=32:88601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792266.mp4
+Run	dub=22:91426,26:91426,32:88601	leg=32:88601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792266.mp4
 Run - Nunca Pare de Correr (2020)	dub=18:575072,20:287568,22:160424,26:160424,32:45945,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782771.mp4
-Run Rabbit Run (2023)	dub=20:153455,18:1284152,22:249898,22:249897,26:249898,26:249897,32:51737,32:88591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784774.mp4	leg=32:88591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792566.mp4
+Run Rabbit Run (2023)	dub=20:153455,22:249898,22:249897,26:249898,26:249897,32:51737,32:88591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784774.mp4	leg=32:88591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792566.mp4
 Runaway - Fora de Controle	dub=18:9507
 Running for Good: The Fiona Oakes Documentary	dub=18:554071
 Running with the Devil	dub=22:33409,22:30443,26:33409,26:30443,32:88596	leg=32:88596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792238.mp4

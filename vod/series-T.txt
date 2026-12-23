@@ -1,4 +1,7 @@
+A Tempestade dentro de Mim - İçimdeki Fırtına		0	6
 A Torre		0	11
+A Trap Called Desire (2026)		0	71
+O Tempo ao Seu Lado - Ilk ve Son		0	20
 T.O.T.S. – Serviço de Entrega de Filhotes	2019	0	74
 Tá Puxado!		0	26
 Tá Tudo Certo		0	4
@@ -95,11 +98,11 @@ Tegami Bachi		0	50
 Tegami Bachi: Letter Bee		0	49
 Teias do Destino		0	121
 Tekken: Bloodline	2022	0	6
-Teletubbies		0	26
-Teletubbies [211069]		0	26
-Tem que Suar		0	35
+Teletubbies		1	26
+Teletubbies [211069]		1	26
+Tem que Suar		1	35
 Temperature of Love		1	40
-Tempero do Amor	2026	1	8
+Tempero do Amor (2026)		1	8
 Tempestade de Andorinhas - Kirlangic Firtinasi		1	7
 Tempestade de Emoções		1	13
 Tempestades Implacáveis (2020)		1	6
@@ -144,7 +147,7 @@ Terra de Mulheres	2024	1	6
 Terra de Pecados	2026	1	5
 Terra do Ouro	2026	1	10
 Terra dos Meninos Pelados		1	4
-Terra e Paixão	2023	1	340
+Terra e Paixão	2023	1	293
 Terra Incógnita	2022	1	16
 Terra Indomável	2025	1	6
 Terra Nostra	1999	1	200
@@ -171,7 +174,7 @@ Thank You, Goodnight: A História de Bon Jovi	2024	1	4
 TharnType The Series		1	13
 That 90s Show		1	26
 That Damn Michael Che		1	6
-That Time I Got Reincarnated as a Slime	2018	1	101
+That Time I Got Reincarnated as a Slime	2018	1	100
 The 4400		1	43
 The 8 Show		1	8
 The 8th son? Are you kidding me?		1	12
@@ -182,7 +185,6 @@ The Accidental Influencer		1	13
 The Acolyte	2024	1	8
 The Act		1	8
 The Affair: Infidelidade		1	53
-The Air	2026	1	8
 The Air 4 Elements		1	8
 The Airport Chaplain		1	8
 The Alienist		1	18
@@ -196,8 +198,8 @@ The Archie Show		1	34
 The Ark		1	24
 The Assassin	2025	1	6
 The Asterisk War S2		1	24
-The Attaché		1	6
-The Banished Former Hero Lives as He Pleases		1	12
+The Attaché		2	6
+The Banished Former Hero Lives as He Pleases		2	12
 The Beast		2	11
 The Beatles: Get Back		2	3
 The Beauty: Lindos de Morrer	2026	2	11
@@ -215,14 +217,13 @@ The Bold Type		2	46
 The Boondocks		2	15
 The Borderline		2	6
 The Boroughs	2026	2	8
-The Boy and I Who Will Break Up in 100 Days	2026	2	6
 The Boy Behind Me Has A Crush On Me	2026	2	6
 The Boys	2019	2	40
 The Boys Apresenta: Diabólicos	2022	2	8
 The Brilliant Healer's New Life in the Shadows	2025	2	12
 The Brilliant Healers New Life in the Shadows		2	12
 The 'Burbs		2	8
-The Café Terraceand Its Goddesses		2	23
+The Café Terraceand Its Goddesses		2	24
 The Calling		2	8
 The Captain		2	7
 The Capture	2019	2	18
@@ -290,7 +291,6 @@ The Endgame: Um Conto de Vingança		2	10
 The Epoch of Miyu	2026	2	5
 The Equalizer		2	73
 The Equalizer A Protetora		2	74
-The Eternal Fragrance	2026	2	33
 The Exiled Heavy Knight Knows How to Game the System	2026	2	23
 The Expanse	2015	2	62
 The Fable	2024	2	25
@@ -298,7 +298,7 @@ The Fabulous		2	8
 The Faithful		2	6
 The Fall		2	17
 The Fall and Rise of Reggie Dinkins		2	6
-The Familiar of Zero		3	13
+The Familiar of Zero		3	49
 The Family		3	5
 The Family Circumstances of the Irregular Witch		3	12
 The Family: Democracia Ameaçada		3	5
@@ -311,7 +311,6 @@ The Fire	2026	3	20
 The Fire Hunter		3	30
 The First Jasmine		3	40
 The First Sight Of Nanyang		3	25
-The First Sight of Nanyang Overseas Chinese	2026	3	25
 The Fix		3	10
 The Fixers		3	10
 The Flash - O Último Vingador	1990	3	22
@@ -362,7 +361,6 @@ The Great Grape Ape Show		3	16
 The Great North	2021	3	97
 The Great Pottery Throw Down		3	10
 The Greatest Demon Lord Is Reborn as a Typical Nobody		3	12
-The Guilty		3	14
 The Hardy Boys		3	31
 The Head Mistério na Antártida		3	13
 The Healer Who Was Banished From His Party, Is, in Fact, the Strongest		3	12
@@ -398,8 +396,8 @@ The Killing		3	42
 The Killing - Além de um Crime		3	44
 The Killing Kind		3	6
 The King Eternal Monarch		3	16
-The King of Fighters Destiny		4	24
-The King's Avatar		4	27
+The King of Fighters Destiny		3	24
+The King's Avatar		3	27
 The Klutzy Class Monitor and the Girl with the Short Skirt		4	12
 The Knick	2014	4	20
 The L Word		4	70
@@ -407,14 +405,12 @@ The L Word- Generation Q		4	18
 The L Word: Geração Q		4	8
 The Lady and the Dale		4	4
 The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life		4	11
-The Land Of Warriors		4	38
 The Last Kingdom	2015	4	46
 The Last Oath	2026	4	24
 The Last of Us	2023	4	16
 The Last Summoner		4	12
 The Last Woodsmen		4	25
 The Leftovers		4	28
-The Legend of Rosy Clouds	2026	4	41
 The Liberator	2020	4	4
 The Lie We Lived In	2026	4	8
 The Little Drummer Girl		4	6
@@ -498,10 +494,10 @@ The Producers		4	10
 The Promised Neverland		4	23
 The Pushover		4	6
 The Queens Classroom		4	16
-The Quintessential Quintuplets		5	24
-The Rain		5	20
-The Rainmaker	2025	5	11
-The Ranch		5	36
+The Quintessential Quintuplets		4	24
+The Rain		4	20
+The Rainmaker	2025	4	11
+The Ranch		4	36
 The Rap Game		5	3
 The Real CSI: Miami		5	10
 The Real Housewives of London		5	12
@@ -532,9 +528,7 @@ The Sacred Blacksmith		5	12
 The Saint's Magic Power is Omnipotent		5	24
 The Sandman		5	23
 The Scent of Karma		5	9
-The Science Club	2024	5	10
 The Secret of Us		5	8
-The Servant Prince	2026	5	7
 The Seven Deadly Sins: Os Quatro Cavaleiros do Apocalipse	2023	5	48
 The Seven Heavenly Virtues		5	12
 The Sheikh		5	8
@@ -590,7 +584,7 @@ The Villager of Level 999	2026	5	12
 The Villainess Is Adored by the Prince of the Neighbor Kingdom		5	6
 The Vince Staples Show	2024	5	5
 The Vineyard Man		5	16
-The Voice		5	29
+The Voice		5	19
 The Voice Brasil		5	108
 The Voice Kids		5	73
 The Vow		5	15
@@ -598,12 +592,12 @@ The Walking Dead	2010	5	177
 The Walking Dead: Daryl Dixon	2023	5	19
 The Walking Dead: Dead City	2023	5	22
 The Walking Dead: The Ones Who Live	2024	5	6
-The Walking Dead: Um Novo Universo	2020	6	20
-The Wall BR		6	13
-The Warrior Princess and the Barbaric King		6	12
-The Watch		6	8
-The Water Magician		6	12
-The Way Back to You	2026	6	6
+The Walking Dead: Um Novo Universo	2020	5	20
+The Wall BR		5	13
+The Warrior Princess and the Barbaric King		5	12
+The Watch		5	8
+The Water Magician		5	12
+The Way Back to You	2026	5	6
 The Weakest Tamer Began a Journey to Pick Up Trash		6	12
 The White Lotus	2021	6	21
 The White Princess		6	8
@@ -622,7 +616,6 @@ The World of GOLDEN EGGS		6	11
 The World’s Strongest Rearguard		6	12
 The World's Strongest Witch	2026	6	11
 The Wrong Way to Use Healing Magic	2024	6	13
-The Yakuza Boss’s Beloved	2025	6	8
 The Yakuza's Guide to Babysitting		6	11
 The Yearbook		6	8
 The Yuzuki Family's Four Sons		6	12
@@ -681,7 +674,7 @@ Titio Avô	2013	6	119
 TO BE HERO X		6	24
 Tô de Graça	2017	6	225
 To Lose - Ayrilik da Sevdaya Dahil		6	8
-To Love & Cherish	2026	6	4
+To Love & Cherish (2026)		6	4
 To My Beloved Thief		6	16
 To My Star		6	20
 To Nessa		6	4
@@ -698,13 +691,13 @@ Todo Mundo Adora o Raymond		6	212
 Todo Mundo Ainda Odeia o Chris	2024	6	20
 Todo Mundo Me Ama	2024	6	24
 Todo Mundo Odeia o Chris	2005	6	88
-Todo o Amor dos Nossos Corações		7	7
-Todo o Sangue	2022	7	10
-Todo o Tempo do Mundo		7	12
-Todo Tempo do Mundo		7	12
-Todo va a estar bien		7	8
-Todos Amam Diamantes	2023	7	8
-Todos Mentem		7	6
+Todo o Amor dos Nossos Corações		6	7
+Todo o Sangue	2022	6	10
+Todo o Tempo do Mundo		6	12
+Todo Tempo do Mundo		6	12
+Todo va a estar bien		6	8
+Todos Amam Diamantes	2023	6	8
+Todos Mentem		6	6
 Todos os Crimes da Louva a Deus		7	8
 Todos os Tubarões do Mundo	2025	7	6
 Todxs Nós		7	7
@@ -721,7 +714,7 @@ Tokyo Majin Gakuen Kenpucho: Tou		7	14
 Tokyo Override		7	6
 Tokyo Ravens		7	23
 Tokyo Revengers	2021	7	97
-Tokyo Salad Bowl	2025	7	9
+Tokyo Salad Bowl (2025)		7	9
 Tokyo Underground		7	26
 Tokyo Vice	2022	7	18
 Tom e Jerry em Nova Iorque		7	13
@@ -735,6 +728,7 @@ Tomo-chan Is a Girl!	2023	7	13
 Tomodachi Game		7	12
 Tonagura		7	13
 Tonari no Kyuuketsuki-san		7	12
+Tonari no Seki-kun		7	12
 Tonari no Yokai-san		7	13
 Tonikaku Kawaii		7	12
 TONIKAWA: Over The Moon For You	2020	7	26
@@ -757,8 +751,8 @@ Toque de Recolher		7	8
 Toque Seu Coração		7	16
 Tóquio 2020 no SporTV		7	3
 Toquio 2020 No Sportv Cerimonia de Abertura Toquio		7	3
-Tóquio em Abril É…		7	8
-Toquio PD Relacoes Publicas 2	2026	7	11
+Toquio em Abril E...		7	8
+Toquio PD Relacoes Publicas 2 (2026)		7	11
 Toradora!		7	25
 Tordesilhas		7	24
 Tore		7	6
@@ -766,6 +760,7 @@ Toriko	2011	7	147
 Torn		7	6
 Tornando-se Frida Kahlo		7	3
 Torre de Babel	1998	7	306
+Toshokan Sensou		7	12
 Totalmente Demais	2015	7	250
 Totalmente Demais - Especial		7	167
 Touch Visoes do Futuro		7	26
@@ -788,7 +783,7 @@ Trackers		7	6
 Traficantes Invisíveis		7	2
 Tragédia de Bakersfield: Em Busca da Verdade	2025	7	3
 Tragedias Coreanas Historias de Sobrevivencia		7	8
-Traia-me, Se for Capaz		7	16
+Traia me Se for Capaz		7	16
 Traição		7	5
 Traíçao - Aldatmak		7	71
 Traiçao e Redençao	2025	7	8
@@ -798,11 +793,11 @@ Traicion		7	9
 Traidores da Pátria	2022	7	5
 Trailer Park Boys: A Série Animada	2019	7	20
 Trailer Park Boys The Animated Series		7	20
-Train to the End of the World		8	12
-Transamazônica: Uma Estrada para o Passado		8	6
-Transatlântico		8	7
-TRANSFORMACAO		8	10
-Transformers: A Centelha da Terra		8	32
+Train to the End of the World		7	12
+Transamazônica: Uma Estrada para o Passado		7	6
+Transatlântico		7	7
+TRANSFORMACAO		7	10
+Transformers: A Centelha da Terra		7	32
 Transformers: A Nova Geração		8	37
 Transformers: Armada		8	26
 Transformers Cyberverse		8	62
@@ -898,11 +893,11 @@ Tubacão	2021	8	20
 Tuca & Bertie		8	30
 Tuca, o Mestre Cuca	2019	8	26
 Tucci na Itália	2025	8	9
-Tudo Aquilo Que Nunca Foi Dito	2022	9	9
-Tudo Bem, Isso é Amor		9	16
-Tudo Bem Nao Ser Normal		9	16
-Tudo Culpa Dela		9	8
-Tudo é Justo	2025	9	17
+Tudo Aquilo Que Nunca Foi Dito	2022	8	9
+Tudo Bem, Isso é Amor		8	16
+Tudo Bem Nao Ser Normal		8	16
+Tudo Culpa Dela		8	8
+Tudo é Justo	2025	8	17
 Tudo Igual… SQN	2022	9	18
 Tudo leva a Merdenburgo		9	9
 Tudo na Panela		9	10
