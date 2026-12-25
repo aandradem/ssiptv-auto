@@ -1,15 +1,7 @@
 #!/usr/bin/env python3
 """
-Gera o catálogo VOD fatiado (pasta vod/) a partir do catálogo oficial Saimo
-fundido com TODOS os servidores pessoais ativos de Filmes e Séries do usuário.
-
-Recursos:
-- Sincroniza o catálogo oficial fatiado de https://filmes-saimo.pages.dev/ (CDN nixplay.lat).
-- Faz snapshot prévio das fontes pessoais já mescladas em vod/ (blindagem contra bloqueio de IP datacenter no GitHub Actions).
-- Testa ao vivo todos os servidores pessoais (data/listas_extras.txt + servidores VOD ativos conhecidos) e funde
-  TANTO FILMES (/movie/) QUANTO SÉRIES/ANIMES/DORAMAS (/series/) com temporadas e episódios!
-- Remove bases mortas (desativado.invalid) e ordena servidores ativos rápidos no topo (nixplay, telaplay93, 4t75eg, aponteiecair, dbonline).
-- Atualiza indice.txt, filmes-*.txt, series-*.txt, series-*-*.txt, busca.txt, fichas.txt e data/saude_vod.json.
+Gera o catálogo VOD fatiado (pasta vod/) + exporta vod.m3u a partir do catálogo
+oficial Saimo fundido com os servidores pessoais ativos de Filmes e Séries.
 """
 
 import json
@@ -17,7 +9,6 @@ import os
 import re
 import time
 import unicodedata
-import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
@@ -40,9 +31,7 @@ RE_SE = re.compile(
     r'^(.*?)\s*(?:[-–:|]\s*)?(?:[\(\[]\s*(Dublado|Legendado|LEG|DUB)[^\)\]]*[\)\]]\s*)?(?:[ST](\d{1,2})\s*[-–]?\s*E(\d{1,3})|(\d{1,2})x(\d{1,3}))\b',
     re.IGNORECASE,
 )
-RE_ANO = re.compile(r'\s*[\(\[]?((?:19|20)\d{2})[\)\]]?\s*$')
 RE_ANO_PAREN = re.compile(r'\s*\((\d{4})\)\s*$')
-RE_TMDB_ID = re.compile(r'[?&]id=(\d+)')
 RE_TAGS_BRACKET = re.compile(r'\s*\[[^\]]*\]')
 RE_VERSAO_DISPLAY = re.compile(
     r'\s*[\(\[]\s*(?:Dublado|Legendado|LEG|DUB|Dual|Nacional|4K|FHD|HD|UHD|CAM|CINE|Opção\s*\d*)[^\)\]]*[\)\]]',
@@ -58,14 +47,12 @@ RE_PREFIXO_ARTIGO = re.compile(r'^(?:O |A |Os |As |The )', re.IGNORECASE)
 SERIES_POR_PEDACO = 100
 LETTERS = ["#"] + [chr(c) for c in range(ord("A"), ord("Z") + 1)]
 
-# Servidores pessoais VOD conhecidos (além dos lidos de data/listas_extras.txt)
 EXTRA_USER_XTREAM = [
     ("http://telaplay93.top:80", "LuizDavi@", "fBkvnKe5Mq"),
     ("http://aponteiecair.lat:80", "65689527", "29278256"),
     ("http://dbonline.tech-cdn.top:80", "ke-vin-0928392083", "PZjF6XATTZ"),
 ]
 
-# Bases antigas do Saimo que comprovadamente retornam 404/mortas (vão pro fim ou são limpas)
 DEAD_HOST_PATTERNS = (
     "desativado.invalid",
     "tjtor8411.com",
@@ -77,7 +64,7 @@ DEAD_HOST_PATTERNS = (
 
 
 def normalizar_chave(texto: str) -> str:
-    s = unicodedata.normalize("NFD", texto)
+    s = unicodedata.normalize("NFD", texto or "")
     s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
 
@@ -183,13 +170,8 @@ def testar_conta_xtream(conta: tuple[str, str, str]) -> dict:
 
 
 def snapshot_fontes_pessoais_existentes(out_dir: str, user_hosts: set[str]) -> tuple[dict, dict]:
-    """
-    Antes de sincronizar o catálogo oficial do Saimo, preserva todas as fontes pessoais
-    de FILMES e SÉRIES já presentes em vod/ para nunca perder nada se o GitHub Actions
-    sofrer bloqueio de IP datacenter.
-    """
-    snap_movies = defaultdict(lambda: {"dub": [], "leg": []})  # tit -> {dub, leg} (URLs expandidas)
-    snap_series = defaultdict(lambda: defaultdict(list))       # (tit, ano) -> {(t, e, v): [urls]}
+    snap_movies = defaultdict(lambda: {"dub": [], "leg": []})
+    snap_series = defaultdict(lambda: defaultdict(list))
 
     indice_path = os.path.join(out_dir, "indice.txt")
     if not os.path.exists(indice_path):
@@ -203,30 +185,25 @@ def snapshot_fontes_pessoais_existentes(out_dir: str, user_hosts: set[str]) -> t
                 if len(parts) == 2:
                     bases.append(parts[1].strip())
 
-    # Snapshot filmes
     for letra in LETTERS:
         fpath = os.path.join(out_dir, f"filmes-{letra}.txt")
-        if not os.path.exists(fpath):
-            continue
-        with open(fpath, "r", encoding="utf-8", errors="ignore") as f:
-            for line in f:
-                cols = line.strip().split("\t")
-                if len(cols) < 2:
-                    continue
-                tit = cols[0].strip()
-                for c in cols[1:]:
-                    if c.startswith("dub=") or c.startswith("leg="):
-                        ver = c[:3]
-                        for raw_u in c[4:].split(","):
-                            if not raw_u:
-                                continue
-                            u = expandir_url(raw_u, bases)
-                            if eh_host_pessoal(u, user_hosts):
-                                if u not in snap_movies[tit][ver]:
+        if os.path.exists(fpath):
+            with open(fpath, "r", encoding="utf-8", errors="ignore") as f:
+                for line in f:
+                    cols = line.strip().split("\t")
+                    if len(cols) < 2:
+                        continue
+                    tit = cols[0].strip()
+                    for c in cols[1:]:
+                        if c.startswith("dub=") or c.startswith("leg="):
+                            ver = c[:3]
+                            for raw_u in c[4:].split(","):
+                                if not raw_u:
+                                    continue
+                                u = expandir_url(raw_u, bases)
+                                if eh_host_pessoal(u, user_hosts) and u not in snap_movies[tit][ver]:
                                     snap_movies[tit][ver].append(u)
 
-    # Snapshot séries
-    for letra in LETTERS:
         idx_s = os.path.join(out_dir, f"series-{letra}.txt")
         if not os.path.exists(idx_s):
             continue
@@ -274,14 +251,10 @@ def snapshot_fontes_pessoais_existentes(out_dir: str, user_hosts: set[str]) -> t
 
 
 def baixar_m3u_conta(conta: tuple[str, str, str]) -> tuple[list, list]:
-    """
-    Baixa o M3U completo de uma conta Xtream via streaming linha a linha,
-    extraindo TODOS os filmes (/movie/) e TODOS os episódios de séries (/series/).
-    """
     base, u, p = conta
     m3u_url = f"{base}/get.php?username={urllib.parse.quote(u)}&password={urllib.parse.quote(p)}&type=m3u_plus&output=m3u8"
-    movies = []   # (raw_title, url, versao, poster)
-    episodes = [] # (series_title, year, temp, ep, versao, url, poster)
+    movies = []
+    episodes = []
 
     t0 = time.monotonic()
     extinf = None
@@ -344,7 +317,6 @@ def baixar_m3u_conta(conta: tuple[str, str, str]) -> tuple[list, list]:
 
 
 def sincronizar_vod_oficial(out_dir: str = VOD_DIR) -> bool:
-    """Sincroniza o catálogo VOD oficial de https://filmes-saimo.pages.dev/ e funde filmes + séries dos servidores pessoais ativos."""
     base_url = "https://filmes-saimo.pages.dev/"
     contas = carregar_contas_pessoais()
     user_hosts = set()
@@ -353,7 +325,6 @@ def sincronizar_vod_oficial(out_dir: str = VOD_DIR) -> bool:
         user_hosts.add(net)
         user_hosts.add(net.split(":")[0])
 
-    # 1. Snapshot preventivo das fontes pessoais já mescladas (blindagem contra bloqueio datacenter)
     snap_movies, snap_series = snapshot_fontes_pessoais_existentes(out_dir, user_hosts)
     print(f"Snapshot preventivo VOD pessoal: {len(snap_movies)} filmes, {len(snap_series)} séries preservadas em memória.")
 
@@ -373,7 +344,6 @@ def sincronizar_vod_oficial(out_dir: str = VOD_DIR) -> bool:
         return False
 
     os.makedirs(out_dir, exist_ok=True)
-    # Limpa arquivos antigos .txt para não sobrarem fatias órfãs
     for fname in os.listdir(out_dir):
         if fname.endswith(".txt"):
             try:
@@ -438,12 +408,6 @@ def fundir_servidores_filmes_usuario(
     snap_movies: dict | None = None,
     snap_series: dict | None = None,
 ):
-    """
-    Funde TODOS os servidores pessoais ativos (FILMES e SÉRIES) no catálogo vod/ do Saimo.
-    - Mantém nixplay.lat (Saimo) no topo + todos os servidores pessoais ativos logo em seguida.
-    - Remove links de hosts comprovadamente desativados (desativado.invalid).
-    - Preserva fontes do snapshot anterior para qualquer servidor pessoal que esteja inacessível do datacenter.
-    """
     indice_path = os.path.join(out_dir, "indice.txt")
     if not os.path.exists(indice_path):
         return
@@ -465,7 +429,6 @@ def fundir_servidores_filmes_usuario(
 
     contas = carregar_contas_pessoais()
 
-    # 1. Testa todas as contas pessoais em paralelo
     print(f"Testando {len(contas)} servidores pessoais VOD (Filmes + Séries)...")
     with ThreadPoolExecutor(max_workers=8) as pool:
         testes = list(pool.map(testar_conta_xtream, contas))
@@ -474,7 +437,7 @@ def fundir_servidores_filmes_usuario(
     hosts_ativos_agora = set()
     saude_hosts = []
     for res in testes:
-        b, u, p = res["conta"]
+        b, u, _ = res["conta"]
         net = urllib.parse.urlsplit(b).netloc.lower()
         saude_hosts.append({"servidor": f"{net} ({u})", "ativo": res["ok"], "ms": res["ms"], "status": res["status"]})
         print(f"  [{'ATIVO' if res['ok'] else 'OFF  '}] {net} ({u}) -> {res['status']} ({res['ms']}ms)")
@@ -483,7 +446,6 @@ def fundir_servidores_filmes_usuario(
             hosts_ativos_agora.add(net)
             hosts_ativos_agora.add(net.split(":")[0])
 
-    # Registra bases compactadas para TODAS as contas (movie + series)
     for b, u, p in contas:
         for tipo in ("movie", "series"):
             pref = f"{b}/{tipo}/{u}/{p}/"
@@ -491,8 +453,6 @@ def fundir_servidores_filmes_usuario(
                 bases.append(pref)
 
     base_to_idx = {b: i for i, b in enumerate(bases)}
-
-    # Identifica índices de bases para ranqueamento rápido
     dead_base_idxs = {i for i, b in enumerate(bases) if any(d in b.lower() for d in DEAD_HOST_PATTERNS)}
     desativado_idxs = {i for i, b in enumerate(bases) if "desativado.invalid" in b.lower()}
 
@@ -508,25 +468,6 @@ def fundir_servidores_filmes_usuario(
                     return f"{idx}:{rest}"
         return url
 
-    def _selecionar_fontes(urls: list[str], limite: int = 10) -> list[str]:
-        """Ordena por prioridade e garante diversidade (no máx. 2 links por servidor/base)."""
-        unicas = list(dict.fromkeys(urls))
-        ordenadas = sorted(unicas, key=_rank)
-        out = []
-        por_base = Counter()
-        for u in ordenadas:
-            if ":" in u and not u.startswith(("http://", "https://")):
-                chave = u.split(":", 1)[0]
-            else:
-                chave = urllib.parse.urlsplit(u).netloc.lower()
-            if por_base[chave] >= 2:
-                continue
-            por_base[chave] += 1
-            out.append(u)
-            if len(out) >= limite:
-                break
-        return out
-
     def _is_desativado(src: str) -> bool:
         if "desativado.invalid" in src:
             return True
@@ -537,7 +478,6 @@ def fundir_servidores_filmes_usuario(
         return False
 
     def _rank(src: str) -> int:
-        # Expande somente o prefixo base para classificação precisa
         full = src
         if ":" in src and not src.startswith(("http://", "https://")):
             p = src.split(":", 1)[0]
@@ -568,7 +508,24 @@ def fundir_servidores_filmes_usuario(
             return 9
         return 8
 
-    # 2. Carrega todos os FILMES existentes do Saimo em vod/
+    def _selecionar_fontes(urls: list[str], limite: int = 10) -> list[str]:
+        unicas = list(dict.fromkeys(urls))
+        ordenadas = sorted(unicas, key=_rank)
+        out = []
+        por_base = Counter()
+        for u in ordenadas:
+            if ":" in u and not u.startswith(("http://", "https://")):
+                chave = u.split(":", 1)[0]
+            else:
+                chave = urllib.parse.urlsplit(u).netloc.lower()
+            if por_base[chave] >= 2:
+                continue
+            por_base[chave] += 1
+            out.append(u)
+            if len(out) >= limite:
+                break
+        return out
+
     movies_by_letter = defaultdict(dict)
     m_norm_to_can = {}
     m_norm_ny_to_can = {}
@@ -599,8 +556,6 @@ def fundir_servidores_filmes_usuario(
                 if nt_ny not in m_norm_ny_to_can:
                     m_norm_ny_to_can[nt_ny] = (letra, tit)
 
-    # 3. Carrega todas as SÉRIES existentes do Saimo em vod/
-    # series_by_letter[letra][(titulo, ano)] = defaultdict(list)  # (t, e, ver) -> [comp_urls]
     series_by_letter = defaultdict(dict)
     s_norm_to_can = {}
     s_norm_ny_to_can = {}
@@ -725,8 +680,6 @@ def fundir_servidores_filmes_usuario(
                 extra_series_posters[ct] = poster
             s_new += 1
 
-    # 4. Baixa M3U completo (Filmes + Séries) de TODAS as contas ativas em paralelo!
-    # Otimização: se várias contas ativas estão no MESMO servidor 4t75eg.cloud, baixa cada uma em paralelo.
     if contas_ativas:
         print(f"Baixando catálogos completos (Filmes + Séries) de {len(contas_ativas)} contas ativas em paralelo...")
         with ThreadPoolExecutor(max_workers=min(6, len(contas_ativas))) as pool:
@@ -738,7 +691,6 @@ def fundir_servidores_filmes_usuario(
             for tit, ano, temp, ep, ver, url, poster in eps_lst:
                 _add_series_ep(tit, ano, temp, ep, ver, url, poster)
 
-    # 5. Restaura do snapshot qualquer fonte de servidor pessoal que não pôde ser alcançado agora (blindagem GitHub Actions)
     if snap_movies:
         for tit, vers in snap_movies.items():
             for ver in ("dub", "leg"):
@@ -754,7 +706,6 @@ def fundir_servidores_filmes_usuario(
                     if host not in hosts_ativos_agora and host.split(":")[0] not in hosts_ativos_agora:
                         _add_series_ep(tit, ano, temp, ep, ver, u)
 
-    # 6. Grava filmes-<LETRA>.txt ordenados e ranqueados (máx. 10 melhores fontes por versão)
     for letra in LETTERS:
         fmap = movies_by_letter.get(letra, {})
         sorted_titles = sorted(fmap.keys(), key=lambda x: norm_t(x))
@@ -769,14 +720,12 @@ def fundir_servidores_filmes_usuario(
             if len(parts) > 1:
                 out_lines.append("\t".join(parts))
         with open(os.path.join(out_dir, f"filmes-{letra}.txt"), "w", encoding="utf-8") as f:
-            f.write("\n".join(out_lines) + "\n")
+            f.write("\n".join(out_lines) + ("\n" if out_lines else ""))
         prev = letter_counts.get(letra, [0, 0, 0])
         letter_counts[letra] = [len(out_lines), prev[1], prev[2]]
 
-    # 7. Grava series-<LETRA>.txt e series-<LETRA>-<pedaco>.txt ordenados e ranqueados
     for letra in LETTERS:
         smap = series_by_letter.get(letra, {})
-        # Limpa pedaços antigos da letra
         for fname in os.listdir(out_dir):
             if fname.startswith(f"series-{letra}-") and fname.endswith(".txt"):
                 try:
@@ -812,15 +761,14 @@ def fundir_servidores_filmes_usuario(
             pedacos[pedaco].append("\n".join(bloco))
 
         with open(os.path.join(out_dir, f"series-{letra}.txt"), "w", encoding="utf-8") as f:
-            f.write("\n".join(out_s_idx) + "\n")
+            f.write("\n".join(out_s_idx) + ("\n" if out_s_idx else ""))
         for p_idx, blocos in pedacos.items():
             with open(os.path.join(out_dir, f"series-{letra}-{p_idx}.txt"), "w", encoding="utf-8") as f:
-                f.write("\n".join(blocos) + "\n")
+                f.write("\n".join(blocos) + ("\n" if blocos else ""))
 
         prev = letter_counts.get(letra, [0, 0, 0])
         letter_counts[letra] = [prev[0], len(out_s_idx), prev[2]]
 
-    # 8. Grava indice.txt
     indice_out = [f"base: {i} {b}" for i, b in enumerate(bases)]
     for letra in LETTERS:
         if letra in letter_counts:
@@ -829,7 +777,6 @@ def fundir_servidores_filmes_usuario(
     with open(indice_path, "w", encoding="utf-8") as f:
         f.write("\n".join(indice_out) + "\n")
 
-    # 9. Atualiza busca.txt (Filmes + Séries)
     busca_path = os.path.join(out_dir, "busca.txt")
     existing_busca = set()
     busca_lines = []
@@ -854,7 +801,6 @@ def fundir_servidores_filmes_usuario(
     with open(busca_path, "w", encoding="utf-8") as f:
         f.write("\n".join(busca_lines) + "\n")
 
-    # 10. Atualiza fichas.txt (formato oficial de 5 colunas: tipo\ttitulo\ttmdb\tposter\tgeneros)
     fichas_path = os.path.join(out_dir, "fichas.txt")
     if os.path.exists(fichas_path):
         existing_fichas = set()
@@ -878,11 +824,11 @@ def fundir_servidores_filmes_usuario(
         with open(fichas_path, "w", encoding="utf-8") as f:
             f.write("\n".join(fichas_lines) + "\n")
 
-    # 11. Atualiza data/saude_vod.json
     try:
         ativos = sum(1 for h in saude_hosts if h["ativo"])
         caidos = [h["servidor"] for h in saude_hosts if not h["ativo"]]
         saude_vod = os.path.join(REPO_DIR, "data", "saude_vod.json")
+        os.makedirs(os.path.dirname(saude_vod), exist_ok=True)
         with open(saude_vod, "w", encoding="utf-8") as fp:
             json.dump({
                 "data": datetime.now(timezone.utc).isoformat(),
@@ -902,8 +848,116 @@ def fundir_servidores_filmes_usuario(
     )
 
 
+def _carregar_bases_vod(out_dir: str) -> list[str]:
+    bases = []
+    idx_path = os.path.join(out_dir, "indice.txt")
+    if not os.path.exists(idx_path):
+        return bases
+    with open(idx_path, "r", encoding="utf-8", errors="ignore") as f:
+        for line in f:
+            if line.startswith("base:"):
+                parts = line[5:].strip().split(" ", 1)
+                if len(parts) == 2:
+                    bases.append(parts[1].strip())
+    return bases
+
+
+def _carregar_posters(out_dir: str) -> dict[tuple[str, str], str]:
+    posters = {}
+    fichas_path = os.path.join(out_dir, "fichas.txt")
+    if not os.path.exists(fichas_path):
+        return posters
+    with open(fichas_path, "r", encoding="utf-8", errors="ignore") as f:
+        for line in f:
+            cols = line.rstrip("\r\n").split("\t")
+            if len(cols) >= 4 and cols[3]:
+                p = cols[3].strip()
+                if not p.startswith("http"):
+                    p = f"{CAPA_BASE}{p if p.startswith('/') else '/' + p}"
+                posters[(cols[0].strip(), cols[1].strip().lower())] = p
+    return posters
+
+
+def exportar_vod_m3u(out_dir: str = VOD_DIR, m3u_path: str = VOD_M3U) -> int:
+    bases = _carregar_bases_vod(out_dir)
+    posters = _carregar_posters(out_dir)
+    linhas = ["#EXTM3U"]
+    total = 0
+
+    for letra in LETTERS:
+        fpath = os.path.join(out_dir, f"filmes-{letra}.txt")
+        if os.path.exists(fpath):
+            with open(fpath, "r", encoding="utf-8", errors="ignore") as f:
+                for line in f:
+                    cols = line.strip().split("\t")
+                    if len(cols) < 2:
+                        continue
+                    tit = cols[0].strip()
+                    logo = posters.get(("f", tit.lower()), "")
+                    for c in cols[1:]:
+                        if not (c.startswith("dub=") or c.startswith("leg=")):
+                            continue
+                        ver = c[:3].upper()
+                        for raw_u in c[4:].split(","):
+                            if not raw_u:
+                                continue
+                            url = expandir_url(raw_u, bases)
+                            if not url.startswith("http"):
+                                continue
+                            linhas.append(f'#EXTINF:-1 tvg-logo="{logo}" group-title="Filmes ({ver})",{tit} [{ver}]')
+                            linhas.append(url)
+                            total += 1
+                            break
+
+        idx_s = os.path.join(out_dir, f"series-{letra}.txt")
+        if os.path.exists(idx_s):
+            chunks = set()
+            with open(idx_s, "r", encoding="utf-8", errors="ignore") as f:
+                for l in f:
+                    cols = l.rstrip("\r\n").split("\t")
+                    if len(cols) >= 3 and cols[2].isdigit():
+                        chunks.add(int(cols[2]))
+            for c in sorted(chunks):
+                cpath = os.path.join(out_dir, f"series-{letra}-{c}.txt")
+                if not os.path.exists(cpath):
+                    continue
+                cur_tit = ""
+                with open(cpath, "r", encoding="utf-8", errors="ignore") as f:
+                    for line in f:
+                        s = line.rstrip("\r\n")
+                        if not s:
+                            continue
+                        if s.startswith("@"):
+                            cur_tit = s[1:].split("\t", 1)[0].strip()
+                            continue
+                        cols = s.split("\t")
+                        if len(cols) < 4 or not cur_tit:
+                            continue
+                        t_num, e_num, ver = cols[0], cols[1], cols[2].upper()
+                        raw_u = cols[3].split(",", 1)[0]
+                        url = expandir_url(raw_u, bases)
+                        if not url.startswith("http"):
+                            continue
+                        logo = posters.get(("s", cur_tit.lower()), "")
+                        nome = f"{cur_tit} S{int(t_num):02d}E{int(e_num):02d} [{ver}]"
+                        linhas.append(f'#EXTINF:-1 tvg-logo="{logo}" group-title="Séries",{nome}')
+                        linhas.append(url)
+                        total += 1
+
+    tmp_path = m3u_path + ".tmp"
+    with open(tmp_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(linhas) + "\n")
+    os.replace(tmp_path, m3u_path)
+    print(f"Exportado {m3u_path} com {total} entradas.")
+    return total
+
+
 def gerar_vod_fatiado(m3u_path: str = VOD_M3U, out_dir: str = VOD_DIR, testar_velocidade: bool = True):
     if sincronizar_vod_oficial(out_dir):
+        exportar_vod_m3u(out_dir, m3u_path)
+        return
+    if os.path.exists(os.path.join(out_dir, "indice.txt")):
+        exportar_vod_m3u(out_dir, m3u_path)
         return
     print("Aviso: não foi possível sincronizar catálogo oficial; mantendo vod/ existente intacto.")
 
