@@ -454,10 +454,10 @@ A Conexão Sueca (2026)	dub=18:1261188,20:287829,22:367091,22:367090,26:367091,2
 A Confeiteira (2021)	dub=18:1088130,20:252982,22:301068,22:301067,26:301068,26:301067,32:22340,32:60446,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777623.mp4	leg=32:60446,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786084.mp4
 A Conferência (2022)	dub=18:910365,20:155538,22:185853,22:185852,26:185853,26:185852,32:22329,32:60461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777547.mp4	leg=32:60461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786172.mp4
 A Conferência (2022) (2022)	leg=20:153801
-A Confissão	dub=22:343227,22:343226,26:343227,26:343226,32:1551,32:300978,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803290.mp4	leg=32:60471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786225.mp4
+A Confissão	dub=32:1551,32:300978,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803290.mp4	leg=32:60471,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786225.mp4
 A Confissão [41488]	dub=18:41488
 A Confissão [788251]	dub=18:788251
-A Confissão [97481]	dub=18:97481,32:1551,32:60471
+A Confissão [97481]	dub=18:97481,22:343227,22:343226,26:343227,26:343226,32:1551,32:60471
 A Confissão (2021)	dub=18:18428,20:253786
 A Confissão (2022)	dub=20:238362,20:261118,32:300979
 A Conquista da Honra (2006)	dub=18:3683,20:682,22:296883,26:296883,32:36771,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781059.mp4
