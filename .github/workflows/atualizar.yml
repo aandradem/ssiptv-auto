@@ -2,7 +2,6 @@ name: Atualizar Filmes, Series e Animes (a cada 2 dias)
 
 on:
   schedule:
-    # Uma vez a cada 2 dias, 06:00 UTC (03:00 de Brasilia)
     - cron: '0 6 */2 * *'
   workflow_dispatch:
 
@@ -23,10 +22,10 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Gerar lista completa
+      - name: Gerar lista completa e vod.m3u
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-        run: python scripts/atualizar_lista.py
+        run: python scripts/gerar_vod.py
 
       - name: Publicar atualizacoes
         run: |
@@ -37,6 +36,9 @@ jobs:
             echo "Nenhuma alteracao."
             exit 0
           fi
+          git stash --include-untracked
+          git pull --rebase -X ours origin main
+          git stash pop || true
+          git add -A
           git commit -m "Auto: atualizacao diaria da lista"
-          git pull --rebase -X ours origin main || true
           git push origin main
