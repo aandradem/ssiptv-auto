@@ -11,7 +11,9 @@ const state = {
   fonteIndex: 0,
   hlsInstance: null,
   failoverTimer: null,
-  toastTimer: null
+  toastTimer: null,
+  cacheVodTextos: new Map(),
+  fichasMapa: null
 };
 
 const FALLBACK_LOGO = 'https://cdn-icons-png.flaticon.com/512/3075/3075908.png';
@@ -46,7 +48,6 @@ const dom = {
   btnFullscreen: document.getElementById('btnFullscreen')
 };
 
-// Utilitário para evitar XSS / quebra de HTML
 function escapeHtml(str) {
   return String(str ?? '')
     .replace(/&/g, '&amp;')
@@ -54,6 +55,16 @@ function escapeHtml(str) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
+}
+
+function normalizarTexto(str) {
+  return String(str ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\s*\(\d{4}\)\s*/g, ' ')
+    .replace(/[^a-zA-Z0-9]+/g, ' ')
+    .trim()
+    .toLowerCase();
 }
 
 // Inicialização
@@ -112,7 +123,7 @@ function setupTabs() {
   });
 }
 
-// 3. Categorias (Pílulas)
+// 3. Categorias
 function renderCategories() {
   const catsSet = new Set(['Todos']);
   state.canais.forEach(c => {
@@ -134,7 +145,7 @@ function renderCategories() {
   });
 }
 
-// 4. Histórico de Assistidos
+// 4. Histórico
 function salvarHistorico(item) {
   if (!item || !item.id) return;
   state.historico = state.historico.filter(h => h.id !== item.id);
@@ -168,13 +179,17 @@ function renderHistorico() {
     `;
     chip.addEventListener('click', () => {
       const original = state.canais.find(c => c.id === item.id) || item;
-      abrirPlayer(original, 0);
+      if (Array.isArray(original.fontes) && original.fontes.length > 0) {
+        abrirPlayer(original, 0);
+      } else {
+        abrirFilme({ titulo: original.nome, poster: original.logo, tipo: 'filme' });
+      }
     });
     dom.historyGrid.appendChild(chip);
   });
 }
 
-// 5. Renderizar Canais
+// 5. Canais
 function renderCanais() {
   let filtrados = state.canais;
 
@@ -223,45 +238,25 @@ function renderCanais() {
   });
 }
 
-// 6. Renderizar Filmes e Séries (com filtro de busca)
+// 6. Filmes e Séries
 function obterTodosFilmes() {
   const mapa = new Map();
   state.destaques.forEach(secao => {
     (secao.itens || []).forEach(item => {
-      const obj = normalizarFilme(item);
-      if (!mapa.has(obj.id)) mapa.set(obj.id, obj);
+      const id = `vod_${normalizarTexto(item.titulo || item.nome || '')}`;
+      if (!mapa.has(id)) {
+        mapa.set(id, {
+          id,
+          nome: item.titulo || item.nome || 'Sem título',
+          categoria: item.tipo === 'serie' ? 'Séries' : 'Filmes',
+          logo: item.poster || item.logo || FALLBACK_LOGO,
+          letra: item.letra || '',
+          fontes: item.fontes || []
+        });
+      }
     });
   });
   return Array.from(mapa.values());
-}
-
-function normalizarFilme(item) {
-  const id = item.id ? `vod_${item.id}` : `vod_${(item.titulo || '').toLowerCase().replace(/[^a-z0-9]+/g, '_')}`;
-  let fontes = item.fontes;
-
-  if (!Array.isArray(fontes) || fontes.length === 0) {
-    if (item.url) {
-      fontes = [{ nome: 'Opção 1', url: item.url }];
-    } else if (item.id) {
-      const tipo = item.tipo || 'movie';
-      const versao = item.versao || 'dub';
-      fontes = [
-        { nome: 'Dublado', url: `https://saimo-tv.pages.dev/api/stream?tipo=${encodeURIComponent(tipo)}&id=${encodeURIComponent(item.id)}&versao=${encodeURIComponent(versao)}` },
-        { nome: 'Legendado', url: `https://saimo-tv.pages.dev/api/stream?tipo=${encodeURIComponent(tipo)}&id=${encodeURIComponent(item.id)}&versao=leg` }
-      ];
-    } else {
-      fontes = [];
-    }
-  }
-
-  return {
-    id,
-    nome: item.titulo || item.nome || 'Sem título',
-    categoria: item.categoria || 'Filmes',
-    logo: item.poster || item.logo || FALLBACK_LOGO,
-    ano: item.ano || '',
-    fontes
-  };
 }
 
 function renderFilmes() {
@@ -312,7 +307,151 @@ function renderFilmes() {
   }
 }
 
-// 7. Player Inteligente com FAILOVER AUTOMÁTICO
+// Parser do formato: "Titulo   dub=...   leg=...,http://.../filme.mp4"
+function extrairFontesDaLinhaVod(linha) {
+  const fontes = [];
+  const matches = linha.match(/https?:\/\/[^\s,]+/gi) || [];
+
+  matches.forEach((rawUrl, i) => {
+    const url = rawUrl.replace(/[)\]]+$/, '');
+    const idx = linha.indexOf(url);
+    const prefixo = linha.slice(0, idx).toLowerCase();
+    const isLeg = url.includes('lang=leg') || (prefixo.includes('leg=') && !prefixo.includes('dub='));
+    const rotulo = isLeg ? `Legendado ${i + 1}` : `Dublado ${i + 1}`;
+    fontes.push({ nome: rotulo, url });
+  });
+
+  return fontes;
+}
+
+function buscarLinhaNoTextoVod(texto, tituloAlvo) {
+  const alvoNorm = normalizarTexto(tituloAlvo);
+  const linhas = texto.split(/\r?\n/);
+
+  for (const linha of linhas) {
+    if (!linha.trim() || linha.trim().startsWith('#')) continue;
+    const tituloLinha = linha.split(/\s{2,}|\t/)[0] || linha;
+    const linhaNorm = normalizarTexto(tituloLinha);
+
+    if (linhaNorm === alvoNorm || (alvoNorm.length >= 4 && linhaNorm.includes(alvoNorm))) {
+      const fontes = extrairFontesDaLinhaVod(linha);
+      if (fontes.length > 0) return fontes;
+    }
+  }
+  return null;
+}
+
+function resolverLetraVod(item) {
+  const raw = (item.letra || item.titulo || '#').trim().toUpperCase();
+  const semAcento = raw.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const primeira = semAcento[0];
+  return /^[A-Z]$/.test(primeira) ? primeira : '#';
+}
+
+async function lerTextoComCache(caminho) {
+  if (state.cacheVodTextos.has(caminho)) {
+    return state.cacheVodTextos.get(caminho);
+  }
+  const res = await fetch(caminho);
+  if (!res.ok) {
+    state.cacheVodTextos.set(caminho, null);
+    return null;
+  }
+  const texto = await res.text();
+  state.cacheVodTextos.set(caminho, texto);
+  return texto;
+}
+
+async function carregarFichasVod() {
+  if (state.fichasMapa) return state.fichasMapa;
+  const mapa = new Map();
+  const caminhos = ['vod/fichas.txt', 'data/vod/fichas.txt'];
+
+  for (const caminho of caminhos) {
+    const texto = await lerTextoComCache(caminho);
+    if (!texto) continue;
+
+    let baseCapa = 'https://image.tmdb.org/t/p/w342';
+    const linhas = texto.split(/\r?\n/);
+
+    for (const linha of linhas) {
+      const trimmed = linha.trim();
+      if (!trimmed || trimmed.startsWith('#')) continue;
+
+      if (trimmed.toLowerCase().startsWith('capa:')) {
+        baseCapa = trimmed.slice(5).trim();
+        continue;
+      }
+
+      const partes = linha.split(/\s{2,}|\t/).map(p => p.trim());
+      if (partes.length >= 3) {
+        const titulo = partes[1];
+        const tmdbId = partes[2];
+        const posterPath = partes[3] || '';
+        const posterUrl = posterPath
+          ? (posterPath.startsWith('http') ? posterPath : `${baseCapa}${posterPath.startsWith('/') ? '' : '/'}${posterPath}`)
+          : '';
+        mapa.set(normalizarTexto(titulo), { id: tmdbId, poster: posterUrl });
+      }
+    }
+    break;
+  }
+
+  state.fichasMapa = mapa;
+  return mapa;
+}
+
+// Reproduzir filme buscando em vod/filmes-<LETRA>.txt e vod/busca.txt
+async function abrirFilme(item) {
+  const titulo = item.titulo || item.nome || 'Sem título';
+  const idVod = `vod_${normalizarTexto(titulo)}`;
+
+  if (Array.isArray(item.fontes) && item.fontes.length > 0) {
+    abrirPlayer({
+      id: idVod,
+      nome: titulo,
+      categoria: item.tipo === 'serie' ? 'Séries' : 'Filmes',
+      logo: item.poster || item.logo || FALLBACK_LOGO,
+      fontes: item.fontes
+    }, 0);
+    return;
+  }
+
+  const letra = resolverLetraVod(item);
+  const caminhos = [
+    `vod/filmes-${letra}.txt`,
+    `data/vod/filmes-${letra}.txt`,
+    'vod/busca.txt',
+    'data/vod/busca.txt'
+  ];
+
+  mostrarToast(`Buscando stream de "${titulo}"...`);
+
+  for (const caminho of caminhos) {
+    try {
+      const texto = await lerTextoComCache(caminho);
+      if (!texto) continue;
+
+      const fontes = buscarLinhaNoTextoVod(texto, titulo);
+      if (fontes && fontes.length > 0) {
+        const fichas = await carregarFichasVod();
+        const ficha = fichas.get(normalizarTexto(titulo));
+        abrirPlayer({
+          id: idVod,
+          nome: titulo,
+          categoria: item.tipo === 'serie' ? 'Séries' : 'Filmes',
+          logo: item.poster || item.logo || ficha?.poster || FALLBACK_LOGO,
+          fontes
+        }, 0);
+        return;
+      }
+    } catch (_) {}
+  }
+
+  mostrarToast(`⚠️ Nenhum link HTTP direto encontrado para "${titulo}" no vod/.`);
+}
+
+// 7. Player com Failover
 function abrirPlayer(item, fonteIndex = 0) {
   clearTimeout(state.failoverTimer);
   state.canalAtual = item;
@@ -349,7 +488,6 @@ function iniciarReproducao() {
   dom.playerLoader.classList.remove('hidden');
   dom.loaderMessage.textContent = `Conectando à ${rotuloFonte}...`;
 
-  // Limpa HLS anterior
   if (state.hlsInstance) {
     state.hlsInstance.destroy();
     state.hlsInstance = null;
@@ -359,21 +497,18 @@ function iniciarReproducao() {
   video.onerror = null;
   video.onloadeddata = null;
 
-  // Safari / iOS (HLS nativo)
-  if (video.canPlayType('application/vnd.apple.mpegurl')) {
+  const isHls = /\.m3u8($|\?)/i.test(url);
+
+  if (isHls && video.canPlayType('application/vnd.apple.mpegurl')) {
     video.src = url;
     video.play().catch(e => console.log('Play aguardando interação:', e));
-
     video.onerror = () => {
       if (!dom.playerModal.classList.contains('hidden')) {
         tentarProximaFonte('Falha na reprodução nativa');
       }
     };
-
-    video.onloadeddata = () => {
-      dom.playerLoader.classList.add('hidden');
-    };
-  } else if (window.Hls && Hls.isSupported()) {
+    video.onloadeddata = () => dom.playerLoader.classList.add('hidden');
+  } else if (isHls && window.Hls && Hls.isSupported()) {
     const hls = new Hls({
       enableWorker: true,
       manifestLoadingTimeOut: 6000,
@@ -408,7 +543,11 @@ function iniciarReproducao() {
   } else {
     video.src = url;
     video.onloadeddata = () => dom.playerLoader.classList.add('hidden');
-    video.onerror = () => tentarProximaFonte('Erro ao carregar vídeo');
+    video.onerror = () => {
+      if (!dom.playerModal.classList.contains('hidden')) {
+        tentarProximaFonte('Stream indisponível ou bloqueado pelo navegador');
+      }
+    };
     video.play().catch(() => {});
   }
 }
@@ -419,7 +558,7 @@ function tentarProximaFonte(motivo) {
   const fontes = item?.fontes || [];
 
   if (fontes.length <= 1) {
-    mostrarToast('⚠️ O sinal está fora do ar no momento.');
+    mostrarToast('⚠️ O sinal está fora do ar ou bloqueado no navegador.');
     dom.playerLoader.classList.add('hidden');
     return;
   }
@@ -473,7 +612,6 @@ function mostrarToast(msg) {
 // 8. Controles do Player e Atalhos
 function setupPlayerControls() {
   dom.btnClosePlayer.addEventListener('click', fecharPlayer);
-
   dom.playerModal.querySelector('.player-backdrop').addEventListener('click', fecharPlayer);
 
   dom.btnSources.addEventListener('click', e => {
@@ -562,7 +700,7 @@ function fecharPlayer() {
   }
 }
 
-// 9. Busca (funciona nas 3 abas)
+// 9. Busca
 function setupSearch() {
   dom.searchInput.addEventListener('input', e => {
     state.buscaQuery = e.target.value.trim();
@@ -582,7 +720,7 @@ function setupSearch() {
   });
 }
 
-// 10. Favoritos (suporta canais e filmes)
+// 10. Favoritos
 function toggleFavorito(id) {
   const idx = state.favoritos.indexOf(id);
   if (idx >= 0) {
@@ -641,12 +779,13 @@ function renderFavoritos() {
       renderCanais();
     });
 
-    card.addEventListener('click', () => abrirPlayer(item, 0));
+    card.addEventListener('click', () => {
+      if (Array.isArray(item.fontes) && item.fontes.length > 0) {
+        abrirPlayer(item, 0);
+      } else {
+        abrirFilme({ titulo: item.nome, poster: item.logo, letra: item.letra, tipo: 'filme' });
+      }
+    });
     dom.favoritesGrid.appendChild(card);
   });
-}
-
-// Reproduzir filme a partir do item real de destaques.json
-function abrirFilme(item) {
-  abrirPlayer(normalizarFilme(item), 0);
 }
