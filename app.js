@@ -469,7 +469,7 @@ function abrirFilme(titulo) {
     categoria: 'Filmes',
     logo: 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba',
     fontes: [
-      { nome: 'Opção 1', url: `https://saimo-tv.pages.dev/api/stream?tipo=movie&id=602223&versao=dub` }
+      { nome: 'Opção 1', url: `http://dbonline.tech-cdn.top/get.php?username=ke-vin-0928392083&password=PZjF6XATTZ&type=m3u_plus&output=ts` }
     ]
   }, 0);
 }
