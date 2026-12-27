@@ -14,25 +14,35 @@ def normalizar_titulo(texto: str) -> str:
     return re.sub(r"\s+", " ", texto).strip()
 
 
+def carregar_json_seguro(caminho: Path | None):
+    if not caminho or not caminho.is_file():
+        return None
+    if caminho.stat().st_size < 2:
+        print(f"Aviso: {caminho} está vazio/truncado ({caminho.stat().st_size} bytes). Ignorando.")
+        return None
+    try:
+        return json.loads(caminho.read_text(encoding="utf-8"))
+    except Exception as exc:
+        print(f"Aviso: falha ao ler JSON {caminho}: {exc}. Ignorando.")
+        return None
+
+
 def localizar_arquivo(nomes: list[str]) -> Path | None:
-    # 1) Procura primeiro em data/ e na raiz
     for pasta in (Path("data"), Path(".")):
         if not pasta.exists():
             continue
         for nome in nomes:
             candidato = pasta / nome
-            if candidato.is_file():
+            if candidato.is_file() and candidato.stat().st_size >= 2:
                 return candidato
 
-    # 2) Fallback recursivo (ignora .git e .github)
     for nome in nomes:
         encontrados = [
             p for p in Path(".").rglob(nome)
-            if p.is_file() and ".git" not in p.parts and ".github" not in p.parts
+            if p.is_file() and p.stat().st_size >= 2 and ".git" not in p.parts and ".github" not in p.parts
         ]
         if encontrados:
             return sorted(encontrados)[0]
-
     return None
 
 
@@ -86,25 +96,30 @@ def parse_m3u_canais(caminho_m3u: Path) -> list[dict]:
                         "categoria": meta_atual["categoria"],
                         "fontes": [],
                     }
-                canais_map[chave]["fontes"].append(
-                    classificar_fonte(linha, {"nome": "M3U", "latencia_ms": None})
-                )
+                if len(canais_map[chave]["fontes"]) < 5:
+                    canais_map[chave]["fontes"].append(
+                        classificar_fonte(linha, {"nome": "M3U", "latencia_ms": None})
+                    )
             meta_atual = None
 
     return list(canais_map.values())
 
 
 def limpar_canais(caminho_json: Path | None, caminho_m3u: Path | None, caminho_saida: Path) -> None:
+    dados_json = carregar_json_seguro(caminho_json)
     canais = []
 
-    if caminho_json and caminho_json.exists():
-        canais = json.loads(caminho_json.read_text(encoding="utf-8"))
+    if isinstance(dados_json, list):
+        canais = dados_json
         print(f"Lendo canais JSON de: {caminho_json}")
-    elif caminho_m3u and caminho_m3u.exists():
+    elif isinstance(dados_json, dict) and isinstance(dados_json.get("canais"), list):
+        canais = dados_json["canais"]
+        print(f"Lendo canais JSON (chave canais) de: {caminho_json}")
+    elif caminho_m3u and caminho_m3u.is_file():
         canais = parse_m3u_canais(caminho_m3u)
-        print(f"JSON não encontrado. Usando fallback M3U: {caminho_m3u}")
+        print(f"Usando fallback M3U: {caminho_m3u}")
     else:
-        print("Aviso: nenhum arquivo de canais encontrado (canais_2.json / canais.m3u). Gerando lista vazia.")
+        print("Aviso: nenhuma fonte de canais válida encontrada.")
 
     limpos = []
     for canal in canais:
@@ -131,29 +146,25 @@ def limpar_canais(caminho_json: Path | None, caminho_m3u: Path | None, caminho_s
         canal_limpo["fontes"] = fontes_validas
         limpos.append(canal_limpo)
 
-    caminho_saida.write_text(
-        json.dumps(limpos, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
+    caminho_saida.write_text(json.dumps(limpos, ensure_ascii=False), encoding="utf-8")
     print(f"OK: {len(limpos)} canais salvos em {caminho_saida}")
 
 
 def encontrar_arquivos_vod() -> list[Path]:
-    candidatos = []
-    for ext in ("*.m3u", "*.m3u8", "*.txt"):
-        for arq in Path(".").rglob(ext):
-            if not arq.is_file() or ".git" in arq.parts or ".github" in arq.parts:
-                continue
-            nome_low = arq.name.lower()
-            pasta_low = str(arq.parent).lower()
-            if nome_low == "canais.m3u":
-                continue
-            if any(k in nome_low or k in pasta_low for k in ("vod", "filme", "serie")):
+    candidatos: list[Path] = []
+    for nome in ("filmes.m3u", "vod.m3u", "lançamentos.m3u"):
+        p = Path(nome)
+        if p.is_file() and p.stat().st_size >= 2:
+            candidatos.append(p)
+    pasta_vod = Path("vod")
+    if pasta_vod.is_dir():
+        for arq in sorted(pasta_vod.glob("filmes-*.txt")):
+            if arq.is_file() and arq.stat().st_size >= 2:
                 candidatos.append(arq)
-    return sorted(set(candidatos))
+    return candidatos
 
 
-def parse_m3u_em_indice(arquivos: list[Path]) -> dict[str, list[dict]]:
+def parse_m3u_em_indice(arquivos: list[Path], max_matches_por_titulo: int = 3) -> dict[str, list[dict]]:
     indice: dict[str, list[dict]] = {}
     for arquivo in arquivos:
         linhas = arquivo.read_text(encoding="utf-8", errors="ignore").splitlines()
@@ -165,9 +176,23 @@ def parse_m3u_em_indice(arquivos: list[Path]) -> dict[str, list[dict]]:
                 titulo_atual = m.group(1).strip() if m else None
             elif linha and not linha.startswith("#") and titulo_atual:
                 chave = normalizar_titulo(titulo_atual)
-                indice.setdefault(chave, []).append({"nome": titulo_atual, "url": linha})
+                lista = indice.setdefault(chave, [])
+                if len(lista) < max_matches_por_titulo:
+                    lista.append({"nome": titulo_atual, "url": linha})
                 titulo_atual = None
     return indice
+
+
+def normalizar_secoes(dados) -> dict:
+    if isinstance(dados, dict) and isinstance(dados.get("secoes"), list):
+        return dados
+    if isinstance(dados, list):
+        return {"secoes": [{"titulo": "Destaques", "itens": dados}]}
+    if isinstance(dados, dict):
+        for chave in ("itens", "destaques", "filmes", "catalogo"):
+            if isinstance(dados.get(chave), list):
+                return {"secoes": [{"titulo": chave.capitalize(), "itens": dados[chave]}]}
+    return {"secoes": []}
 
 
 def cruzar_destaques(caminho_destaques: Path | None, caminho_saida: Path) -> None:
@@ -175,34 +200,33 @@ def cruzar_destaques(caminho_destaques: Path | None, caminho_saida: Path) -> Non
     print(f"Arquivos VOD encontrados: {[str(a) for a in arquivos_vod]}")
     indice_vod = parse_m3u_em_indice(arquivos_vod)
 
-    if caminho_destaques and caminho_destaques.exists():
-        print(f"Lendo destaques de: {caminho_destaques}")
-        dados = json.loads(caminho_destaques.read_text(encoding="utf-8"))
-    else:
-        print("Aviso: destaques_2.json não encontrado. Gerando estrutura vazia.")
-        dados = {"secoes": []}
+    bruto = carregar_json_seguro(caminho_destaques)
+    dados = normalizar_secoes(bruto)
 
     vinculados = 0
     for secao in dados.get("secoes", []):
-        for item in secao.get("itens", []):
-            chave = normalizar_titulo(item.get("titulo", ""))
+        itens = secao.get("itens")
+        if not isinstance(itens, list):
+            continue
+        for item in itens:
+            if not isinstance(item, dict):
+                continue
+            titulo = item.get("titulo") or item.get("nome") or ""
+            chave = normalizar_titulo(titulo)
             matches = indice_vod.get(chave, [])
             item["fontes"] = matches
             item["disponivel"] = len(matches) > 0
             if matches:
                 vinculados += 1
 
-    caminho_saida.write_text(
-        json.dumps(dados, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
-    print(f"OK: {vinculados} itens de destaque com fonte vinculada salvos em {caminho_saida}")
+    caminho_saida.write_text(json.dumps(dados, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"OK: {vinculados} itens vinculados salvos em {caminho_saida}")
 
 
 if __name__ == "__main__":
-    arq_canais_json = localizar_arquivo(["canais_2.json"])
+    arq_canais_json = localizar_arquivo(["canais_2.json", "canais2.json"])
     arq_canais_m3u = localizar_arquivo(["canais.m3u"])
-    arq_destaques = localizar_arquivo(["destaques_2.json"])
+    arq_destaques = localizar_arquivo(["destaques_2.json", "destaques.json"])
 
     print(
         f"Entradas detectadas -> canais_json={arq_canais_json} | "
