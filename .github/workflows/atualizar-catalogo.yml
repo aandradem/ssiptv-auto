@@ -23,11 +23,6 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Listar estrutura principal
-        run: |
-          ls -la
-          ls -la data || true
-
       - name: Validar sintaxe e executar limpeza
         run: |
           python -m py_compile scripts/limpar_e_cruzar.py
