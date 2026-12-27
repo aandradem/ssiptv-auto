@@ -3,15 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Player — Canais e Filmes</title>
+  <title>Player — Canais e Destaques</title>
   <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
   <style>
     body { margin: 0; font-family: system-ui, sans-serif; background: #0f1115; color: #f1f5f9; }
-    header { padding: 14px 20px; background: #161a22; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; position: sticky; top: 0; z-index: 10; }
-    button { background: #262c3a; color: #fff; border: 0; padding: 8px 14px; border-radius: 6px; cursor: pointer; }
+    header { padding: 14px 20px; background: #161a22; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; position: sticky; top: 0; z-index: 10; }
+    .filas { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 20px 0; max-width: 1200px; margin: 0 auto; }
+    button { background: #262c3a; color: #fff; border: 0; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-size: 13px; }
     button.ativo { background: #e50914; }
     input { flex: 1; min-width: 180px; background: #0f1115; border: 1px solid #334155; color: #fff; padding: 8px 12px; border-radius: 6px; }
-    main { padding: 20px; max-width: 1200px; margin: 0 auto; }
+    main { padding: 16px 20px 28px; max-width: 1200px; margin: 0 auto; }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
     .card { background: #161a22; border-radius: 8px; padding: 10px; cursor: pointer; display: flex; flex-direction: column; gap: 8px; }
     .card:hover { outline: 1px solid #e50914; }
@@ -28,9 +29,11 @@
 <body>
   <header>
     <button id="btnCanais" class="ativo">Canais</button>
-    <button id="btnFilmes">Filmes / Destaques</button>
-    <input id="busca" type="search" placeholder="Buscar canal ou filme..." />
+    <button id="btnDestaques">Destaques</button>
+    <input id="busca" type="search" placeholder="Buscar canal, filme, série, anime ou dorama..." />
   </header>
+
+  <div id="filas" class="filas" style="display:none;"></div>
 
   <main>
     <div id="grid" class="grid"></div>
@@ -47,18 +50,20 @@
 
   <script>
     let aba = 'canais';
+    let filaSelecionada = 'Todas';
     let canais = [];
-    let destaques = [];
+    let secoes = [];
     let hls = null;
 
     const grid = document.getElementById('grid');
+    const filasEl = document.getElementById('filas');
     const busca = document.getElementById('busca');
     const modal = document.getElementById('modal');
     const video = document.getElementById('video');
     const tituloPlayer = document.getElementById('tituloPlayer');
     const statusEl = document.getElementById('status');
     const btnCanais = document.getElementById('btnCanais');
-    const btnFilmes = document.getElementById('btnFilmes');
+    const btnDestaques = document.getElementById('btnDestaques');
 
     function abrirPlayer(titulo, url) {
       tituloPlayer.textContent = titulo;
@@ -97,6 +102,22 @@
       video.removeAttribute('src');
     };
 
+    function renderFilas() {
+      filasEl.innerHTML = '';
+      const nomes = ['Todas', ...secoes.map(s => s.titulo).filter(Boolean)];
+      for (const nome of nomes) {
+        const b = document.createElement('button');
+        b.textContent = nome;
+        if (nome === filaSelecionada) b.classList.add('ativo');
+        b.onclick = () => {
+          filaSelecionada = nome;
+          renderFilas();
+          render();
+        };
+        filasEl.appendChild(b);
+      }
+    }
+
     function render() {
       const q = busca.value.trim().toLowerCase();
       grid.innerHTML = '';
@@ -117,16 +138,21 @@
           grid.appendChild(card);
         }
       } else {
-        const filtrados = destaques.filter(i => (i.titulo || '').toLowerCase().includes(q));
+        const secAlvo = filaSelecionada === 'Todas'
+          ? secoes
+          : secoes.filter(s => s.titulo === filaSelecionada);
+        const itens = secAlvo.flatMap(s => (s.itens || []).map(i => ({ ...i, _fila: s.titulo })));
+        const filtrados = itens.filter(i => (i.titulo || '').toLowerCase().includes(q));
+
         for (const item of filtrados) {
           const temFonte = item.disponivel && item.fontes && item.fontes.length;
           const card = document.createElement('div');
           card.className = 'card';
-          card.style.opacity = temFonte ? '1' : '0.5';
+          card.style.opacity = temFonte ? '1' : '0.55';
           card.innerHTML = `
             <img src="${item.poster || ''}" alt="" onerror="this.style.visibility='hidden'" />
             <div><strong>${item.titulo}</strong></div>
-            <div class="badge">${item.ano || ''} • ${temFonte ? 'Disponível' : 'Sem fonte VOD'}</div>
+            <div class="badge">${item._fila || ''} • ${temFonte ? 'Disponível' : 'Sem fonte VOD'}</div>
           `;
           if (temFonte) {
             card.onclick = () => abrirPlayer(item.titulo, item.fontes[0].url);
@@ -138,14 +164,17 @@
 
     btnCanais.onclick = () => {
       aba = 'canais';
+      filasEl.style.display = 'none';
       btnCanais.classList.add('ativo');
-      btnFilmes.classList.remove('ativo');
+      btnDestaques.classList.remove('ativo');
       render();
     };
-    btnFilmes.onclick = () => {
-      aba = 'filmes';
-      btnFilmes.classList.add('ativo');
+    btnDestaques.onclick = () => {
+      aba = 'destaques';
+      filasEl.style.display = 'flex';
+      btnDestaques.classList.add('ativo');
       btnCanais.classList.remove('ativo');
+      renderFilas();
       render();
     };
     busca.oninput = render;
@@ -159,7 +188,7 @@
         const rDest = await fetch('data/destaques_com_fontes.json');
         if (rDest.ok) {
           const d = await rDest.json();
-          destaques = (d.secoes || []).flatMap(s => s.itens || []);
+          secoes = d.secoes || [];
         }
       } catch {}
       render();
