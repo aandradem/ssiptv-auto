@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Player — Canais e Filmes</title>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #0f1115; color: #f1f5f9; }
+    header { padding: 14px 20px; background: #161a22; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; position: sticky; top: 0; z-index: 10; }
+    button { background: #262c3a; color: #fff; border: 0; padding: 8px 14px; border-radius: 6px; cursor: pointer; }
+    button.ativo { background: #e50914; }
+    input { flex: 1; min-width: 180px; background: #0f1115; border: 1px solid #334155; color: #fff; padding: 8px 12px; border-radius: 6px; }
+    main { padding: 20px; max-width: 1200px; margin: 0 auto; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+    .card { background: #161a22; border-radius: 8px; padding: 10px; cursor: pointer; display: flex; flex-direction: column; gap: 8px; }
+    .card:hover { outline: 1px solid #e50914; }
+    .card img { width: 100%; height: 220px; object-fit: cover; border-radius: 6px; background: #0f1115; }
+    .card.canal img { height: 100px; object-fit: contain; padding: 8px; box-sizing: border-box; }
+    .badge { font-size: 11px; color: #94a3b8; }
+    #modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.92); z-index: 100; align-items: center; justify-content: center; flex-direction: column; padding: 16px; }
+    #modal.aberto { display: flex; }
+    video { width: 100%; max-width: 960px; max-height: 75vh; background: #000; border-radius: 8px; }
+    .modal-topo { width: 100%; max-width: 960px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    #status { margin-top: 8px; color: #cbd5e1; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <button id="btnCanais" class="ativo">Canais</button>
+    <button id="btnFilmes">Filmes / Destaques</button>
+    <input id="busca" type="search" placeholder="Buscar canal ou filme..." />
+  </header>
+
+  <main>
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <div id="modal">
+    <div class="modal-topo">
+      <strong id="tituloPlayer"></strong>
+      <button id="fechar">Fechar</button>
+    </div>
+    <video id="video" controls playsinline></video>
+    <div id="status"></div>
+  </div>
+
+  <script>
+    let aba = 'canais';
+    let canais = [];
+    let destaques = [];
+    let hls = null;
+
+    const grid = document.getElementById('grid');
+    const busca = document.getElementById('busca');
+    const modal = document.getElementById('modal');
+    const video = document.getElementById('video');
+    const tituloPlayer = document.getElementById('tituloPlayer');
+    const statusEl = document.getElementById('status');
+    const btnCanais = document.getElementById('btnCanais');
+    const btnFilmes = document.getElementById('btnFilmes');
+
+    function abrirPlayer(titulo, url) {
+      tituloPlayer.textContent = titulo;
+      statusEl.textContent = 'Carregando...';
+      modal.classList.add('aberto');
+
+      if (hls) { hls.destroy(); hls = null; }
+      video.pause();
+      video.removeAttribute('src');
+
+      if (url.includes('.m3u8') && Hls.isSupported()) {
+        hls = new Hls();
+        hls.loadSource(url);
+        hls.attachMedia(video);
+        hls.on(Hls.Events.MANIFEST_PARSED, () => {
+          statusEl.textContent = 'Reproduzindo (HLS)';
+          video.play().catch(() => {});
+        });
+        hls.on(Hls.Events.ERROR, (_, data) => {
+          if (data.fatal) statusEl.textContent = 'Falha ao reproduzir este stream (CORS, token expirado ou offline).';
+        });
+      } else {
+        video.src = url;
+        video.play().then(() => {
+          statusEl.textContent = 'Reproduzindo';
+        }).catch(() => {
+          statusEl.textContent = 'Falha ao reproduzir diretamente neste navegador.';
+        });
+      }
+    }
+
+    document.getElementById('fechar').onclick = () => {
+      modal.classList.remove('aberto');
+      if (hls) { hls.destroy(); hls = null; }
+      video.pause();
+      video.removeAttribute('src');
+    };
+
+    function render() {
+      const q = busca.value.trim().toLowerCase();
+      grid.innerHTML = '';
+
+      if (aba === 'canais') {
+        const filtrados = canais.filter(c => (c.nome || '').toLowerCase().includes(q));
+        for (const c of filtrados) {
+          const ativas = (c.fontes || []).filter(f => f.ativo !== false);
+          if (!ativas.length) continue;
+          const card = document.createElement('div');
+          card.className = 'card canal';
+          card.innerHTML = `
+            <img src="${c.logo || ''}" alt="" onerror="this.style.visibility='hidden'" />
+            <div><strong>${c.nome}</strong></div>
+            <div class="badge">${c.categoria || ''}</div>
+          `;
+          card.onclick = () => abrirPlayer(c.nome, ativas[0].url);
+          grid.appendChild(card);
+        }
+      } else {
+        const filtrados = destaques.filter(i => (i.titulo || '').toLowerCase().includes(q));
+        for (const item of filtrados) {
+          const temFonte = item.disponivel && item.fontes && item.fontes.length;
+          const card = document.createElement('div');
+          card.className = 'card';
+          card.style.opacity = temFonte ? '1' : '0.5';
+          card.innerHTML = `
+            <img src="${item.poster || ''}" alt="" onerror="this.style.visibility='hidden'" />
+            <div><strong>${item.titulo}</strong></div>
+            <div class="badge">${item.ano || ''} • ${temFonte ? 'Disponível' : 'Sem fonte VOD'}</div>
+          `;
+          if (temFonte) {
+            card.onclick = () => abrirPlayer(item.titulo, item.fontes[0].url);
+          }
+          grid.appendChild(card);
+        }
+      }
+    }
+
+    btnCanais.onclick = () => {
+      aba = 'canais';
+      btnCanais.classList.add('ativo');
+      btnFilmes.classList.remove('ativo');
+      render();
+    };
+    btnFilmes.onclick = () => {
+      aba = 'filmes';
+      btnFilmes.classList.add('ativo');
+      btnCanais.classList.remove('ativo');
+      render();
+    };
+    busca.oninput = render;
+
+    async function iniciar() {
+      try {
+        const rCanais = await fetch('data/canais_limpos.json');
+        if (rCanais.ok) canais = await rCanais.json();
+      } catch {}
+      try {
+        const rDest = await fetch('data/destaques_com_fontes.json');
+        if (rDest.ok) {
+          const d = await rDest.json();
+          destaques = (d.secoes || []).flatMap(s => s.itens || []);
+        }
+      } catch {}
+      render();
+    }
+    iniciar();
+  </script>
+</body>
+</html>
