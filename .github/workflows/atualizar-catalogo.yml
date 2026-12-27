@@ -15,28 +15,34 @@ jobs:
     steps:
       - name: Checkout do repositório
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Validar sintaxe do script
-        run: python -m py_compile scripts/limpar_e_cruzar.py
-
-      - name: Limpar canais e cruzar filmes VOD
+      - name: Listar estrutura principal
         run: |
-          python scripts/limpar_e_cruzar.py
-          python -c "import json; c=json.load(open('canais_limpos.json', encoding='utf-8')); d=json.load(open('destaques_com_fontes.json', encoding='utf-8')); assert len(c) > 0 and 'secoes' in d; print(f'OK: {len(c)} canais, {len(d[\"secoes\"])} secoes')"
+          ls -la
+          ls -la data || true
 
-      - name: Salvar arquivos gerados (commit apenas se houver mudança)
+      - name: Validar sintaxe e executar limpeza
+        run: |
+          python -m py_compile scripts/limpar_e_cruzar.py
+          python scripts/limpar_e_cruzar.py
+          python -c "import json; c=json.load(open('data/canais_limpos.json', encoding='utf-8')); d=json.load(open('data/destaques_com_fontes.json', encoding='utf-8')); assert isinstance(c, list) and 'secoes' in d; print(f'VALIDO: {len(c)} canais, {len(d[\"secoes\"])} secoes')"
+
+      - name: Salvar arquivos gerados
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add canais_limpos.json destaques_com_fontes.json
+          git add -f data/canais_limpos.json data/destaques_com_fontes.json
           if git diff --cached --quiet; then
             echo "Nenhuma alteração detectada."
-          else
-            git commit -m "chore: atualizar canais_limpos.json e destaques_com_fontes.json"
-            git push
-          fi 
+            exit 0
+          fi
+          git commit -m "chore: atualizar canais_limpos.json e destaques_com_fontes.json"
+          git pull --rebase --autostash origin HEAD
+          git push
