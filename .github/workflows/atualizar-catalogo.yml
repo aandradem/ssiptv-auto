@@ -39,4 +39,4 @@ jobs:
           else
             git commit -m "chore: atualizar canais_limpos.json e destaques_com_fontes.json"
             git push
-          fi
+          fi 
