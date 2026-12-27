@@ -1,34 +1,36 @@
-# Python
+# Python / ambiente local
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
 .venv/
 venv/
+env/
 
-# Ambiente e segredos
-.env
-*.local
-*.secret
-
-# Logs e arquivos temporários
-*.log
+# Temporários e backups locais
 *.tmp
 *.bak
+*.log
+.tmp/
+teste_saida/
+
+# Sistema operacional e editores
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
 
-# Caches voláteis (gerenciar via GitHub Actions Cache / Artifacts)
-data/xtream_cache.json
-data/xtream_cache_*.json
-data/capas_cache.json
-data/ultimo_envio_painel.json
-data/saude_links.json
-data/saude_vod.json
+# Listas brutas gigantes (evitar bloqueio de 100 MB no GitHub)
+canais.m3u
+vod.m3u
+filmes.m3u
+completa.m3u
+lançamentos.m3u
+viptv_completa.m3u
+tv-filmes.apk
 
-# Binários pesados (publicar em GitHub Releases)
-*.apk
-
-# Opcional: descomente se passar a gerar vod/ e listas pesadas apenas na branch dist
-# vod/
-# completa.m3u
-# filmes.m3u
+# Saídas geradas pesadas (descomente se quiser publicar só via Artifacts/Releases)
+# data/canais_limpos.json
+# data/destaques_com_fontes.json
