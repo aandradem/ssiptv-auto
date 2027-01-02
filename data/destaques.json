@@ -10,7 +10,13 @@
         "ano": "2026",
         "letra": "A",
         "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w342/b82gpDmbbDZGywc0Zq1t2N3wWj5.jpg",
-        "fontes": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310643.mp4"
+        "fontes": [
+          {
+            "nome": "Principal",
+            "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310643.mp4",
+            "tipo": "video"
+          }
+        ]
       },
       {
         "id": "filme_outra-mamae-2026_2026",
@@ -20,8 +26,13 @@
         "ano": "2026",
         "letra": "O",
         "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w342/hiuBB4ZqGbL7uihdVPUahFtg7Zr.jpg",
-        "fontes": http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22895.mp4
-
+        "fontes": [
+          {
+            "nome": "Principal",
+            "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22895.mp4",
+            "tipo": "video"
+          }
+        ]
       },
       {
         "id": "filme_resident-evil-2026_2026",
@@ -31,7 +42,13 @@
         "ano": "2026",
         "letra": "R",
         "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w342/bvBTdNaWVPrHKjyPFnsigZJsKdD.jpg",
-        "fontes": [http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22895.mp4]
+        "fontes": [
+          {
+            "nome": "Principal",
+            "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22895.mp4",
+            "tipo": "video"
+          }
+        ]
       },
       {
         "id": "filme_godzilla-minus-zero-2026_2026",
@@ -495,33 +512,4 @@
         "titulo": "O Instituto",
         "ano": "2025",
         "letra": "O",
-        "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w342/ja76sMrXwojD8SBwbblgqN5JJK.jpg",
-        "fontes": []
-      },
-      {
-        "id": "serie_black-clover_2017",
-        "tipo": "serie",
-        "categoria": "Séries",
-        "titulo": "Black Clover",
-        "ano": "2017",
-        "letra": "B",
-        "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w342/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
-        "fontes": []
-      },
-      {
-        "id": "serie_bleach_2004",
-        "tipo": "serie",
-        "categoria": "Séries",
-        "titulo": "Bleach",
-        "ano": "2004",
-        "letra": "B",
-        "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w342/dx28DE7EgLy0FatOvnaUg0k9j92.jpg",
-        "fontes": []
-      },
-      {
-        "id": "serie_lanternas_2026",
-        "tipo": "serie",
-        "categoria": "Séries",
-        "titulo": "Lanternas",
-        "ano": "2026",
-        "letra": "L",
+        "poster": "
