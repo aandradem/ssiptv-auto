@@ -1,101 +1,120 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PlayTV - Canais e Filmes</title>
-  <link rel="stylesheet" href="style.css" />
-  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Canais Play — TV, Filmes e Séries</title>
+  
+  <!-- Configurações PWA para iPhone e Android -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Canais Play">
+  <meta name="theme-color" content="#0b0c10">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="./logos/playtv.png">
+  
+  <!-- Fontes e HLS.js -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.8/dist/hls.min.js"></script>
+  
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand">
-      <span class="brand-dot"></span>
-      <h1>Play<span>TV</span></h1>
-    </div>
 
-    <div class="search-box">
-      <input
-        type="text"
-        id="searchInput"
-        placeholder="Buscar canais, categorias ou filmes..."
-        autocomplete="off"
-      />
-      <button id="clearSearch" class="hidden" title="Limpar busca">✕</button>
+  <!-- Barra Superior / Header -->
+  <header class="app-header">
+    <div class="header-left">
+      <div class="logo">
+        <span class="logo-red">CANAIS</span><span class="logo-white">PLAY</span>
+      </div>
+      <nav class="nav-tabs">
+        <button class="nav-tab active" data-tab="canais">📺 Canais</button>
+        <button class="nav-tab" data-tab="filmes">🎬 Filmes & Séries</button>
+        <button class="nav-tab" data-tab="favoritos">⭐ Favoritos</button>
+      </nav>
     </div>
-
-    <nav class="nav-tabs">
-      <button class="nav-tab active" data-tab="canais">Canais</button>
-      <button class="nav-tab" data-tab="filmes">Filmes &amp; Séries</button>
-      <button class="nav-tab" data-tab="favoritos">
-        Favoritos <span id="favsCount" class="tab-badge">0</span>
-      </button>
-    </nav>
+    
+    <div class="header-right">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Buscar canais ou filmes..." autocomplete="off">
+        <button id="clearSearch" class="btn-clear hidden">✕</button>
+      </div>
+    </div>
   </header>
 
-  <main class="container">
-    <!-- ABA: CANAIS -->
+  <!-- Categorias em Pílulas (Filtros) -->
+  <div class="categories-bar" id="categoriesBar">
+    <!-- Pílulas geradas via JS -->
+  </div>
+
+  <!-- Container Principal -->
+  <main class="main-content">
+    
+    <!-- Aba de Canais -->
     <section id="tabCanais" class="tab-pane active">
       <div class="section-header">
-        <div id="categoriesBar" class="categories-bar"></div>
-        <span id="canaisCount" class="items-count">0 canais</span>
+        <h2 id="canaisTitle">Canais de TV ao Vivo</h2>
+        <span class="count-badge" id="canaisCount">249 canais</span>
       </div>
-
-      <div id="historySection" class="history-section hidden">
-        <h3 class="history-title">Assistidos recentemente</h3>
-        <div id="historyGrid" class="history-grid"></div>
+      <div class="channels-grid" id="channelsGrid">
+        <div class="loading-spinner">Carregando canais...</div>
       </div>
-
-      <div id="channelsGrid" class="channels-grid"></div>
     </section>
 
-    <!-- ABA: FILMES -->
+    <!-- Aba de Filmes e Séries -->
     <section id="tabFilmes" class="tab-pane">
-      <div id="destaquesContainer"></div>
+      <div id="destaquesContainer">
+        <!-- Fileiras horizontais de filmes geradas via JS -->
+      </div>
     </section>
 
-    <!-- ABA: FAVORITOS -->
+    <!-- Aba de Favoritos -->
     <section id="tabFavoritos" class="tab-pane">
       <div class="section-header">
-        <h2 class="pane-title">Meus Favoritos</h2>
+        <h2>Seus Favoritos</h2>
+        <span class="count-badge" id="favsCount">0 itens</span>
       </div>
-      <div id="favoritesGrid" class="channels-grid"></div>
+      <div class="channels-grid" id="favoritesGrid">
+        <p class="empty-state">Você ainda não adicionou nenhum canal ou filme aos favoritos. Clique na estrela (⭐) para favoritar!</p>
+      </div>
     </section>
+
   </main>
 
-  <!-- MODAL DO PLAYER -->
-  <div id="playerModal" class="player-modal hidden" role="dialog" aria-modal="true">
-    <div class="player-backdrop"></div>
-    <div class="player-wrapper">
-      <div class="player-header">
-        <div class="player-info">
-          <h2 id="playerTitle">Carregando...</h2>
-          <span id="playerSourceBadge" class="source-badge">Fonte 1</span>
-        </div>
-
-        <div class="player-actions">
-          <div class="dropdown">
-            <button id="btnSources" class="icon-btn" title="Trocar fonte">Fontes ▾</button>
-            <div id="sourcesMenu" class="dropdown-menu hidden"></div>
-          </div>
-
-          <button id="btnFavModal" class="icon-btn star-btn" title="Favoritar">★</button>
-          <button id="btnPip" class="icon-btn" title="Picture-in-Picture">PiP</button>
-          <button id="btnFullscreen" class="icon-btn" title="Tela cheia (F)">⛶</button>
-          <button id="btnClosePlayer" class="icon-btn close-btn" title="Fechar (Esc)">✕</button>
+  <!-- Player Modal em Tela Cheia -->
+  <div class="player-modal hidden" id="playerModal">
+    <div class="player-topbar">
+      <div class="player-info">
+        <button class="btn-back" id="btnClosePlayer" title="Voltar">‹ Voltar</button>
+        <div class="player-title-box">
+          <h3 id="playerTitle">Nome do Canal</h3>
+          <span class="source-status-badge" id="playerSourceBadge">Fonte 1 (Principal)</span>
         </div>
       </div>
 
-      <div class="video-container">
-        <video id="videoElement" controls autoplay playsinline></video>
-
-        <div id="playerLoader" class="player-loader hidden">
-          <div class="spinner"></div>
-          <p id="loaderMessage">Conectando...</p>
+      <div class="player-actions">
+        <!-- Seletor manual de fontes -->
+        <div class="dropdown" id="sourceSelectorDropdown">
+          <button class="btn-dropdown" id="btnSources">Fontes ▾</button>
+          <div class="dropdown-menu hidden" id="sourcesMenu"></div>
         </div>
-
-        <div id="playerToast" class="player-toast hidden"></div>
+        <button class="btn-icon" id="btnFavModal" title="Favoritar">★</button>
+        <button class="btn-icon" id="btnPip" title="Picture in Picture">🗗</button>
+        <button class="btn-icon" id="btnFullscreen" title="Tela Cheia">⛶</button>
       </div>
+    </div>
+
+    <div class="video-wrapper">
+      <video id="videoElement" playsinline controls></video>
+      <div class="player-loader hidden" id="playerLoader">
+        <div class="spinner"></div>
+        <p id="loaderMessage">Conectando ao sinal...</p>
+      </div>
+      <!-- Toast flutuante de notificação de failover -->
+      <div class="player-toast hidden" id="playerToast"></div>
     </div>
   </div>
 
