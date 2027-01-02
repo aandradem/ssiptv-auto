@@ -26,6 +26,7 @@ const dom = {
   favsCount: document.getElementById('favsCount'),
   playerModal: document.getElementById('playerModal'),
   videoElement: document.getElementById('videoElement'),
+  embedFrame: document.getElementById('embedFrame'),
   playerTitle: document.getElementById('playerTitle'),
   playerSourceBadge: document.getElementById('playerSourceBadge'),
   playerLoader: document.getElementById('playerLoader'),
@@ -62,7 +63,7 @@ async function carregarDados() {
     renderFilmes();
     renderFavoritos();
   } catch (err) {
-    console.error("Erro ao carregar dados:", err);
+    console.error('Erro ao carregar dados:', err);
     dom.channelsGrid.innerHTML = `<p class="empty-state">Erro ao carregar lista de canais. Verifique sua conexão.</p>`;
   }
 }
@@ -78,7 +79,10 @@ function setupTabs() {
 
       document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
       if (target === 'canais') dom.tabCanais.classList.add('active');
-      if (target === 'filmes') dom.tabFilmes.classList.add('active');
+      if (target === 'filmes') {
+        dom.tabFilmes.classList.add('active');
+        renderFilmes();
+      }
       if (target === 'favoritos') {
         dom.tabFavoritos.classList.add('active');
         renderFavoritos();
@@ -119,9 +123,8 @@ function renderCanais() {
 
   if (state.buscaQuery) {
     const q = state.buscaQuery.toLowerCase();
-    filtrados = filtrados.filter(c =>
-      c.nome.toLowerCase().includes(q) ||
-      (c.categoria && c.categoria.toLowerCase().includes(q))
+    filtrados = filtrados.filter(
+      c => c.nome.toLowerCase().includes(q) || (c.categoria && c.categoria.toLowerCase().includes(q))
     );
   }
 
@@ -147,10 +150,11 @@ function renderCanais() {
       <div class="channel-category">${c.categoria || 'Geral'}</div>
     `;
 
-    card.querySelector('.channel-fav-btn').addEventListener('click', (e) => {
+    card.querySelector('.channel-fav-btn').addEventListener('click', e => {
       e.stopPropagation();
       toggleFavorito(favId);
       renderCanais();
+      renderFavoritos();
     });
 
     card.addEventListener('click', () => abrirPlayer({ ...c, id: favId }, 0));
@@ -166,22 +170,37 @@ function renderFilmes() {
     return;
   }
 
+  const q = state.buscaQuery ? state.buscaQuery.toLowerCase() : '';
+  let totalExibidos = 0;
+
   state.destaques.forEach((secao, secaoIdx) => {
-    const itens = Array.isArray(secao.itens) ? secao.itens : [];
+    const itensOriginais = Array.isArray(secao.itens) ? secao.itens : [];
+    const itensFiltrados = q
+      ? itensOriginais.filter(item => (item.titulo || '').toLowerCase().includes(q))
+      : itensOriginais;
+
+    if (itensFiltrados.length === 0) return;
+    totalExibidos += itensFiltrados.length;
+
     const row = document.createElement('div');
     row.className = 'movie-row';
     row.innerHTML = `
       <h2 class="movie-row-title">${secao.nome}</h2>
       <div class="movie-carousel">
-        ${itens.map((item, itemIdx) => `
-          <div class="movie-card" data-secao="${secaoIdx}" data-item="${itemIdx}">
-            <div class="movie-poster-box">
-              <img class="movie-poster" src="${item.poster}" alt="${item.titulo}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1489599849927-2ee91cede3ba'">
-              ${item.ano ? `<span class="movie-year-badge">${item.ano}</span>` : ''}
-            </div>
-            <div class="movie-card-title" title="${item.titulo}">${item.titulo}</div>
-          </div>
-        `).join('')}
+        ${itensFiltrados
+          .map(item => {
+            const origIdx = itensOriginais.indexOf(item);
+            return `
+              <div class="movie-card" data-secao="${secaoIdx}" data-item="${origIdx}">
+                <div class="movie-poster-box">
+                  <img class="movie-poster" src="${item.poster}" alt="${item.titulo}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1489599849927-2ee91cede3ba'">
+                  ${item.ano ? `<span class="movie-year-badge">${item.ano}</span>` : ''}
+                </div>
+                <div class="movie-card-title" title="${item.titulo}">${item.titulo}</div>
+              </div>
+            `;
+          })
+          .join('')}
       </div>
     `;
 
@@ -196,14 +215,22 @@ function renderFilmes() {
 
     dom.destaquesContainer.appendChild(row);
   });
+
+  if (totalExibidos === 0) {
+    dom.destaquesContainer.innerHTML = `<p class="empty-state">Nenhum filme encontrado para "${state.buscaQuery}".</p>`;
+  }
 }
 
-// Auxiliar para identificar streams HLS
+// Auxiliares de tipo de fonte
 function isHlsUrl(url = '') {
   return /\.m3u8(\?.*)?$/i.test(url) || url.includes('m3u8');
 }
 
-// 6. Player Inteligente com FAILOVER AUTOMÁTICO
+function isDirectVideoUrl(url = '') {
+  return isHlsUrl(url) || /\.(mp4|webm|ogg|m4v)(\?.*)?$/i.test(url);
+}
+
+// 6. Player Inteligente com FAILOVER AUTOMÁTICO + EMBED
 function abrirPlayer(item, fonteIndex = 0) {
   state.canalAtual = item;
   state.fonteIndex = fonteIndex;
@@ -220,7 +247,7 @@ function iniciarReproducao() {
   const fontes = item?.fontes || [];
 
   if (fontes.length === 0) {
-    mostrarToast("Nenhuma fonte cadastrada para este título.");
+    mostrarToast('Nenhuma fonte cadastrada para este título.');
     dom.playerLoader.classList.add('hidden');
     return;
   }
@@ -243,16 +270,37 @@ function iniciarReproducao() {
   }
 
   const video = dom.videoElement;
+  const iframe = dom.embedFrame;
   video.onloadeddata = null;
   video.onerror = null;
+
+  const usarEmbed = fonte.tipo === 'embed' || (!isDirectVideoUrl(url) && !item.isCanal);
+
+  if (usarEmbed && iframe) {
+    video.pause();
+    video.removeAttribute('src');
+    video.classList.add('hidden');
+
+    iframe.classList.remove('hidden');
+    iframe.src = url;
+    iframe.onload = () => dom.playerLoader.classList.add('hidden');
+    setTimeout(() => dom.playerLoader.classList.add('hidden'), 1500);
+    return;
+  }
+
+  if (iframe) {
+    iframe.src = '';
+    iframe.classList.add('hidden');
+  }
+  video.classList.remove('hidden');
 
   const usarHls = isHlsUrl(url);
 
   if (usarHls && video.canPlayType('application/vnd.apple.mpegurl')) {
     video.src = url;
     video.onloadeddata = () => dom.playerLoader.classList.add('hidden');
-    video.onerror = () => tentarProximaFonte("Falha na reprodução nativa");
-    video.play().catch(e => console.log("Play aguardando interação:", e));
+    video.onerror = () => tentarProximaFonte('Falha na reprodução nativa');
+    video.play().catch(e => console.log('Play aguardando interação:', e));
   } else if (usarHls && typeof Hls !== 'undefined' && Hls.isSupported()) {
     const hls = new Hls({
       enableWorker: true,
@@ -267,20 +315,20 @@ function iniciarReproducao() {
 
     hls.on(Hls.Events.MANIFEST_PARSED, () => {
       dom.playerLoader.classList.add('hidden');
-      video.play().catch(e => console.log("Play bloqueado pelo navegador:", e));
+      video.play().catch(e => console.log('Play bloqueado pelo navegador:', e));
     });
 
     hls.on(Hls.Events.ERROR, (event, data) => {
       if (data.fatal) {
         switch (data.type) {
           case Hls.ErrorTypes.NETWORK_ERROR:
-            tentarProximaFonte("Fonte instável ou erro 404/403");
+            tentarProximaFonte('Fonte instável ou erro 404/403');
             break;
           case Hls.ErrorTypes.MEDIA_ERROR:
             hls.recoverMediaError();
             break;
           default:
-            tentarProximaFonte("Erro crítico na transmissão");
+            tentarProximaFonte('Erro crítico na transmissão');
             break;
         }
       }
@@ -288,8 +336,8 @@ function iniciarReproducao() {
   } else {
     video.src = url;
     video.onloadeddata = () => dom.playerLoader.classList.add('hidden');
-    video.onerror = () => tentarProximaFonte("Falha ao carregar vídeo");
-    video.play().catch(e => console.log("Play bloqueado pelo navegador:", e));
+    video.onerror = () => tentarProximaFonte('Falha ao carregar vídeo');
+    video.play().catch(e => console.log('Play bloqueado pelo navegador:', e));
   }
 }
 
@@ -299,14 +347,14 @@ function tentarProximaFonte(motivo) {
   const fontes = item?.fontes || [];
 
   if (fontes.length <= 1) {
-    mostrarToast("⚠️ O sinal está fora do ar no momento.");
+    mostrarToast('⚠️ O sinal está fora do ar no momento.');
     dom.playerLoader.classList.add('hidden');
     return;
   }
 
   state.fonteIndex++;
   if (state.fonteIndex >= fontes.length) {
-    mostrarToast("⚠️ Todas as fontes deste título falharam no momento.");
+    mostrarToast('⚠️ Todas as fontes deste título falharam no momento.');
     dom.playerLoader.classList.add('hidden');
     state.fonteIndex = 0;
     return;
@@ -354,7 +402,7 @@ function mostrarToast(msg) {
 function setupPlayerControls() {
   dom.btnClosePlayer.addEventListener('click', fecharPlayer);
 
-  dom.btnSources.addEventListener('click', (e) => {
+  dom.btnSources.addEventListener('click', e => {
     e.stopPropagation();
     dom.sourcesMenu.classList.toggle('hidden');
   });
@@ -371,7 +419,7 @@ function setupPlayerControls() {
         await dom.videoElement.requestPictureInPicture();
       }
     } catch (e) {
-      console.log("PiP não suportado:", e);
+      console.log('PiP não suportado:', e);
     }
   });
 
@@ -400,15 +448,20 @@ function fecharPlayer() {
     state.hlsInstance = null;
   }
   dom.videoElement.pause();
-  dom.videoElement.src = '';
+  dom.videoElement.removeAttribute('src');
+  if (dom.embedFrame) {
+    dom.embedFrame.src = '';
+    dom.embedFrame.classList.add('hidden');
+  }
 }
 
 // 8. Busca
 function setupSearch() {
-  dom.searchInput.addEventListener('input', (e) => {
+  dom.searchInput.addEventListener('input', e => {
     state.buscaQuery = e.target.value.trim();
     dom.clearSearch.classList.toggle('hidden', !state.buscaQuery);
     renderCanais();
+    renderFilmes();
   });
 
   dom.clearSearch.addEventListener('click', () => {
@@ -416,10 +469,11 @@ function setupSearch() {
     state.buscaQuery = '';
     dom.clearSearch.classList.add('hidden');
     renderCanais();
+    renderFilmes();
   });
 }
 
-// 9. Favoritos
+// 9. Favoritos (Canais + Filmes)
 function toggleFavorito(id) {
   const idx = state.favoritos.indexOf(id);
   if (idx >= 0) {
@@ -438,36 +492,61 @@ function atualizarBotaoFavModal() {
 function renderFavoritos() {
   const canaisFav = state.canais
     .filter(c => state.favoritos.includes(`canal_${c.id}`) || state.favoritos.includes(c.id))
-    .map(c => ({ ...c, id: `canal_${c.id}` }));
+    .map(c => ({ ...c, id: `canal_${c.id}`, isCanal: true }));
 
-  dom.favsCount.textContent = `${canaisFav.length} itens`;
+  const filmesFav = [];
+  const vistos = new Set();
+  (state.destaques || []).forEach(secao => {
+    (secao.itens || []).forEach(item => {
+      const fid = `filme_${item.tmdbId || item.id || item.titulo}`;
+      if (state.favoritos.includes(fid) && !vistos.has(fid)) {
+        vistos.add(fid);
+        filmesFav.push({
+          id: fid,
+          nome: item.titulo,
+          categoria: item.categoria || 'Filmes',
+          logo: item.poster || 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba',
+          rawFilme: item
+        });
+      }
+    });
+  });
+
+  const todosFavs = [...canaisFav, ...filmesFav];
+  dom.favsCount.textContent = `${todosFavs.length} itens`;
   dom.favoritesGrid.innerHTML = '';
 
-  if (canaisFav.length === 0) {
+  if (todosFavs.length === 0) {
     dom.favoritesGrid.innerHTML = `<p class="empty-state">Nenhum favorito salvo ainda. Clique na estrela (★) para favoritar!</p>`;
     return;
   }
 
-  canaisFav.forEach(c => {
+  todosFavs.forEach(item => {
     const card = document.createElement('div');
     card.className = 'channel-card';
     card.innerHTML = `
       <button class="channel-fav-btn active" title="Remover dos favoritos">★</button>
       <div class="channel-logo-wrapper">
-        <img class="channel-logo" src="${c.logo}" alt="${c.nome}" loading="lazy">
+        <img class="channel-logo" src="${item.logo}" alt="${item.nome}" loading="lazy" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3075/3075908.png'">
       </div>
-      <div class="channel-name" title="${c.nome}">${c.nome}</div>
-      <div class="channel-category">${c.categoria || 'Geral'}</div>
+      <div class="channel-name" title="${item.nome}">${item.nome}</div>
+      <div class="channel-category">${item.categoria || 'Geral'}</div>
     `;
 
-    card.querySelector('.channel-fav-btn').addEventListener('click', (e) => {
+    card.querySelector('.channel-fav-btn').addEventListener('click', e => {
       e.stopPropagation();
-      toggleFavorito(c.id);
+      toggleFavorito(item.id);
       renderFavoritos();
       renderCanais();
     });
 
-    card.addEventListener('click', () => abrirPlayer(c, 0));
+    card.addEventListener('click', () => {
+      if (item.rawFilme) {
+        abrirFilme(item.rawFilme);
+      } else {
+        abrirPlayer(item, 0);
+      }
+    });
     dom.favoritesGrid.appendChild(card);
   });
 }
@@ -479,7 +558,7 @@ async function resolverFontesFilme(item) {
   }
 
   if (item.url) {
-    return [{ nome: 'Principal', url: item.url }];
+    return [{ nome: 'Principal', url: item.url, tipo: item.tipo || (isDirectVideoUrl(item.url) ? 'video' : 'embed') }];
   }
 
   const id = item.tmdbId || item.id;
@@ -494,14 +573,23 @@ async function resolverFontesFilme(item) {
 
       if (contentType.includes('application/json')) {
         const data = await resp.json();
-        const streamUrl = data.url || data.stream || data.hls || data.link;
+        const streamUrl = data.url || data.stream || data.hls || data.link || data.embed;
         if (streamUrl) {
-          return [{ nome: 'API Stream', url: streamUrl }];
+          return [{
+            nome: 'API Stream',
+            url: streamUrl,
+            tipo: data.embed || !isDirectVideoUrl(streamUrl) ? 'embed' : 'video'
+          }];
         }
       }
 
       if (resp.ok) {
-        return [{ nome: 'API Stream', url: resp.url || endpoint }];
+        const finalUrl = resp.url || endpoint;
+        return [{
+          nome: 'API Stream',
+          url: finalUrl,
+          tipo: isDirectVideoUrl(finalUrl) ? 'video' : 'embed'
+        }];
       }
     } catch (err) {
       console.error('Erro ao resolver stream do filme:', err);
@@ -518,15 +606,18 @@ async function abrirFilme(item) {
   const fontes = typeof item === 'string' ? [] : await resolverFontesFilme(item);
 
   if (!fontes.length) {
-    mostrarToast("⚠️ Nenhuma fonte de vídeo disponível para este filme.");
+    mostrarToast('⚠️ Nenhuma fonte de vídeo disponível para este filme.');
     return;
   }
 
-  abrirPlayer({
-    id: `filme_${item.tmdbId || item.id || Date.now()}`,
-    nome: titulo,
-    categoria: item.categoria || 'Filmes',
-    logo: item.poster || 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba',
-    fontes
-  }, 0);
+  abrirPlayer(
+    {
+      id: `filme_${item.tmdbId || item.id || titulo}`,
+      nome: titulo,
+      categoria: item.categoria || 'Filmes',
+      logo: item.poster || 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba',
+      fontes
+    },
+    0
+  );
 }
