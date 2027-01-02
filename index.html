@@ -4,21 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>Canais Play — TV, Filmes e Séries</title>
-  
-  <!-- Configurações PWA para iPhone e Android -->
+
+  <!-- Configurações PWA -->
+  <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Canais Play">
   <meta name="theme-color" content="#0b0c10">
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="./logos/playtv.png">
-  
+
   <!-- Fontes e HLS.js -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.8/dist/hls.min.js"></script>
-  
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -35,7 +36,7 @@
         <button class="nav-tab" data-tab="favoritos">⭐ Favoritos</button>
       </nav>
     </div>
-    
+
     <div class="header-right">
       <div class="search-box">
         <span class="search-icon">🔍</span>
@@ -46,18 +47,16 @@
   </header>
 
   <!-- Categorias em Pílulas (Filtros) -->
-  <div class="categories-bar" id="categoriesBar">
-    <!-- Pílulas geradas via JS -->
-  </div>
+  <div class="categories-bar" id="categoriesBar"></div>
 
   <!-- Container Principal -->
   <main class="main-content">
-    
+
     <!-- Aba de Canais -->
     <section id="tabCanais" class="tab-pane active">
       <div class="section-header">
         <h2 id="canaisTitle">Canais de TV ao Vivo</h2>
-        <span class="count-badge" id="canaisCount">249 canais</span>
+        <span class="count-badge" id="canaisCount">0 canais</span>
       </div>
       <div class="channels-grid" id="channelsGrid">
         <div class="loading-spinner">Carregando canais...</div>
@@ -66,9 +65,7 @@
 
     <!-- Aba de Filmes e Séries -->
     <section id="tabFilmes" class="tab-pane">
-      <div id="destaquesContainer">
-        <!-- Fileiras horizontais de filmes geradas via JS -->
-      </div>
+      <div id="destaquesContainer"></div>
     </section>
 
     <!-- Aba de Favoritos -->
@@ -96,7 +93,6 @@
       </div>
 
       <div class="player-actions">
-        <!-- Seletor manual de fontes -->
         <div class="dropdown" id="sourceSelectorDropdown">
           <button class="btn-dropdown" id="btnSources">Fontes ▾</button>
           <div class="dropdown-menu hidden" id="sourcesMenu"></div>
@@ -114,13 +110,11 @@
         class="hidden"
         frameborder="0"
         allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
-        allowfullscreen
       ></iframe>
       <div class="player-loader hidden" id="playerLoader">
         <div class="spinner"></div>
         <p id="loaderMessage">Conectando ao sinal...</p>
       </div>
-      <!-- Toast flutuante de notificação de failover -->
       <div class="player-toast hidden" id="playerToast"></div>
     </div>
   </div>
