@@ -8482,6 +8482,23 @@
         "chave": "",
         "latencia_ms": 129.2,
         "ativo": true
+        }
+    ]
+  },
+  {
+    "id": "ka-odisseia",
+    "nome": "Kpop TV",
+    "logo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w342/b82gpDmbbDZGywc0Zq1t2N3wWj5.jpg",
+    "categoria": "Filmes",
+    "fontes": [
+      {
+        "url": "http://zzzip.lat:80/movie/65689527/29278256/2397451.mp4",
+        "nome": "HD",
+        "referer": "",
+        "agente": "",
+        "chave": "",
+        "latencia_ms": 129.2,
+        "ativo": true
       }
     ]
   }
