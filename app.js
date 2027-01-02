@@ -1,9 +1,9 @@
-// Estado Global da Aplicação
 const state = {
   canais: [],
   destaques: [],
   favoritos: JSON.parse(localStorage.getItem('play_favs') || '[]'),
   categoriaAtiva: 'Todos',
+  filtroMidia: 'todos',
   abaAtiva: 'canais',
   buscaQuery: '',
   canalAtual: null,
@@ -11,7 +11,6 @@ const state = {
   hlsInstance: null
 };
 
-// Elementos DOM
 const dom = {
   tabCanais: document.getElementById('tabCanais'),
   tabFilmes: document.getElementById('tabFilmes'),
@@ -40,7 +39,6 @@ const dom = {
   btnFullscreen: document.getElementById('btnFullscreen')
 };
 
-// Inicialização
 document.addEventListener('DOMContentLoaded', async () => {
   setupTabs();
   setupSearch();
@@ -48,27 +46,44 @@ document.addEventListener('DOMContentLoaded', async () => {
   await carregarDados();
 });
 
-// 1. Carregamento de Dados
-async function carregarDados() {
+async function fetchJsonSeguro(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status} em ${url}`);
+  const texto = await res.text();
   try {
-    const [resCanais, resDest] = await Promise.all([
-      fetch('data/canais.json'),
-      fetch('data/destaques.json')
-    ]);
-    state.canais = await resCanais.json();
-    state.destaques = await resDest.json();
-
-    renderCategories();
-    renderCanais();
-    renderFilmes();
-    renderFavoritos();
+    return JSON.parse(texto);
   } catch (err) {
-    console.error('Erro ao carregar dados:', err);
-    dom.channelsGrid.innerHTML = `<p class="empty-state">Erro ao carregar lista de canais. Verifique sua conexão.</p>`;
+    const limpo = texto.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '');
+    return JSON.parse(limpo);
   }
 }
 
-// 2. Navegação entre Abas
+async function carregarDados() {
+  const [resCanais, resDest] = await Promise.allSettled([
+    fetchJsonSeguro('data/canais.json'),
+    fetchJsonSeguro('data/destaques.json')
+  ]);
+
+  if (resCanais.status === 'fulfilled' && Array.isArray(resCanais.value)) {
+    state.canais = resCanais.value;
+    renderCategories();
+    renderCanais();
+  } else {
+    console.error('Erro em data/canais.json:', resCanais.reason);
+    dom.channelsGrid.innerHTML = `<p class="empty-state">Erro ao carregar data/canais.json. Verifique o Console.</p>`;
+  }
+
+  if (resDest.status === 'fulfilled' && Array.isArray(resDest.value)) {
+    state.destaques = resDest.value;
+    renderFilmes();
+  } else {
+    console.error('Erro em data/destaques.json:', resDest.reason);
+    dom.destaquesContainer.innerHTML = `<p class="empty-state">Erro ao carregar data/destaques.json. Verifique o Console.</p>`;
+  }
+
+  renderFavoritos();
+}
+
 function setupTabs() {
   document.querySelectorAll('.nav-tab').forEach(tab => {
     tab.addEventListener('click', () => {
@@ -91,7 +106,6 @@ function setupTabs() {
   });
 }
 
-// 3. Categorias (Pílulas)
 function renderCategories() {
   const catsSet = new Set(['Todos']);
   state.canais.forEach(c => {
@@ -113,7 +127,6 @@ function renderCategories() {
   });
 }
 
-// 4. Renderizar Canais
 function renderCanais() {
   let filtrados = state.canais;
 
@@ -157,16 +170,48 @@ function renderCanais() {
       renderFavoritos();
     });
 
-    card.addEventListener('click', () => abrirPlayer({ ...c, id: favId }, 0));
+    card.addEventListener('click', () => abrirPlayer({ ...c, id: favId, isCanal: true }, 0));
     dom.channelsGrid.appendChild(card);
   });
 }
 
-// 5. Renderizar Filmes e Séries (Carrosséis)
+function renderFiltroMidia() {
+  if (!dom.tabFilmes) return;
+
+  let bar = document.getElementById('mediaFilterBar');
+  if (!bar) {
+    bar = document.createElement('div');
+    bar.id = 'mediaFilterBar';
+    bar.className = 'media-filter-bar';
+    dom.tabFilmes.insertBefore(bar, dom.destaquesContainer);
+  }
+
+  const opcoes = [
+    { valor: 'todos', rotulo: 'Todos' },
+    { valor: 'filme', rotulo: 'Filmes' },
+    { valor: 'serie', rotulo: 'Séries' }
+  ];
+
+  bar.innerHTML = '';
+  opcoes.forEach(op => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `category-pill ${state.filtroMidia === op.valor ? 'active' : ''}`;
+    btn.textContent = op.rotulo;
+    btn.addEventListener('click', () => {
+      state.filtroMidia = op.valor;
+      renderFilmes();
+    });
+    bar.appendChild(btn);
+  });
+}
+
 function renderFilmes() {
+  renderFiltroMidia();
   dom.destaquesContainer.innerHTML = '';
+
   if (!state.destaques || state.destaques.length === 0) {
-    dom.destaquesContainer.innerHTML = `<p class="empty-state">Carregando catálogo de filmes...</p>`;
+    dom.destaquesContainer.innerHTML = `<p class="empty-state">Carregando catálogo...</p>`;
     return;
   }
 
@@ -175,9 +220,15 @@ function renderFilmes() {
 
   state.destaques.forEach((secao, secaoIdx) => {
     const itensOriginais = Array.isArray(secao.itens) ? secao.itens : [];
-    const itensFiltrados = q
-      ? itensOriginais.filter(item => (item.titulo || '').toLowerCase().includes(q))
-      : itensOriginais;
+    const itensFiltrados = itensOriginais.filter(item => {
+      const tipoItem = (item.tipo || 'filme').toLowerCase();
+      const bateTipo =
+        state.filtroMidia === 'todos' ||
+        (state.filtroMidia === 'filme' && (tipoItem === 'filme' || tipoItem === 'movie')) ||
+        (state.filtroMidia === 'serie' && (tipoItem === 'serie' || tipoItem === 'series' || tipoItem === 'tv'));
+      const bateBusca = !q || (item.titulo || '').toLowerCase().includes(q);
+      return bateTipo && bateBusca;
+    });
 
     if (itensFiltrados.length === 0) return;
     totalExibidos += itensFiltrados.length;
@@ -217,11 +268,13 @@ function renderFilmes() {
   });
 
   if (totalExibidos === 0) {
-    dom.destaquesContainer.innerHTML = `<p class="empty-state">Nenhum filme encontrado para "${state.buscaQuery}".</p>`;
+    const msg = q
+      ? `Nenhum título encontrado para "${state.buscaQuery}".`
+      : 'Nenhum título disponível neste filtro.';
+    dom.destaquesContainer.innerHTML = `<p class="empty-state">${msg}</p>`;
   }
 }
 
-// Auxiliares de tipo de fonte
 function isHlsUrl(url = '') {
   return /\.m3u8(\?.*)?$/i.test(url) || url.includes('m3u8');
 }
@@ -230,7 +283,10 @@ function isDirectVideoUrl(url = '') {
   return isHlsUrl(url) || /\.(mp4|webm|ogg|m4v)(\?.*)?$/i.test(url);
 }
 
-// 6. Player Inteligente com FAILOVER AUTOMÁTICO + EMBED
+function isMixedContent(url = '') {
+  return window.location.protocol === 'https:' && /^http:\/\//i.test(url);
+}
+
 function abrirPlayer(item, fonteIndex = 0) {
   state.canalAtual = item;
   state.fonteIndex = fonteIndex;
@@ -247,19 +303,23 @@ function iniciarReproducao() {
   const fontes = item?.fontes || [];
 
   if (fontes.length === 0) {
-    mostrarToast('Nenhuma fonte cadastrada para este título.');
+    mostrarToast('⚠️ Nenhuma fonte cadastrada para este título.');
     dom.playerLoader.classList.add('hidden');
     return;
   }
 
-  if (state.fonteIndex >= fontes.length) {
-    state.fonteIndex = 0;
-  }
+  if (state.fonteIndex >= fontes.length) state.fonteIndex = 0;
 
   const fonte = fontes[state.fonteIndex];
   const url = fonte.url;
   const rotuloFonte = fonte.nome || `Fonte ${state.fonteIndex + 1}`;
   dom.playerSourceBadge.textContent = `${rotuloFonte} ${state.fonteIndex === 0 ? '(Principal)' : '(Reserva)'}`;
+
+  if (isMixedContent(url)) {
+    dom.playerLoader.classList.add('hidden');
+    mostrarToast('🔒 Link HTTP bloqueado em página HTTPS.');
+    return;
+  }
 
   dom.playerLoader.classList.remove('hidden');
   dom.loaderMessage.textContent = `Conectando à ${rotuloFonte}...`;
@@ -280,7 +340,6 @@ function iniciarReproducao() {
     video.pause();
     video.removeAttribute('src');
     video.classList.add('hidden');
-
     iframe.classList.remove('hidden');
     iframe.src = url;
     iframe.onload = () => dom.playerLoader.classList.add('hidden');
@@ -300,7 +359,7 @@ function iniciarReproducao() {
     video.src = url;
     video.onloadeddata = () => dom.playerLoader.classList.add('hidden');
     video.onerror = () => tentarProximaFonte('Falha na reprodução nativa');
-    video.play().catch(e => console.log('Play aguardando interação:', e));
+    video.play().catch(() => {});
   } else if (usarHls && typeof Hls !== 'undefined' && Hls.isSupported()) {
     const hls = new Hls({
       enableWorker: true,
@@ -309,43 +368,32 @@ function iniciarReproducao() {
       levelLoadingTimeOut: 6000
     });
     state.hlsInstance = hls;
-
     hls.loadSource(url);
     hls.attachMedia(video);
 
     hls.on(Hls.Events.MANIFEST_PARSED, () => {
       dom.playerLoader.classList.add('hidden');
-      video.play().catch(e => console.log('Play bloqueado pelo navegador:', e));
+      video.play().catch(() => {});
     });
 
-    hls.on(Hls.Events.ERROR, (event, data) => {
-      if (data.fatal) {
-        switch (data.type) {
-          case Hls.ErrorTypes.NETWORK_ERROR:
-            tentarProximaFonte('Fonte instável ou erro 404/403');
-            break;
-          case Hls.ErrorTypes.MEDIA_ERROR:
-            hls.recoverMediaError();
-            break;
-          default:
-            tentarProximaFonte('Erro crítico na transmissão');
-            break;
-        }
+    hls.on(Hls.Events.ERROR, (_event, data) => {
+      if (!data.fatal) return;
+      if (data.type === Hls.ErrorTypes.MEDIA_ERROR) {
+        hls.recoverMediaError();
+      } else {
+        tentarProximaFonte('Fonte instável ou erro na transmissão');
       }
     });
   } else {
     video.src = url;
     video.onloadeddata = () => dom.playerLoader.classList.add('hidden');
     video.onerror = () => tentarProximaFonte('Falha ao carregar vídeo');
-    video.play().catch(e => console.log('Play bloqueado pelo navegador:', e));
+    video.play().catch(() => {});
   }
 }
 
-// Algoritmo de Troca Automática de Fonte (Failover)
 function tentarProximaFonte(motivo) {
-  const item = state.canalAtual;
-  const fontes = item?.fontes || [];
-
+  const fontes = state.canalAtual?.fontes || [];
   if (fontes.length <= 1) {
     mostrarToast('⚠️ O sinal está fora do ar no momento.');
     dom.playerLoader.classList.add('hidden');
@@ -361,15 +409,13 @@ function tentarProximaFonte(motivo) {
   }
 
   const proxima = fontes[state.fonteIndex].nome || `Fonte ${state.fonteIndex + 1}`;
-  mostrarToast(`⚡ ${motivo}. Alternando automaticamente para ${proxima}...`);
-
+  mostrarToast(`⚡ ${motivo}. Alternando para ${proxima}...`);
   setTimeout(() => {
     iniciarReproducao();
     atualizarMenuFontes();
   }, 1000);
 }
 
-// Menu de Seleção Manual de Fontes
 function atualizarMenuFontes() {
   const fontes = state.canalAtual?.fontes || [];
   dom.sourcesMenu.innerHTML = '';
@@ -387,18 +433,14 @@ function atualizarMenuFontes() {
   });
 }
 
-// Notificação Flutuante (Toast)
 let toastTimer = null;
 function mostrarToast(msg) {
   clearTimeout(toastTimer);
   dom.playerToast.textContent = msg;
   dom.playerToast.classList.remove('hidden');
-  toastTimer = setTimeout(() => {
-    dom.playerToast.classList.add('hidden');
-  }, 4000);
+  toastTimer = setTimeout(() => dom.playerToast.classList.add('hidden'), 4000);
 }
 
-// 7. Controles do Player
 function setupPlayerControls() {
   dom.btnClosePlayer.addEventListener('click', fecharPlayer);
 
@@ -407,9 +449,7 @@ function setupPlayerControls() {
     dom.sourcesMenu.classList.toggle('hidden');
   });
 
-  document.addEventListener('click', () => {
-    dom.sourcesMenu.classList.add('hidden');
-  });
+  document.addEventListener('click', () => dom.sourcesMenu.classList.add('hidden'));
 
   dom.btnPip.addEventListener('click', async () => {
     try {
@@ -418,9 +458,7 @@ function setupPlayerControls() {
       } else if (dom.videoElement.requestPictureInPicture) {
         await dom.videoElement.requestPictureInPicture();
       }
-    } catch (e) {
-      console.log('PiP não suportado:', e);
-    }
+    } catch (_) {}
   });
 
   dom.btnFullscreen.addEventListener('click', () => {
@@ -432,12 +470,11 @@ function setupPlayerControls() {
   });
 
   dom.btnFavModal.addEventListener('click', () => {
-    if (state.canalAtual) {
-      toggleFavorito(state.canalAtual.id);
-      atualizarBotaoFavModal();
-      renderCanais();
-      renderFavoritos();
-    }
+    if (!state.canalAtual) return;
+    toggleFavorito(state.canalAtual.id);
+    atualizarBotaoFavModal();
+    renderCanais();
+    renderFavoritos();
   });
 }
 
@@ -455,7 +492,6 @@ function fecharPlayer() {
   }
 }
 
-// 8. Busca
 function setupSearch() {
   dom.searchInput.addEventListener('input', e => {
     state.buscaQuery = e.target.value.trim();
@@ -473,14 +509,10 @@ function setupSearch() {
   });
 }
 
-// 9. Favoritos (Canais + Filmes)
 function toggleFavorito(id) {
   const idx = state.favoritos.indexOf(id);
-  if (idx >= 0) {
-    state.favoritos.splice(idx, 1);
-  } else {
-    state.favoritos.push(id);
-  }
+  if (idx >= 0) state.favoritos.splice(idx, 1);
+  else state.favoritos.push(id);
   localStorage.setItem('play_favs', JSON.stringify(state.favoritos));
 }
 
@@ -540,84 +572,31 @@ function renderFavoritos() {
       renderCanais();
     });
 
-    card.addEventListener('click', () => {
-      if (item.rawFilme) {
-        abrirFilme(item.rawFilme);
-      } else {
-        abrirPlayer(item, 0);
-      }
-    });
+    card.addEventListener('click', () => (item.rawFilme ? abrirFilme(item.rawFilme) : abrirPlayer(item, 0)));
     dom.favoritesGrid.appendChild(card);
   });
 }
 
-// 10. Resolver fontes e reproduzir filme
 async function resolverFontesFilme(item) {
-  if (Array.isArray(item.fontes) && item.fontes.length > 0) {
-    return item.fontes;
+  if (Array.isArray(item.fontes) && item.fontes.length > 0) return item.fontes;
+  if (typeof item.fontes === 'string' && item.fontes.trim()) {
+    return [{ nome: 'Principal', url: item.fontes.trim(), tipo: 'video' }];
   }
-
   if (item.url) {
-    return [{ nome: 'Principal', url: item.url, tipo: item.tipo || (isDirectVideoUrl(item.url) ? 'video' : 'embed') }];
+    return [{ nome: 'Principal', url: item.url, tipo: isDirectVideoUrl(item.url) ? 'video' : 'embed' }];
   }
-
-  const id = item.tmdbId || item.id;
-  if (id) {
-    const tipo = item.tipo || 'movie';
-    const versao = item.versao || 'dub';
-    const endpoint = `https://saimo-tv.pages.dev/api/stream?tipo=${encodeURIComponent(tipo)}&id=${encodeURIComponent(id)}&versao=${encodeURIComponent(versao)}`;
-
-    try {
-      const resp = await fetch(endpoint);
-      const contentType = resp.headers.get('content-type') || '';
-
-      if (contentType.includes('application/json')) {
-        const data = await resp.json();
-        const streamUrl = data.url || data.stream || data.hls || data.link || data.embed;
-        if (streamUrl) {
-          return [{
-            nome: 'API Stream',
-            url: streamUrl,
-            tipo: data.embed || !isDirectVideoUrl(streamUrl) ? 'embed' : 'video'
-          }];
-        }
-      }
-
-      if (resp.ok) {
-        const finalUrl = resp.url || endpoint;
-        return [{
-          nome: 'API Stream',
-          url: finalUrl,
-          tipo: isDirectVideoUrl(finalUrl) ? 'video' : 'embed'
-        }];
-      }
-    } catch (err) {
-      console.error('Erro ao resolver stream do filme:', err);
-    }
-  }
-
   return [];
 }
 
 async function abrirFilme(item) {
   const titulo = typeof item === 'string' ? item : item.titulo;
-  mostrarToast(`Buscando fonte para "${titulo}"...`);
-
   const fontes = typeof item === 'string' ? [] : await resolverFontesFilme(item);
 
-  if (!fontes.length) {
-    mostrarToast('⚠️ Nenhuma fonte de vídeo disponível para este filme.');
-    return;
-  }
-
-  abrirPlayer(
-    {
-      id: `filme_${item.tmdbId || item.id || titulo}`,
-      nome: titulo,
-      categoria: item.categoria || 'Filmes',
-      logo: item.poster || 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba',
-      fontes
-    },
-    0
-  );
+  abrirPlayer({
+    id: `filme_${item?.tmdbId || item?.id || titulo}`,
+    nome: titulo,
+    categoria: item?.categoria || 'Filmes',
+    logo: item?.poster || 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba',
+    fontes
+  }, 0);
 }
