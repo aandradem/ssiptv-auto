@@ -1,4 +1,3 @@
-/* Reset e Variáveis Globais */
 :root {
   --bg-main: #0b0c10;
   --bg-card: #151821;
@@ -30,7 +29,6 @@ body {
   padding-bottom: calc(40px + var(--safe-bottom));
 }
 
-/* Header */
 .app-header {
   position: sticky;
   top: 0;
@@ -81,10 +79,7 @@ body {
   transition: all 0.2s ease;
 }
 
-.nav-tab:hover {
-  color: #fff;
-}
-
+.nav-tab:hover { color: #fff; }
 .nav-tab.active {
   color: #fff;
   background: rgba(255, 255, 255, 0.12);
@@ -132,8 +127,8 @@ body {
   font-size: 12px;
 }
 
-/* Categorias em Pílulas */
-.categories-bar {
+.categories-bar,
+.media-filter-bar {
   display: flex;
   gap: 8px;
   padding: 14px 20px;
@@ -141,7 +136,16 @@ body {
   scrollbar-width: none;
   border-bottom: 1px solid var(--border-color);
 }
-.categories-bar::-webkit-scrollbar { display: none; }
+.categories-bar::-webkit-scrollbar,
+.media-filter-bar::-webkit-scrollbar { display: none; }
+
+.media-filter-bar {
+  padding-left: 0;
+  padding-right: 0;
+  margin-bottom: 18px;
+  border-bottom: none;
+  flex-wrap: wrap;
+}
 
 .category-pill {
   background: var(--bg-card);
@@ -168,19 +172,14 @@ body {
   font-weight: 600;
 }
 
-/* Conteúdo Principal */
 .main-content {
   padding: 20px;
   max-width: 1400px;
   margin: 0 auto;
 }
 
-.tab-pane {
-  display: none;
-}
-.tab-pane.active {
-  display: block;
-}
+.tab-pane { display: none; }
+.tab-pane.active { display: block; }
 
 .section-header {
   display: flex;
@@ -203,7 +202,6 @@ body {
   border: 1px solid var(--border-color);
 }
 
-/* Grid de Canais */
 .channels-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
@@ -274,14 +272,9 @@ body {
   transition: color 0.2s;
 }
 
-.channel-fav-btn.active, .channel-fav-btn:hover {
-  color: #ffd700;
-}
+.channel-fav-btn.active, .channel-fav-btn:hover { color: #ffd700; }
 
-/* Fileiras de Filmes (Estilo Netflix) */
-.movie-row {
-  margin-bottom: 34px;
-}
+.movie-row { margin-bottom: 34px; }
 
 .movie-row-title {
   font-size: 18px;
@@ -305,9 +298,7 @@ body {
   transition: transform 0.25s ease;
 }
 
-.movie-card:hover {
-  transform: scale(1.04);
-}
+.movie-card:hover { transform: scale(1.04); }
 
 .movie-poster-box {
   width: 160px;
@@ -345,7 +336,6 @@ body {
   text-overflow: ellipsis;
 }
 
-/* Modal do Player */
 .player-modal {
   position: fixed;
   top: 0;
@@ -430,9 +420,7 @@ body {
   font-size: 16px;
 }
 
-.dropdown {
-  position: relative;
-}
+.dropdown { position: relative; }
 
 .dropdown-menu {
   position: absolute;
@@ -482,9 +470,7 @@ video,
   z-index: 1;
 }
 
-video {
-  object-fit: contain;
-}
+video { object-fit: contain; }
 
 .player-loader {
   position: absolute;
@@ -531,30 +517,19 @@ video {
 
 .hidden { display: none !important; }
 
-/* Responsividade Mobile (iPhone) */
 @media (max-width: 600px) {
   .header-left { gap: 14px; }
   .logo { font-size: 18px; }
   .nav-tab { font-size: 12px; padding: 6px 10px; }
   .search-box input { width: 140px; }
   .search-box input:focus { width: 180px; }
-  
+
   .channels-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 12px;
   }
-  .channel-card {
-    padding: 12px 8px;
-  }
-  .channel-logo-wrapper {
-    width: 58px;
-    height: 58px;
-  }
-  .movie-card {
-    flex: 0 0 130px;
-  }
-  .movie-poster-box {
-    width: 130px;
-    height: 195px;
-  }
+  .channel-card { padding: 12px 8px; }
+  .channel-logo-wrapper { width: 58px; height: 58px; }
+  .movie-card { flex: 0 0 130px; }
+  .movie-poster-box { width: 130px; height: 195px; }
 }
